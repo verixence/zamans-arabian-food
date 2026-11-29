@@ -283,7 +283,7 @@
       if (node.nodeValue !== out) node.nodeValue = out;
     });
     root.querySelectorAll("[aria-label],[alt],[placeholder]").forEach((el) => {
-      if (el.closest("[data-keep-en],.lang-switch")) return;
+      if (el.parentElement && el.parentElement.closest("[data-keep-en],.lang-switch")) return;
       ATTRS.forEach((a) => {
         if (!el.hasAttribute(a)) return;
         if ((a === "aria-label" && el.hasAttribute("data-i18n-aria")) || (a === "placeholder" && el.hasAttribute("data-i18n-placeholder"))) return;
