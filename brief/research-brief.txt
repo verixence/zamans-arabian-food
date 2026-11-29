@@ -1,0 +1,403 @@
+Zaman’s Arabian Food – Website Development Research
+
+I found both branches of Zaman’s Arabian Food, Hyderabad, along with their Zomato and Swiggy listings, food categories, menu prices, contact details and an existing online menu website.
+
+Amersphere can use the following information to develop their restaurant website, digital menu, online ordering system and internal restaurant management dashboard.
+
+1. Restaurant branch details
+
+Zaman’s Arabian Food – Santosh Nagar
+
+4.2(617)
+
+D.No.17-1-210/2/C/6, Fatima Shopping Plaza, I.S Sadan, CRIDA Rd, Santosh Nagar, Hyderabad, Telangana 500059, India
+
+Phone: +91 91000 43090
+
+* Landmark: I.S. Sadan X Road, beside Rumaan Restaurant.
+* Zomato delivery rating: 4.4/5.
+* Swiggy rating: 4.5/5.
+* Approximate dining cost: ₹500 for two.
+* Zomato timings: 1 PM – 12 midnight.
+* Services: Dining, takeaway and delivery.
+
+Zomato menu⁠￼ | Swiggy menu⁠￼ Zomato +2
+
+Zaman’s Arabian Food – Vijaya Nagar Colony
+
+4.2(399)
+
+Syed Azam Colony, Vijaya Nagar Colony, Hyderabad, Telangana 500057, India
+
+Listed phone: +91 98492 72686
+
+* Landmark: Near Hussaini Masjid.
+* Area: Vijaya Nagar Colony, Masab Tank.
+* Listed timings: 1 PM – 1 AM.
+* Services: Family dining, takeaway and delivery.
+* Specialities: Arabian grills, mandi, mutabbaq and kebabs.
+
+The phone number is from an existing online menu website and should be confirmed with the management. Authentic Arabian & Afghani Cuisine
+
+2. Restaurant cuisine and identity
+
+Brand name: Zaman’s Arabian Food
+
+Suggested tagline: Experience the Authentic Taste of Arabia.
+
+The restaurant specialises in Arabian, Afghani, Yemeni and Middle Eastern dishes, with a focus on grilled meats, traditional rice preparations, breads and Arabian desserts.
+
+Mutton Mandi
+
+Faham Chicken
+
+Afghani Pulao
+
+Mutabbaq
+
+Hummus
+
+Kunafa
+
+These are representative food images for website design inspiration, not verified photographs from Zaman’s kitchen.
+
+Vijaya Nagar Colony – additional verified listing details
+
+I also located the second branch on Swiggy under Banjara Hills and on Zomato under Masab Tank.
+
+Particular	Details
+Building	Hayat Pacific, 1st Floor
+Door number	10-2-299/H2/H3
+Landmark	Opposite ITI
+Zomato contact	+91 80084 52137
+Swiggy rating	4.4/5
+Zomato delivery rating	4.4/5
+FSSAI number	23625030004713
+
+Zomato – Vijaya Nagar branch⁠￼
+
+Swiggy – Vijaya Nagar branch⁠￼ Zomato +1
+
+3. Consolidated food menu with prices
+
+The following master menu combines publicly available menu information. Prices differ between dine-in, Zomato, Swiggy and individual branches.
+
+Arabian starters and snacks
+
+Item	Reference menu price
+Foul	₹220
+Hummus	₹220
+Falafel	₹15/piece
+Beef Mutabbaq	₹180
+Chicken Mutabbaq	₹180
+Afghani Beef Kheema Sambosa	₹30
+Afghani Chicken Sambosa	₹30
+
+Kababs and fish
+
+Item	Reference menu price
+Mutton Boti Kabab – 8 pieces	₹420
+Mutton Talawa Gosht – 250 g	₹550
+Beef Seekh Kabab – Half	₹180
+Beef Seekh Kabab – Full	₹320
+Chicken Reshmi Kabab – 5 pcs	₹220
+Chicken Reshmi Kabab – 8 pcs	₹360
+Chapli Kabab – 2 pcs	₹220
+Crispy Fish Fry – 12 pcs	₹380
+Barbeque Fish	₹320
+
+Arabian and Afghani gravies
+
+Item	Reference menu price
+Afghani Mutton Gosht	₹550
+Afghani Malai Chicken – Half	₹250
+Afghani Malai Chicken – Full	₹400
+Afghani Beef Shorba – Half	₹220
+Afghani Beef Shorba – Full	₹320
+Turkish Beef Boti	₹380
+Mutton Fasah	₹420
+Chicken Barra	₹420
+
+Arabian breads
+
+Item	Reference menu price
+Arabian Naan – Small	₹30
+Arabian Naan – Medium	₹50
+Arabian Naan – Large	₹70
+Tameez	₹80
+Rumali Roti	₹20
+
+Arabian grills and Faham
+
+Item	Reference menu price
+Grill Chicken – Half	₹300
+Grill Chicken – Full	₹500
+Faham Chicken – Half	₹300
+Faham Chicken – Full	₹500
+
+Arabian rice and mutton specialities
+
+Item	Reference menu price
+Bukhari Rice – 1 litre	₹150
+Bukhari Rice – 1.5 litres	₹180
+Mandi Rice	₹180
+Pulao Rice	₹180
+Mutton Haneeth – 1 piece	₹300
+Mutton Haneeth – 2 pieces	₹550
+Mutton Haneeth Mandi – 1 piece	₹480
+Mutton Haneeth Mandi – 2 pieces	₹720
+Mutton Leg Mandi	₹1,750
+Mutton Shoulder Mandi	₹1,200
+Afghani Beef Pulao – Half	₹340
+Afghani Beef Pulao – Full	₹500
+BBQ Fish Mandi (Zomato)	₹699
+
+Single-person combo meals
+
+Combo	Reference menu price
+Rice + BBQ Faham Chicken – 4 pcs	₹220
+Rice + Beef Seekh Kabab	₹180
+Rice + Mutton Haneeth – 1 pc	₹390
+Rice + Chapli Kabab	₹220
+Rice + Mutton Boti Kabab – 4 pcs	₹250
+Rice + Half Beef Shorba	₹310
+
+Rice options include Bukhari or Mandi rice.
+
+Arabian desserts
+
+Item	Reference menu price
+Umm Ali – Half	₹180
+Umm Ali – Full	₹300
+Cream Kunafa	₹320
+Cheese Cream Kunafa	₹320
+Chocolate Kunafa	₹320
+Strawberry Kunafa	₹320
+Blueberry Kunafa	₹320
+Mango Kunafa (Swiggy)	₹400
+
+Mojitos and refreshments
+
+Item	Reference menu price
+Virgin Mojito	₹90–130
+Kala Khatta Mojito	₹90–130
+Passion Fruit Mojito	₹90–130
+Strawberry Mojito	₹90–130
+Cranberry Mojito	₹90–130
+Green Apple Mojito	₹90–130
+Orange Mojito	₹90–130
+Blackcurrant Mojito	₹90–130
+Kiwi Mojito	₹90–130
+Blue Lagoon Mojito	₹90–130
+Sulemani Tea	₹20
+Yamani Ghawa	₹30
+Dates	₹15/piece
+
+The reference prices above primarily come from the existing online menu, supplemented by Zomato and Swiggy listings. They are not confirmed current dine-in prices. Authentic Arabian & Afghani Cuisine +3
+
+4. Zomato and Swiggy price comparison
+
+For the website backend, maintain separate pricing for every sales channel.
+
+Food item	Zomato Santosh Nagar	Swiggy Santosh Nagar	Swiggy Vijaya Nagar
+Beef Mutabbaq	₹199	₹250	₹199
+Chicken Mutabbaq	₹199	₹240	—
+Hummus	₹299	₹230	₹390
+Foul	₹299	₹300	₹390
+Chapli Beef Kabab	₹169	—	₹139
+Chicken Reshmi Kabab	₹290	—	₹290
+Beef Seekh Kabab	₹279	—	₹280
+Beef Shorba	₹290	₹230	—
+Turkish Beef Boti	₹499	₹480	—
+Bukhari Rice	₹189	—	₹189
+Mandi Rice	₹189	—	₹189
+BBQ Fish Mandi	₹699	—	₹699
+Cream Kunafa	₹399	₹380	—
+Chocolate Kunafa	₹399	₹380	—
+
+Zomato +2
+
+A dash indicates that the price was not available in the retrieved listing. Portions and included accompaniments may also differ.
+
+5. Party orders and outdoor catering
+
+Their existing online menu advertises advance bulk orders for:
+
+* 30-member handi
+* 50-member handi
+* Bulk Bukhari rice
+* Bulk Mutton Mandi
+* Bulk Mutton Pulao
+* Bulk Beef Pulao
+
+The site mentions a 50% advance payment. Confirm this policy and whether outdoor catering is offered before publishing it. Authentic Arabian & Afghani Cuisine
+
+I recommend creating a dedicated party-order enquiry form with the customer’s name, mobile number, event date, location, number of guests, preferred dishes and budget.
+
+6. Recommended website design
+
+Design element	Recommendation
+Primary colour	Dark emerald green
+Secondary colour	Arabian gold
+Background	Cream and charcoal black
+Style	Premium Arabian hospitality
+Languages	English, Arabic and Urdu
+Mobile experience	Mobile-first
+Footer branding	Powered by Amersphere
+
+Website pages
+
+Zaman’s Arabian Food
+
+Home
+
+Signature dishes, brand introduction and offers
+
+Our Menu
+
+Searchable menu with categories and prices
+
+Our Branches
+
+Santosh Nagar and Vijaya Nagar Colony
+
+Order Online
+
+Branch selection, cart and checkout
+
+Party Orders
+
+Bulk food and event enquiries
+
+Gallery
+
+Food, interiors and kitchen photographs
+
+About Us
+
+Restaurant history and culinary identity
+
+Contact Us
+
+WhatsApp, phone and directions
+
+7. Internal restaurant command center
+
+Apart from the public website, Amersphere should create one central management system for both branches.
+
+Zaman’s Restaurant HQ
+
+Proposed management dashboard
+
+Restaurant branches
+
+02
+
+Food categories
+
+12+
+
+Daily Sales
+
+Live Orders
+
+Menu Management
+
+Stock & Inventory
+
+Staff Management
+
+Purchase & Vendors
+
+Customer CRM
+
+Accounts & Expenses
+
+Party Orders
+
+Customer Feedback
+
+Kitchen Management
+
+Owner’s Dashboard
+
+Master menu database fields
+
+Field	Purpose
+Food Item ID	Unique product code
+Food Item Name	Menu display name
+Category	Starter, mandi, dessert, etc.
+Food Photograph	Website image
+Description	Ingredients and preparation
+Branch	One or both outlets
+Portion Size	Half, full, pieces, grams
+Dine-in Price	Restaurant price
+Takeaway Price	Counter orders
+Website Price	Direct orders
+Zomato Price	Platform-specific price
+Swiggy Price	Platform-specific price
+Raw Material Cost	Food costing
+Packaging Cost	Takeaway costing
+Profit Margin	Item profitability
+Availability	Available or sold out
+Bestseller	Homepage promotion
+Dietary Type	Vegetarian or non-vegetarian
+Allergens	Ingredient-related information
+
+8. Information to collect from the restaurant owner
+
+Restaurant onboarding checklist
+
+0/18
+
+Official logo in high resolution
+
+Owner and restaurant history
+
+Original menu cards for both branches
+
+Approved dine-in and takeaway prices
+
+Official food photographs
+
+Interior and exterior photographs
+
+Kitchen photographs and videos
+
+Branch manager contact numbers
+
+Official WhatsApp ordering numbers
+
+Opening and closing timings
+
+Family seating and seating capacity
+
+Parking availability
+
+Party order and catering policies
+
+FSSAI certificates for both branches
+
+GST and registered business details
+
+Instagram and Facebook account links
+
+Existing billing/POS software details
+
+Delivery coverage and charges
+
+Copy pending requirements
+
+9. Existing website discovered
+
+I found an existing digital menu built using Lovable:
+
+Zaman’s Arabian Food – Existing Online Menu⁠￼
+
+It already contains food categories, prices, party orders and both branch details. Its ownership and accuracy need to be verified with restaurant management.
+
+Amersphere can take this further by creating a professional website with direct ordering, branch-wise inventory, customer loyalty points, WhatsApp automation and a centralized restaurant management dashboard.
+
+One website. Two branches. One central command center.
+
+Before launching, obtain management approval for the menu, prices, opening hours, branch contact numbers and original photographs. The information collected here is public-facing research, not access to the restaurant’s private internal records.

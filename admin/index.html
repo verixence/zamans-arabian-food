@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Restaurant HQ — Zaman’s Arabian Food</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <section class="login" id="login-screen">
+    <form class="login-card" id="login-form">
+      <h1>Restaurant HQ</h1>
+      <p>Zaman’s Arabian Food. Enter the admin PIN to continue.</p>
+      <label for="pin">Admin PIN</label>
+      <input id="pin" name="pin" type="password" inputmode="numeric" autocomplete="current-password" required minlength="4">
+      <p class="err" id="login-error"></p>
+      <button class="btn" type="submit">Log in</button>
+    </form>
+  </section>
+
+  <div class="app" id="app">
+    <div class="shade" id="shade"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><strong>Zaman’s</strong><span>Restaurant HQ</span></div>
+      <nav id="side-nav" aria-label="HQ modules"></nav>
+    </aside>
+    <div class="content">
+      <header class="top">
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Open modules">☰</button>
+        <h1 id="view-title">Overview</h1>
+        <div class="branch-switch" id="branch-switch" role="group" aria-label="Branch"></div>
+        <button type="button" class="btn btn--line btn--small" id="logout">Log out</button>
+      </header>
+      <main class="main" id="main"></main>
+    </div>
+  </div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,2732 @@
+{
+  "site": {
+    "name": "Zaman’s Arabian Food",
+    "shortName": "Zaman’s",
+    "tagline": "Experience the Authentic Taste of Arabia",
+    "taglineStatus": "suggested",
+    "description": "Arabian, Afghani, Yemeni and Middle Eastern dishes in Hyderabad, with branches at Santosh Nagar and Vijaya Nagar Colony. Dining, takeaway and delivery.",
+    "cuisine": [
+      "Arabian",
+      "Afghani",
+      "Yemeni",
+      "Middle Eastern"
+    ],
+    "focus": "Grilled meats, traditional rice preparations, breads and Arabian desserts.",
+    "priceDisclaimer": "Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.",
+    "hoursDisclaimer": "Opening hours are taken from public listings and should be confirmed with the branch.",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "IN",
+    "currency": "INR",
+    "locale": "en-IN",
+    "siteUrl": "https://zamans-arabian-food.vercel.app",
+    "amersphere": "https://amersphere.com",
+    "partyOfferings": [
+      "30-member handi",
+      "50-member handi",
+      "Bulk Bukhari rice",
+      "Bulk Mutton Mandi",
+      "Bulk Mutton Pulao",
+      "Bulk Beef Pulao"
+    ],
+    "partyPolicyNote": "Party-order availability, packing and any advance payment are confirmed with the branch for each enquiry."
+  },
+  "branches": [
+    {
+      "id": "santosh-nagar",
+      "name": "Santosh Nagar",
+      "shortName": "Santosh Nagar",
+      "city": "Hyderabad",
+      "addressLines": [
+        "D.No. 17-1-210/2/C/6, Fatima Shopping Plaza",
+        "I.S Sadan, CRIDA Road",
+        "Santosh Nagar, Hyderabad, Telangana 500059"
+      ],
+      "addressText": "D.No. 17-1-210/2/C/6, Fatima Shopping Plaza, I.S Sadan, CRIDA Rd, Santosh Nagar, Hyderabad, Telangana 500059, India",
+      "landmark": "I.S. Sadan X Road, beside Rumaan Restaurant",
+      "phoneDisplay": "+91 91000 43090",
+      "phoneTel": "+919100043090",
+      "whatsapp": "919100043090",
+      "phoneStatus": "listed",
+      "hoursListed": "1 PM – 12 midnight",
+      "services": [
+        "Dining",
+        "Takeaway",
+        "Delivery"
+      ],
+      "mapsQuery": "Zaman's Arabian Food, Fatima Shopping Plaza, I.S Sadan, CRIDA Rd, Santosh Nagar, Hyderabad 500059",
+      "fssai": null,
+      "geoHint": "Santosh Nagar, Hyderabad"
+    },
+    {
+      "id": "vijaya-nagar",
+      "name": "Vijaya Nagar Colony",
+      "shortName": "Vijaya Nagar",
+      "city": "Hyderabad",
+      "addressLines": [
+        "Hayat Pacific, 1st Floor, Door No. 10-2-299/H2/H3",
+        "Syed Azam Colony, Vijaya Nagar Colony",
+        "Hyderabad, Telangana 500057"
+      ],
+      "addressText": "Hayat Pacific, 1st Floor, 10-2-299/H2/H3, Syed Azam Colony, Vijaya Nagar Colony, Hyderabad, Telangana 500057, India",
+      "landmark": "Near Hussaini Masjid; opposite ITI. Area: Vijaya Nagar Colony, Masab Tank",
+      "phoneDisplay": "+91 98492 72686",
+      "phoneTel": "+919849272686",
+      "whatsapp": "919849272686",
+      "phoneStatus": "unconfirmed",
+      "hoursListed": "1 PM – 1 AM",
+      "services": [
+        "Family dining",
+        "Takeaway",
+        "Delivery"
+      ],
+      "mapsQuery": "Hayat Pacific, 10-2-299/H2/H3, Syed Azam Colony, Vijaya Nagar Colony, Hyderabad 500057",
+      "fssai": "23625030004713",
+      "geoHint": "Vijaya Nagar Colony, Masab Tank, Hyderabad"
+    }
+  ],
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Arabian starters and snacks",
+      "order": 1
+    },
+    {
+      "id": "kababs",
+      "name": "Kababs and fish",
+      "order": 2
+    },
+    {
+      "id": "gravies",
+      "name": "Arabian and Afghani gravies",
+      "order": 3
+    },
+    {
+      "id": "breads",
+      "name": "Arabian breads",
+      "order": 4
+    },
+    {
+      "id": "grills",
+      "name": "Arabian grills and Faham",
+      "order": 5
+    },
+    {
+      "id": "rice",
+      "name": "Arabian rice and mutton specialities",
+      "order": 6
+    },
+    {
+      "id": "combos",
+      "name": "Single-person combo meals",
+      "order": 7
+    },
+    {
+      "id": "desserts",
+      "name": "Arabian desserts",
+      "order": 8
+    },
+    {
+      "id": "drinks",
+      "name": "Mojitos and refreshments",
+      "order": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "ZAF-STA-FOUL",
+      "name": "Foul",
+      "category": "starters",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 299,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 300,
+        "vijaya-nagar": 390
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-STA-HUMMUS",
+      "name": "Hummus",
+      "category": "starters",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 299,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 230,
+        "vijaya-nagar": 390
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-STA-FALAFEL",
+      "name": "Falafel",
+      "category": "starters",
+      "portion": "",
+      "unit": "piece",
+      "dineInPrice": 15,
+      "takeawayPrice": 15,
+      "websitePrice": 15,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-STA-MUTABBAQ-BEEF",
+      "name": "Beef Mutabbaq",
+      "category": "starters",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 199,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 250,
+        "vijaya-nagar": 199
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-STA-MUTABBAQ-CHICK",
+      "name": "Chicken Mutabbaq",
+      "category": "starters",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 199,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 240,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-STA-SAMBOSA-BEEF",
+      "name": "Afghani Beef Kheema Sambosa",
+      "category": "starters",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 30,
+      "takeawayPrice": 30,
+      "websitePrice": 30,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-STA-SAMBOSA-CHICK",
+      "name": "Afghani Chicken Sambosa",
+      "category": "starters",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 30,
+      "takeawayPrice": 30,
+      "websitePrice": 30,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-MUTTON-BOTI",
+      "name": "Mutton Boti Kabab",
+      "category": "kababs",
+      "portion": "8 pieces",
+      "unit": "",
+      "dineInPrice": 420,
+      "takeawayPrice": 420,
+      "websitePrice": 420,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-TALAWA",
+      "name": "Mutton Talawa Gosht",
+      "category": "kababs",
+      "portion": "250 g",
+      "unit": "",
+      "dineInPrice": 550,
+      "takeawayPrice": 550,
+      "websitePrice": 550,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-SEEKH-HALF",
+      "name": "Beef Seekh Kabab",
+      "category": "kababs",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 279,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "vijaya-nagar": 280,
+        "santosh-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-SEEKH-FULL",
+      "name": "Beef Seekh Kabab",
+      "category": "kababs",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-RESHMI-5",
+      "name": "Chicken Reshmi Kabab",
+      "category": "kababs",
+      "portion": "5 pieces",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 290,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "vijaya-nagar": 290,
+        "santosh-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-RESHMI-8",
+      "name": "Chicken Reshmi Kabab",
+      "category": "kababs",
+      "portion": "8 pieces",
+      "unit": "",
+      "dineInPrice": 360,
+      "takeawayPrice": 360,
+      "websitePrice": 360,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-CHAPLI",
+      "name": "Chapli Kabab",
+      "category": "kababs",
+      "portion": "2 pieces",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 169,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "vijaya-nagar": 139,
+        "santosh-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-FISH-CRISPY",
+      "name": "Crispy Fish Fry",
+      "category": "kababs",
+      "portion": "12 pieces",
+      "unit": "",
+      "dineInPrice": 380,
+      "takeawayPrice": 380,
+      "websitePrice": 380,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-KAB-FISH-BBQ",
+      "name": "Barbeque Fish",
+      "category": "kababs",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-MUTTON-GOSHT",
+      "name": "Afghani Mutton Gosht",
+      "category": "gravies",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 550,
+      "takeawayPrice": 550,
+      "websitePrice": 550,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-MALAI-HALF",
+      "name": "Afghani Malai Chicken",
+      "category": "gravies",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 250,
+      "takeawayPrice": 250,
+      "websitePrice": 250,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-MALAI-FULL",
+      "name": "Afghani Malai Chicken",
+      "category": "gravies",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 400,
+      "takeawayPrice": 400,
+      "websitePrice": 400,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-SHORBA-HALF",
+      "name": "Afghani Beef Shorba",
+      "category": "gravies",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 290,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 230,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-SHORBA-FULL",
+      "name": "Afghani Beef Shorba",
+      "category": "gravies",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-TURKISH-BOTI",
+      "name": "Turkish Beef Boti",
+      "category": "gravies",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 380,
+      "takeawayPrice": 380,
+      "websitePrice": 380,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 499,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 480,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-MUTTON-FASAH",
+      "name": "Mutton Fasah",
+      "category": "gravies",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 420,
+      "takeawayPrice": 420,
+      "websitePrice": 420,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRV-CHICKEN-BARRA",
+      "name": "Chicken Barra",
+      "category": "gravies",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 420,
+      "takeawayPrice": 420,
+      "websitePrice": 420,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-BRD-NAAN-S",
+      "name": "Arabian Naan",
+      "category": "breads",
+      "portion": "Small",
+      "unit": "",
+      "dineInPrice": 30,
+      "takeawayPrice": 30,
+      "websitePrice": 30,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-BRD-NAAN-M",
+      "name": "Arabian Naan",
+      "category": "breads",
+      "portion": "Medium",
+      "unit": "",
+      "dineInPrice": 50,
+      "takeawayPrice": 50,
+      "websitePrice": 50,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-BRD-NAAN-L",
+      "name": "Arabian Naan",
+      "category": "breads",
+      "portion": "Large",
+      "unit": "",
+      "dineInPrice": 70,
+      "takeawayPrice": 70,
+      "websitePrice": 70,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-BRD-TAMEEZ",
+      "name": "Tameez",
+      "category": "breads",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 80,
+      "takeawayPrice": 80,
+      "websitePrice": 80,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-BRD-RUMALI",
+      "name": "Rumali Roti",
+      "category": "breads",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 20,
+      "takeawayPrice": 20,
+      "websitePrice": 20,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRL-CHICK-HALF",
+      "name": "Grill Chicken",
+      "category": "grills",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 300,
+      "takeawayPrice": 300,
+      "websitePrice": 300,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRL-CHICK-FULL",
+      "name": "Grill Chicken",
+      "category": "grills",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 500,
+      "takeawayPrice": 500,
+      "websitePrice": 500,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRL-FAHAM-HALF",
+      "name": "Faham Chicken",
+      "category": "grills",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 300,
+      "takeawayPrice": 300,
+      "websitePrice": 300,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-GRL-FAHAM-FULL",
+      "name": "Faham Chicken",
+      "category": "grills",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 500,
+      "takeawayPrice": 500,
+      "websitePrice": 500,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-BUKHARI-1L",
+      "name": "Bukhari Rice",
+      "category": "rice",
+      "portion": "1 litre",
+      "unit": "",
+      "dineInPrice": 150,
+      "takeawayPrice": 150,
+      "websitePrice": 150,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 189,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "vijaya-nagar": 189,
+        "santosh-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "unspecified",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-BUKHARI-15L",
+      "name": "Bukhari Rice",
+      "category": "rice",
+      "portion": "1.5 litres",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "unspecified",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-MANDI",
+      "name": "Mandi Rice",
+      "category": "rice",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 189,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "vijaya-nagar": 189,
+        "santosh-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "unspecified",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-PULAO",
+      "name": "Pulao Rice",
+      "category": "rice",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "unspecified",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-HANEETH-1",
+      "name": "Mutton Haneeth",
+      "category": "rice",
+      "portion": "1 piece",
+      "unit": "",
+      "dineInPrice": 300,
+      "takeawayPrice": 300,
+      "websitePrice": 300,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-HANEETH-2",
+      "name": "Mutton Haneeth",
+      "category": "rice",
+      "portion": "2 pieces",
+      "unit": "",
+      "dineInPrice": 550,
+      "takeawayPrice": 550,
+      "websitePrice": 550,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-HANEETH-MANDI-1",
+      "name": "Mutton Haneeth Mandi",
+      "category": "rice",
+      "portion": "1 piece",
+      "unit": "",
+      "dineInPrice": 480,
+      "takeawayPrice": 480,
+      "websitePrice": 480,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-HANEETH-MANDI-2",
+      "name": "Mutton Haneeth Mandi",
+      "category": "rice",
+      "portion": "2 pieces",
+      "unit": "",
+      "dineInPrice": 720,
+      "takeawayPrice": 720,
+      "websitePrice": 720,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-LEG-MANDI",
+      "name": "Mutton Leg Mandi",
+      "category": "rice",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 1750,
+      "takeawayPrice": 1750,
+      "websitePrice": 1750,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-SHOULDER-MANDI",
+      "name": "Mutton Shoulder Mandi",
+      "category": "rice",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 1200,
+      "takeawayPrice": 1200,
+      "websitePrice": 1200,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-BEEF-PULAO-HALF",
+      "name": "Afghani Beef Pulao",
+      "category": "rice",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 340,
+      "takeawayPrice": 340,
+      "websitePrice": 340,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-BEEF-PULAO-FULL",
+      "name": "Afghani Beef Pulao",
+      "category": "rice",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 500,
+      "takeawayPrice": 500,
+      "websitePrice": 500,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-RIC-BBQ-FISH-MANDI",
+      "name": "BBQ Fish Mandi",
+      "category": "rice",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 699,
+      "takeawayPrice": 699,
+      "websitePrice": 699,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 699,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "vijaya-nagar": 699,
+        "santosh-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": "Reference price as listed on Zomato."
+    },
+    {
+      "id": "ZAF-CBO-FAHAM",
+      "name": "Rice + BBQ Faham Chicken",
+      "category": "combos",
+      "portion": "4 pieces",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "Rice options include Bukhari or Mandi rice, confirmed with the branch.",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-CBO-SEEKH",
+      "name": "Rice + Beef Seekh Kabab",
+      "category": "combos",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "Rice options include Bukhari or Mandi rice, confirmed with the branch.",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-CBO-HANEETH",
+      "name": "Rice + Mutton Haneeth",
+      "category": "combos",
+      "portion": "1 piece",
+      "unit": "",
+      "dineInPrice": 390,
+      "takeawayPrice": 390,
+      "websitePrice": 390,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "Rice options include Bukhari or Mandi rice, confirmed with the branch.",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-CBO-CHAPLI",
+      "name": "Rice + Chapli Kabab",
+      "category": "combos",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 220,
+      "takeawayPrice": 220,
+      "websitePrice": 220,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "Rice options include Bukhari or Mandi rice, confirmed with the branch.",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-CBO-BOTI",
+      "name": "Rice + Mutton Boti Kabab",
+      "category": "combos",
+      "portion": "4 pieces",
+      "unit": "",
+      "dineInPrice": 250,
+      "takeawayPrice": 250,
+      "websitePrice": 250,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "Rice options include Bukhari or Mandi rice, confirmed with the branch.",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-CBO-SHORBA",
+      "name": "Rice + Half Beef Shorba",
+      "category": "combos",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 310,
+      "takeawayPrice": 310,
+      "websitePrice": 310,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "Rice options include Bukhari or Mandi rice, confirmed with the branch.",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "non-vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-UMM-HALF",
+      "name": "Umm Ali",
+      "category": "desserts",
+      "portion": "Half",
+      "unit": "",
+      "dineInPrice": 180,
+      "takeawayPrice": 180,
+      "websitePrice": 180,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-UMM-FULL",
+      "name": "Umm Ali",
+      "category": "desserts",
+      "portion": "Full",
+      "unit": "",
+      "dineInPrice": 300,
+      "takeawayPrice": 300,
+      "websitePrice": 300,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-KUNAF-CREAM",
+      "name": "Cream Kunafa",
+      "category": "desserts",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 399,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 380,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-KUNAF-CHEESE",
+      "name": "Cheese Cream Kunafa",
+      "category": "desserts",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-KUNAF-CHOC",
+      "name": "Chocolate Kunafa",
+      "category": "desserts",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": 399,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": 380,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-KUNAF-STRAW",
+      "name": "Strawberry Kunafa",
+      "category": "desserts",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-KUNAF-BLUE",
+      "name": "Blueberry Kunafa",
+      "category": "desserts",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 320,
+      "takeawayPrice": 320,
+      "websitePrice": 320,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DST-KUNAF-MANGO",
+      "name": "Mango Kunafa",
+      "category": "desserts",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 400,
+      "takeawayPrice": 400,
+      "websitePrice": 400,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Reference price as listed on Swiggy."
+    },
+    {
+      "id": "ZAF-DRK-VIRGIN",
+      "name": "Virgin Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-KALA",
+      "name": "Kala Khatta Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-PASSION",
+      "name": "Passion Fruit Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-STRAW",
+      "name": "Strawberry Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-CRAN",
+      "name": "Cranberry Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-APPLE",
+      "name": "Green Apple Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-ORANGE",
+      "name": "Orange Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-BLACK",
+      "name": "Blackcurrant Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-KIWI",
+      "name": "Kiwi Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-LAGOON",
+      "name": "Blue Lagoon Mojito",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 110,
+      "takeawayPrice": 110,
+      "websitePrice": 110,
+      "priceMin": 90,
+      "priceMax": 130,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": "Listed as ₹90–130; the final price is confirmed by the branch."
+    },
+    {
+      "id": "ZAF-DRK-SULEMANI",
+      "name": "Sulemani Tea",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 20,
+      "takeawayPrice": 20,
+      "websitePrice": 20,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DRK-GHAWA",
+      "name": "Yamani Ghawa",
+      "category": "drinks",
+      "portion": "",
+      "unit": "",
+      "dineInPrice": 30,
+      "takeawayPrice": 30,
+      "websitePrice": 30,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    },
+    {
+      "id": "ZAF-DRK-DATES",
+      "name": "Dates",
+      "category": "drinks",
+      "portion": "",
+      "unit": "piece",
+      "dineInPrice": 15,
+      "takeawayPrice": 15,
+      "websitePrice": 15,
+      "priceMin": null,
+      "priceMax": null,
+      "zomatoPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "swiggyPrices": {
+        "santosh-nagar": null,
+        "vijaya-nagar": null
+      },
+      "rawMaterialCost": null,
+      "packagingCost": null,
+      "profitMargin": null,
+      "photo": null,
+      "description": "",
+      "branches": [
+        "santosh-nagar",
+        "vijaya-nagar"
+      ],
+      "available": true,
+      "bestseller": false,
+      "dietary": "vegetarian",
+      "allergens": "",
+      "priceNote": ""
+    }
+  ],
+  "images": [
+    {
+      "id": "mandi",
+      "file": "mandi",
+      "alt": "Representative image: a platter of rice and grilled chicken, not from Zaman’s kitchen",
+      "credit": "Aboodi Vesakaran, Pexels",
+      "source": "https://www.pexels.com/photo/food-photography-18698228/",
+      "caption": "Representative image",
+      "usedOn": [
+        "home-hero",
+        "gallery",
+        "rice"
+      ]
+    },
+    {
+      "id": "spread",
+      "file": "spread",
+      "alt": "Representative image: a Middle Eastern spread with breads, dips and grilled meats, not from Zaman’s kitchen",
+      "credit": "Polina Tankilevitch, Pexels",
+      "source": "https://www.pexels.com/photo/traditional-foods-over-white-ceramic-tiles-6419720/",
+      "caption": "Representative image",
+      "usedOn": [
+        "home-intro",
+        "gallery",
+        "starters"
+      ]
+    },
+    {
+      "id": "kunafa",
+      "file": "kunafa",
+      "alt": "Representative image: kunafa topped with pistachios, not from Zaman’s kitchen",
+      "credit": "Shameel Mukkath, Pexels",
+      "source": "https://www.pexels.com/photo/close-up-shot-of-an-arabic-food-on-plate-6262158/",
+      "caption": "Representative image",
+      "usedOn": [
+        "home-desserts",
+        "gallery",
+        "desserts"
+      ]
+    },
+    {
+      "id": "hummus",
+      "file": "hummus",
+      "alt": "Representative image: a plate of hummus, not from Zaman’s kitchen",
+      "credit": "Kaboompics, Pexels",
+      "source": "https://www.pexels.com/photo/plate-with-hummus-4964100/",
+      "caption": "Representative image",
+      "usedOn": [
+        "gallery",
+        "starters"
+      ]
+    },
+    {
+      "id": "kebab-grill",
+      "file": "kebab-grill",
+      "alt": "Representative image: meat and vegetable kebabs on a grill, not from Zaman’s kitchen",
+      "credit": "Narda Yescas, Pexels",
+      "source": "https://www.pexels.com/photo/kebab-on-black-metal-grill-1566872/",
+      "caption": "Representative image",
+      "usedOn": [
+        "gallery",
+        "kababs",
+        "grills"
+      ]
+    },
+    {
+      "id": "kebab-flame",
+      "file": "kebab-flame",
+      "alt": "Representative image: kebab skewers over an open flame, not from Zaman’s kitchen",
+      "credit": "Aziza Mohammed, Pexels",
+      "source": "https://www.pexels.com/photo/grilled-kebab-skewers-in-sana-a-yemen-31249587/",
+      "caption": "Representative image",
+      "usedOn": [
+        "gallery",
+        "grills"
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "name": "Mutton Mandi",
+      "note": "A house speciality listed across the branches."
+    },
+    {
+      "name": "Faham Chicken",
+      "note": "Arabian-style grilled chicken."
+    },
+    {
+      "name": "Afghani Pulao",
+      "note": "A traditional rice preparation."
+    },
+    {
+      "name": "Mutabbaq",
+      "note": "Stuffed Arabian pastry, beef or chicken."
+    },
+    {
+      "name": "Hummus",
+      "note": "A classic Arabian starter."
+    },
+    {
+      "name": "Kunafa",
+      "note": "Arabian dessert, several flavours."
+    }
+  ],
+  "inventory": [],
+  "staff": [],
+  "vendors": [],
+  "purchases": [],
+  "customers": [],
+  "expenses": [],
+  "orders": [],
+  "partyEnquiries": [],
+  "feedback": []
+}

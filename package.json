@@ -1,0 +1,21 @@
+{
+  "name": "zamans-arabian-food",
+  "private": true,
+  "type": "module",
+  "description": "Public website and Restaurant HQ for Zaman's Arabian Food, Hyderabad.",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node tests/run.mjs",
+    "test:live": "node tests/live.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/cormorant": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "@fontsource/noto-naskh-arabic": "^5.2.8",
+    "playwright": "^1.65.1",
+    "sharp": "^0.35.5"
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0b221a"/>
+  <path d="M12 46 V22 Q32 8 52 22 V46 Q32 58 12 46 Z" fill="none" stroke="#c9a44a" stroke-width="2.2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#fbf7ef">Z</text>
+</svg>
