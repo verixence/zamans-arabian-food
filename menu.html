@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Menu — Zaman’s Arabian Food</title>
   <meta name="description" content="Searchable reference menu for Zaman’s Arabian Food in Hyderabad, with categories and prices. Prices may vary.">
   
+  <meta name="theme-color" content="#06140f">
+  <meta name="format-detection" content="telephone=no">
   <link rel="canonical" href="https://zamans-arabian-food.vercel.app/menu">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Zaman’s Arabian Food">
@@ -13,27 +15,39 @@
   <meta property="og:description" content="Searchable reference menu for Zaman’s Arabian Food in Hyderabad, with categories and prices. Prices may vary.">
   <meta property="og:url" content="https://zamans-arabian-food.vercel.app/menu">
   <meta property="og:image" content="https://zamans-arabian-food.vercel.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zaman’s Arabian Food, Hyderabad">
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Menu — Zaman’s Arabian Food">
   <meta name="twitter:description" content="Searchable reference menu for Zaman’s Arabian Food in Hyderabad, with categories and prices. Prices may vary.">
   <meta name="twitter:image" content="https://zamans-arabian-food.vercel.app/og-image.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var l=localStorage.getItem("zamans-lang");if(l==="ar"||l==="ur"){d.lang=l;d.dir="rtl";}}catch(e){}if(!("onpagereveal" in window))d.classList.add("js-fallback-vt");})();</script>
+  
   <link rel="preload" href="/assets/fonts/cormorant-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/public.css">
+  <link rel="stylesheet" href="/assets/css/public.css?v=9769811e7e">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Restaurant","@id":"https://zamans-arabian-food.vercel.app/branches#santosh-nagar","name":"Zaman’s Arabian Food","image":"https://zamans-arabian-food.vercel.app/og-image.jpg","url":"https://zamans-arabian-food.vercel.app","servesCuisine":["Arabian","Afghani","Yemeni","Middle Eastern"],"priceRange":"₹₹","telephone":"+919100043090","address":{"@type":"PostalAddress","streetAddress":"D.No. 17-1-210/2/C/6, Fatima Shopping Plaza, I.S Sadan, CRIDA Road","addressLocality":"Santosh Nagar","addressRegion":"Telangana","postalCode":"500059","addressCountry":"IN"},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=Zaman's%20Arabian%20Food%2C%20Fatima%20Shopping%20Plaza%2C%20I.S%20Sadan%2C%20CRIDA%20Rd%2C%20Santosh%20Nagar%2C%20Hyderabad%20500059","areaServed":{"@type":"City","name":"Hyderabad"},"acceptsReservations":"False"},{"@type":"Restaurant","@id":"https://zamans-arabian-food.vercel.app/branches#vijaya-nagar","name":"Zaman’s Arabian Food","image":"https://zamans-arabian-food.vercel.app/og-image.jpg","url":"https://zamans-arabian-food.vercel.app","servesCuisine":["Arabian","Afghani","Yemeni","Middle Eastern"],"priceRange":"₹₹","telephone":"+919849272686","address":{"@type":"PostalAddress","streetAddress":"Hayat Pacific, 1st Floor, Door No. 10-2-299/H2/H3, Syed Azam Colony, Vijaya Nagar Colony","addressLocality":"Vijaya Nagar Colony","addressRegion":"Telangana","postalCode":"500057","addressCountry":"IN"},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=Hayat%20Pacific%2C%2010-2-299%2FH2%2FH3%2C%20Syed%20Azam%20Colony%2C%20Vijaya%20Nagar%20Colony%2C%20Hyderabad%20500057","areaServed":{"@type":"City","name":"Hyderabad"},"acceptsReservations":"False"}]}</script>
 </head>
 <body data-page="menu">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header" data-header>
   <div class="header-inner">
-    <a class="wordmark" href="/">
-      <span class="wordmark__name">Zaman’s</span>
-      <span class="wordmark__sub">Arabian Food</span>
+    <a class="wordmark" href="/" aria-label="Zaman’s Arabian Food, home">
+      <svg class="wordmark__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+    <rect x="8" y="8" width="24" height="24" fill="none" stroke="#c9a44a" stroke-width="1.6"/>
+    <rect x="8" y="8" width="24" height="24" fill="none" stroke="#c9a44a" stroke-width="1.6" transform="rotate(45 20 20)"/>
+    <circle cx="20" cy="20" r="5" fill="#e0c46a"/>
+  </svg>
+      <span class="wordmark__text">
+        <span class="wordmark__name">Zaman’s</span>
+        <span class="wordmark__sub">Arabian Food</span>
+      </span>
     </a>
     <nav class="nav" aria-label="Primary"><a href="/" class="" data-i18n="nav_home">Home</a>
 <a href="/menu" class="" data-i18n="nav_menu" aria-current="page">Menu</a>
@@ -43,44 +57,423 @@
 <a href="/gallery" class="" data-i18n="nav_gallery">Gallery</a>
 <a href="/about" class="" data-i18n="nav_about">About</a>
 <a href="/contact" class="" data-i18n="nav_contact">Contact</a></nav>
-    <button type="button" class="cart-btn" data-cart-open data-i18n-aria="open_cart" aria-label="Open cart">
+    <button type="button" class="cart-btn" data-cart-open data-i18n-aria="open_cart" aria-label="Open cart" aria-haspopup="dialog">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 7h15l-1.5 9h-12L5 4H2"/><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
-      <span class="cart-count" data-cart-count>0</span>
+      <span class="cart-count" data-cart-count aria-hidden="true">0</span>
     </button>
-    <div class="lang-switch" role="group" aria-label="Language">
-      <button type="button" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" data-lang="ar" aria-pressed="false">ع</button>
-      <button type="button" data-lang="ur" aria-pressed="false">اردو</button>
+    <div class="lang-switch lang-switch--header" role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">عربي</button>
+      <button type="button" data-lang="ur" lang="ur" aria-pressed="false" aria-label="اردو">اردو</button>
     </div>
-    <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" data-i18n-aria="open_menu" aria-label="Open menu">
+    <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-drawer" data-i18n-aria="open_menu" aria-label="Open menu">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
-  <div class="nav-drawer" data-nav-drawer><a href="/" class="" data-i18n="nav_home">Home</a>
+  <div class="nav-drawer" id="nav-drawer" data-nav-drawer><div><div class="nav-drawer__inner">
+    <a href="/" class="" data-i18n="nav_home">Home</a>
 <a href="/menu" class="" data-i18n="nav_menu" aria-current="page">Menu</a>
 <a href="/branches" class="" data-i18n="nav_branches">Branches</a>
 <a href="/order" class="" data-i18n="nav_order">Order Online</a>
 <a href="/party" class="" data-i18n="nav_party">Party Orders</a>
 <a href="/gallery" class="" data-i18n="nav_gallery">Gallery</a>
 <a href="/about" class="" data-i18n="nav_about">About</a>
-<a href="/contact" class="" data-i18n="nav_contact">Contact</a></div>
+<a href="/contact" class="" data-i18n="nav_contact">Contact</a>
+    <div class="drawer-lang"><span data-i18n="language">Language</span><div class="lang-switch " role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">عربي</button>
+      <button type="button" data-lang="ur" lang="ur" aria-pressed="false" aria-label="اردو">اردو</button>
+    </div></div>
+  </div></div></div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
-<main id="main"><section class="page-hero"><div class="wrap">
+<main id="main" tabindex="-1"><section class="page-hero"><svg class="page-hero__star" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><path d="M200.00,4.00L254.00,69.62L338.59,61.41L330.38,146.00L396.00,200.00L330.38,254.00L338.59,338.59L254.00,330.38L200.00,396.00L146.00,330.38L61.41,338.59L69.62,254.00L4.00,200.00L69.62,146.00L61.41,61.41L146.00,69.62Z" fill="none" stroke="#e0c46a" stroke-width="2"/><path d="M200.00,60.00L238.57,106.87L298.99,101.01L293.13,161.43L340.00,200.00L293.13,238.57L298.99,298.99L238.57,293.13L200.00,340.00L161.43,293.13L101.01,298.99L106.87,238.57L60.00,200.00L106.87,161.43L101.01,101.01L161.43,106.87Z" fill="none" stroke="#e0c46a" stroke-width="1.5"/><circle cx="200" cy="200" r="70" fill="none" stroke="#e0c46a" stroke-width="1.2"/></svg><div class="wrap">
     <div class="kicker">Our menu</div>
     <h1>A searchable reference menu</h1>
-    <p class="lede" style="color:var(--cream-200);max-width:40rem">Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.</p>
+    <p class="lede">Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.</p>
   </div></section>
-  <section class="section"><div class="wrap">
-    <div class="menu-tools">
+  <section class="section" style="padding-top:1.5rem"><div class="wrap">
+    <div class="menu-tools menu-tools--sticky">
       <label class="visually-hidden" for="menu-search" data-i18n="search_placeholder">Search the menu</label>
-      <input class="search" id="menu-search" type="search" data-menu-search data-i18n-placeholder="search_placeholder" placeholder="Search the menu" autocomplete="off">
-      <div class="chips" role="tablist" aria-label="Menu categories"><button type="button" class="chip" data-chip="" aria-pressed="true" data-i18n="all">All</button><button type="button" class="chip" data-chip="starters" aria-pressed="false">Arabian starters and snacks</button><button type="button" class="chip" data-chip="kababs" aria-pressed="false">Kababs and fish</button><button type="button" class="chip" data-chip="gravies" aria-pressed="false">Arabian and Afghani gravies</button><button type="button" class="chip" data-chip="breads" aria-pressed="false">Arabian breads</button><button type="button" class="chip" data-chip="grills" aria-pressed="false">Arabian grills and Faham</button><button type="button" class="chip" data-chip="rice" aria-pressed="false">Arabian rice and mutton specialities</button><button type="button" class="chip" data-chip="combos" aria-pressed="false">Single-person combo meals</button><button type="button" class="chip" data-chip="desserts" aria-pressed="false">Arabian desserts</button><button type="button" class="chip" data-chip="drinks" aria-pressed="false">Mojitos and refreshments</button></div>
+      <div class="search-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input class="search" id="menu-search" type="search" data-menu-search data-i18n-placeholder="search_placeholder" placeholder="Search the menu" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div class="chips" role="group" aria-label="Menu categories"><button type="button" class="chip" data-chip="" aria-pressed="true" data-i18n="all">All</button><button type="button" class="chip" data-chip="starters" aria-pressed="false">Arabian starters and snacks</button><button type="button" class="chip" data-chip="kababs" aria-pressed="false">Kababs and fish</button><button type="button" class="chip" data-chip="gravies" aria-pressed="false">Arabian and Afghani gravies</button><button type="button" class="chip" data-chip="breads" aria-pressed="false">Arabian breads</button><button type="button" class="chip" data-chip="grills" aria-pressed="false">Arabian grills and Faham</button><button type="button" class="chip" data-chip="rice" aria-pressed="false">Arabian rice and mutton specialities</button><button type="button" class="chip" data-chip="combos" aria-pressed="false">Single-person combo meals</button><button type="button" class="chip" data-chip="desserts" aria-pressed="false">Arabian desserts</button><button type="button" class="chip" data-chip="drinks" aria-pressed="false">Mojitos and refreshments</button></div>
+      <p class="menu-count" data-menu-count aria-live="polite">73 dishes shown</p>
     </div>
     <p class="note" data-i18n="prices_vary">Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.</p>
-    <div data-menu-root></div>
+    <div data-menu-root data-ssr><section class="menu-section" id="cat-starters"><h2>Arabian starters and snacks <small>7</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-STA-FOUL" style="--i:0">
+          <div class="menu-item__name">Foul</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-STA-HUMMUS" style="--i:1">
+          <div class="menu-item__name">Hummus</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-STA-FALAFEL" style="--i:2">
+          <div class="menu-item__name">Falafel</div>
+          <div class="menu-item__price">₹15 / piece</div>
+          <div class="menu-item__meta">per piece</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-STA-MUTABBAQ-BEEF" style="--i:3">
+          <div class="menu-item__name">Beef Mutabbaq</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-STA-MUTABBAQ-CHICK" style="--i:4">
+          <div class="menu-item__name">Chicken Mutabbaq</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-STA-SAMBOSA-BEEF" style="--i:5">
+          <div class="menu-item__name">Afghani Beef Kheema Sambosa</div>
+          <div class="menu-item__price">₹30</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-STA-SAMBOSA-CHICK" style="--i:6">
+          <div class="menu-item__name">Afghani Chicken Sambosa</div>
+          <div class="menu-item__price">₹30</div>
+          <div class="menu-item__meta"></div>
+          
+        </li></ul></section><section class="menu-section" id="cat-kababs"><h2>Kababs and fish <small>9</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-KAB-MUTTON-BOTI" style="--i:7">
+          <div class="menu-item__name">Mutton Boti Kabab</div>
+          <div class="menu-item__price">₹420</div>
+          <div class="menu-item__meta">8 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-TALAWA" style="--i:8">
+          <div class="menu-item__name">Mutton Talawa Gosht</div>
+          <div class="menu-item__price">₹550</div>
+          <div class="menu-item__meta">250 g</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-SEEKH-HALF" style="--i:9">
+          <div class="menu-item__name">Beef Seekh Kabab</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-SEEKH-FULL" style="--i:10">
+          <div class="menu-item__name">Beef Seekh Kabab</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-RESHMI-5" style="--i:11">
+          <div class="menu-item__name">Chicken Reshmi Kabab</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta">5 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-RESHMI-8" style="--i:12">
+          <div class="menu-item__name">Chicken Reshmi Kabab</div>
+          <div class="menu-item__price">₹360</div>
+          <div class="menu-item__meta">8 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-CHAPLI" style="--i:13">
+          <div class="menu-item__name">Chapli Kabab</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta">2 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-FISH-CRISPY" style="--i:14">
+          <div class="menu-item__name">Crispy Fish Fry</div>
+          <div class="menu-item__price">₹380</div>
+          <div class="menu-item__meta">12 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-KAB-FISH-BBQ" style="--i:15">
+          <div class="menu-item__name">Barbeque Fish</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta"></div>
+          
+        </li></ul></section><section class="menu-section" id="cat-gravies"><h2>Arabian and Afghani gravies <small>8</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-GRV-MUTTON-GOSHT" style="--i:16">
+          <div class="menu-item__name">Afghani Mutton Gosht</div>
+          <div class="menu-item__price">₹550</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-MALAI-HALF" style="--i:17">
+          <div class="menu-item__name">Afghani Malai Chicken</div>
+          <div class="menu-item__price">₹250</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-MALAI-FULL" style="--i:18">
+          <div class="menu-item__name">Afghani Malai Chicken</div>
+          <div class="menu-item__price">₹400</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-SHORBA-HALF" style="--i:19">
+          <div class="menu-item__name">Afghani Beef Shorba</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-SHORBA-FULL" style="--i:20">
+          <div class="menu-item__name">Afghani Beef Shorba</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-TURKISH-BOTI" style="--i:21">
+          <div class="menu-item__name">Turkish Beef Boti</div>
+          <div class="menu-item__price">₹380</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-MUTTON-FASAH" style="--i:22">
+          <div class="menu-item__name">Mutton Fasah</div>
+          <div class="menu-item__price">₹420</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRV-CHICKEN-BARRA" style="--i:23">
+          <div class="menu-item__name">Chicken Barra</div>
+          <div class="menu-item__price">₹420</div>
+          <div class="menu-item__meta"></div>
+          
+        </li></ul></section><section class="menu-section" id="cat-breads"><h2>Arabian breads <small>5</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-BRD-NAAN-S" style="--i:24">
+          <div class="menu-item__name">Arabian Naan</div>
+          <div class="menu-item__price">₹30</div>
+          <div class="menu-item__meta">Small</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-BRD-NAAN-M" style="--i:25">
+          <div class="menu-item__name">Arabian Naan</div>
+          <div class="menu-item__price">₹50</div>
+          <div class="menu-item__meta">Medium</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-BRD-NAAN-L" style="--i:26">
+          <div class="menu-item__name">Arabian Naan</div>
+          <div class="menu-item__price">₹70</div>
+          <div class="menu-item__meta">Large</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-BRD-TAMEEZ" style="--i:27">
+          <div class="menu-item__name">Tameez</div>
+          <div class="menu-item__price">₹80</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-BRD-RUMALI" style="--i:28">
+          <div class="menu-item__name">Rumali Roti</div>
+          <div class="menu-item__price">₹20</div>
+          <div class="menu-item__meta"></div>
+          
+        </li></ul></section><section class="menu-section" id="cat-grills"><h2>Arabian grills and Faham <small>4</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-GRL-CHICK-HALF" style="--i:29">
+          <div class="menu-item__name">Grill Chicken</div>
+          <div class="menu-item__price">₹300</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRL-CHICK-FULL" style="--i:30">
+          <div class="menu-item__name">Grill Chicken</div>
+          <div class="menu-item__price">₹500</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRL-FAHAM-HALF" style="--i:31">
+          <div class="menu-item__name">Faham Chicken</div>
+          <div class="menu-item__price">₹300</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-GRL-FAHAM-FULL" style="--i:32">
+          <div class="menu-item__name">Faham Chicken</div>
+          <div class="menu-item__price">₹500</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li></ul></section><section class="menu-section" id="cat-rice"><h2>Arabian rice and mutton specialities <small>13</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-RIC-BUKHARI-1L" style="--i:33">
+          <div class="menu-item__name">Bukhari Rice</div>
+          <div class="menu-item__price">₹150</div>
+          <div class="menu-item__meta">1 litre</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-BUKHARI-15L" style="--i:34">
+          <div class="menu-item__name">Bukhari Rice</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta">1.5 litres</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-MANDI" style="--i:35">
+          <div class="menu-item__name">Mandi Rice</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-PULAO" style="--i:36">
+          <div class="menu-item__name">Pulao Rice</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-HANEETH-1" style="--i:37">
+          <div class="menu-item__name">Mutton Haneeth</div>
+          <div class="menu-item__price">₹300</div>
+          <div class="menu-item__meta">1 piece</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-HANEETH-2" style="--i:38">
+          <div class="menu-item__name">Mutton Haneeth</div>
+          <div class="menu-item__price">₹550</div>
+          <div class="menu-item__meta">2 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-HANEETH-MANDI-1" style="--i:39">
+          <div class="menu-item__name">Mutton Haneeth Mandi</div>
+          <div class="menu-item__price">₹480</div>
+          <div class="menu-item__meta">1 piece</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-HANEETH-MANDI-2" style="--i:40">
+          <div class="menu-item__name">Mutton Haneeth Mandi</div>
+          <div class="menu-item__price">₹720</div>
+          <div class="menu-item__meta">2 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-LEG-MANDI" style="--i:41">
+          <div class="menu-item__name">Mutton Leg Mandi</div>
+          <div class="menu-item__price">₹1,750</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-SHOULDER-MANDI" style="--i:42">
+          <div class="menu-item__name">Mutton Shoulder Mandi</div>
+          <div class="menu-item__price">₹1,200</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-BEEF-PULAO-HALF" style="--i:43">
+          <div class="menu-item__name">Afghani Beef Pulao</div>
+          <div class="menu-item__price">₹340</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-BEEF-PULAO-FULL" style="--i:44">
+          <div class="menu-item__name">Afghani Beef Pulao</div>
+          <div class="menu-item__price">₹500</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-RIC-BBQ-FISH-MANDI" style="--i:45">
+          <div class="menu-item__name">BBQ Fish Mandi</div>
+          <div class="menu-item__price">₹699</div>
+          <div class="menu-item__meta">Reference price as listed on Zomato.</div>
+          
+        </li></ul></section><section class="menu-section" id="cat-combos"><h2>Single-person combo meals <small>6</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-CBO-FAHAM" style="--i:46">
+          <div class="menu-item__name">Rice + BBQ Faham Chicken</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta">4 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-CBO-SEEKH" style="--i:47">
+          <div class="menu-item__name">Rice + Beef Seekh Kabab</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-CBO-HANEETH" style="--i:48">
+          <div class="menu-item__name">Rice + Mutton Haneeth</div>
+          <div class="menu-item__price">₹390</div>
+          <div class="menu-item__meta">1 piece</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-CBO-CHAPLI" style="--i:49">
+          <div class="menu-item__name">Rice + Chapli Kabab</div>
+          <div class="menu-item__price">₹220</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-CBO-BOTI" style="--i:50">
+          <div class="menu-item__name">Rice + Mutton Boti Kabab</div>
+          <div class="menu-item__price">₹250</div>
+          <div class="menu-item__meta">4 pieces</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-CBO-SHORBA" style="--i:51">
+          <div class="menu-item__name">Rice + Half Beef Shorba</div>
+          <div class="menu-item__price">₹310</div>
+          <div class="menu-item__meta"></div>
+          
+        </li></ul></section><section class="menu-section" id="cat-desserts"><h2>Arabian desserts <small>8</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-DST-UMM-HALF" style="--i:52">
+          <div class="menu-item__name">Umm Ali</div>
+          <div class="menu-item__price">₹180</div>
+          <div class="menu-item__meta">Half</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-UMM-FULL" style="--i:53">
+          <div class="menu-item__name">Umm Ali</div>
+          <div class="menu-item__price">₹300</div>
+          <div class="menu-item__meta">Full</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-KUNAF-CREAM" style="--i:54">
+          <div class="menu-item__name">Cream Kunafa</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-KUNAF-CHEESE" style="--i:55">
+          <div class="menu-item__name">Cheese Cream Kunafa</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-KUNAF-CHOC" style="--i:56">
+          <div class="menu-item__name">Chocolate Kunafa</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-KUNAF-STRAW" style="--i:57">
+          <div class="menu-item__name">Strawberry Kunafa</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-KUNAF-BLUE" style="--i:58">
+          <div class="menu-item__name">Blueberry Kunafa</div>
+          <div class="menu-item__price">₹320</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DST-KUNAF-MANGO" style="--i:59">
+          <div class="menu-item__name">Mango Kunafa</div>
+          <div class="menu-item__price">₹400</div>
+          <div class="menu-item__meta">Reference price as listed on Swiggy.</div>
+          
+        </li></ul></section><section class="menu-section" id="cat-drinks"><h2>Mojitos and refreshments <small>13</small></h2><ul class="menu-list"><li class="menu-item" data-item-id="ZAF-DRK-VIRGIN" style="--i:60">
+          <div class="menu-item__name">Virgin Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-KALA" style="--i:61">
+          <div class="menu-item__name">Kala Khatta Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-PASSION" style="--i:62">
+          <div class="menu-item__name">Passion Fruit Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-STRAW" style="--i:63">
+          <div class="menu-item__name">Strawberry Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-CRAN" style="--i:64">
+          <div class="menu-item__name">Cranberry Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-APPLE" style="--i:65">
+          <div class="menu-item__name">Green Apple Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-ORANGE" style="--i:66">
+          <div class="menu-item__name">Orange Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-BLACK" style="--i:67">
+          <div class="menu-item__name">Blackcurrant Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-KIWI" style="--i:68">
+          <div class="menu-item__name">Kiwi Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-LAGOON" style="--i:69">
+          <div class="menu-item__name">Blue Lagoon Mojito</div>
+          <div class="menu-item__price">₹90–130</div>
+          <div class="menu-item__meta">Listed as ₹90–130; the final price is confirmed by the branch.</div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-SULEMANI" style="--i:70">
+          <div class="menu-item__name">Sulemani Tea</div>
+          <div class="menu-item__price">₹20</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-GHAWA" style="--i:71">
+          <div class="menu-item__name">Yamani Ghawa</div>
+          <div class="menu-item__price">₹30</div>
+          <div class="menu-item__meta"></div>
+          
+        </li><li class="menu-item" data-item-id="ZAF-DRK-DATES" style="--i:72">
+          <div class="menu-item__name">Dates</div>
+          <div class="menu-item__price">₹15 / piece</div>
+          <div class="menu-item__meta">per piece</div>
+          
+        </li></ul></section></div>
+    <div class="actions" style="margin-top:1rem"><a class="btn btn--gold" href="/order"><span data-i18n="cta_order">Order online</span> <span class="arrow" aria-hidden="true">→</span></a></div>
   </div></section>
   <script type="application/json" id="seed-menu">{"disclaimer":"Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.","updatedAt":0,"categories":[{"id":"starters","name":"Arabian starters and snacks","order":1},{"id":"kababs","name":"Kababs and fish","order":2},{"id":"gravies","name":"Arabian and Afghani gravies","order":3},{"id":"breads","name":"Arabian breads","order":4},{"id":"grills","name":"Arabian grills and Faham","order":5},{"id":"rice","name":"Arabian rice and mutton specialities","order":6},{"id":"combos","name":"Single-person combo meals","order":7},{"id":"desserts","name":"Arabian desserts","order":8},{"id":"drinks","name":"Mojitos and refreshments","order":9}],"items":[{"id":"ZAF-STA-FOUL","name":"Foul","category":"starters","portion":"","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-STA-HUMMUS","name":"Hummus","category":"starters","portion":"","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-STA-FALAFEL","name":"Falafel","category":"starters","portion":"","unit":"piece","websitePrice":15,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-STA-MUTABBAQ-BEEF","name":"Beef Mutabbaq","category":"starters","portion":"","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-STA-MUTABBAQ-CHICK","name":"Chicken Mutabbaq","category":"starters","portion":"","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-STA-SAMBOSA-BEEF","name":"Afghani Beef Kheema Sambosa","category":"starters","portion":"","unit":"","websitePrice":30,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-STA-SAMBOSA-CHICK","name":"Afghani Chicken Sambosa","category":"starters","portion":"","unit":"","websitePrice":30,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-MUTTON-BOTI","name":"Mutton Boti Kabab","category":"kababs","portion":"8 pieces","unit":"","websitePrice":420,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-TALAWA","name":"Mutton Talawa Gosht","category":"kababs","portion":"250 g","unit":"","websitePrice":550,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-SEEKH-HALF","name":"Beef Seekh Kabab","category":"kababs","portion":"Half","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-SEEKH-FULL","name":"Beef Seekh Kabab","category":"kababs","portion":"Full","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-RESHMI-5","name":"Chicken Reshmi Kabab","category":"kababs","portion":"5 pieces","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-RESHMI-8","name":"Chicken Reshmi Kabab","category":"kababs","portion":"8 pieces","unit":"","websitePrice":360,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-CHAPLI","name":"Chapli Kabab","category":"kababs","portion":"2 pieces","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-FISH-CRISPY","name":"Crispy Fish Fry","category":"kababs","portion":"12 pieces","unit":"","websitePrice":380,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-KAB-FISH-BBQ","name":"Barbeque Fish","category":"kababs","portion":"","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-MUTTON-GOSHT","name":"Afghani Mutton Gosht","category":"gravies","portion":"","unit":"","websitePrice":550,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-MALAI-HALF","name":"Afghani Malai Chicken","category":"gravies","portion":"Half","unit":"","websitePrice":250,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-MALAI-FULL","name":"Afghani Malai Chicken","category":"gravies","portion":"Full","unit":"","websitePrice":400,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-SHORBA-HALF","name":"Afghani Beef Shorba","category":"gravies","portion":"Half","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-SHORBA-FULL","name":"Afghani Beef Shorba","category":"gravies","portion":"Full","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-TURKISH-BOTI","name":"Turkish Beef Boti","category":"gravies","portion":"","unit":"","websitePrice":380,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-MUTTON-FASAH","name":"Mutton Fasah","category":"gravies","portion":"","unit":"","websitePrice":420,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRV-CHICKEN-BARRA","name":"Chicken Barra","category":"gravies","portion":"","unit":"","websitePrice":420,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-BRD-NAAN-S","name":"Arabian Naan","category":"breads","portion":"Small","unit":"","websitePrice":30,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-BRD-NAAN-M","name":"Arabian Naan","category":"breads","portion":"Medium","unit":"","websitePrice":50,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-BRD-NAAN-L","name":"Arabian Naan","category":"breads","portion":"Large","unit":"","websitePrice":70,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-BRD-TAMEEZ","name":"Tameez","category":"breads","portion":"","unit":"","websitePrice":80,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-BRD-RUMALI","name":"Rumali Roti","category":"breads","portion":"","unit":"","websitePrice":20,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRL-CHICK-HALF","name":"Grill Chicken","category":"grills","portion":"Half","unit":"","websitePrice":300,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRL-CHICK-FULL","name":"Grill Chicken","category":"grills","portion":"Full","unit":"","websitePrice":500,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRL-FAHAM-HALF","name":"Faham Chicken","category":"grills","portion":"Half","unit":"","websitePrice":300,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-GRL-FAHAM-FULL","name":"Faham Chicken","category":"grills","portion":"Full","unit":"","websitePrice":500,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-BUKHARI-1L","name":"Bukhari Rice","category":"rice","portion":"1 litre","unit":"","websitePrice":150,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"unspecified","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-BUKHARI-15L","name":"Bukhari Rice","category":"rice","portion":"1.5 litres","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"unspecified","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-MANDI","name":"Mandi Rice","category":"rice","portion":"","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"unspecified","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-PULAO","name":"Pulao Rice","category":"rice","portion":"","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"unspecified","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-HANEETH-1","name":"Mutton Haneeth","category":"rice","portion":"1 piece","unit":"","websitePrice":300,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-HANEETH-2","name":"Mutton Haneeth","category":"rice","portion":"2 pieces","unit":"","websitePrice":550,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-HANEETH-MANDI-1","name":"Mutton Haneeth Mandi","category":"rice","portion":"1 piece","unit":"","websitePrice":480,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-HANEETH-MANDI-2","name":"Mutton Haneeth Mandi","category":"rice","portion":"2 pieces","unit":"","websitePrice":720,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-LEG-MANDI","name":"Mutton Leg Mandi","category":"rice","portion":"","unit":"","websitePrice":1750,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-SHOULDER-MANDI","name":"Mutton Shoulder Mandi","category":"rice","portion":"","unit":"","websitePrice":1200,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-BEEF-PULAO-HALF","name":"Afghani Beef Pulao","category":"rice","portion":"Half","unit":"","websitePrice":340,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-BEEF-PULAO-FULL","name":"Afghani Beef Pulao","category":"rice","portion":"Full","unit":"","websitePrice":500,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-RIC-BBQ-FISH-MANDI","name":"BBQ Fish Mandi","category":"rice","portion":"","unit":"","websitePrice":699,"priceMin":null,"priceMax":null,"priceNote":"Reference price as listed on Zomato.","description":"","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-CBO-FAHAM","name":"Rice + BBQ Faham Chicken","category":"combos","portion":"4 pieces","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"Rice options include Bukhari or Mandi rice, confirmed with the branch.","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-CBO-SEEKH","name":"Rice + Beef Seekh Kabab","category":"combos","portion":"","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"Rice options include Bukhari or Mandi rice, confirmed with the branch.","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-CBO-HANEETH","name":"Rice + Mutton Haneeth","category":"combos","portion":"1 piece","unit":"","websitePrice":390,"priceMin":null,"priceMax":null,"priceNote":"","description":"Rice options include Bukhari or Mandi rice, confirmed with the branch.","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-CBO-CHAPLI","name":"Rice + Chapli Kabab","category":"combos","portion":"","unit":"","websitePrice":220,"priceMin":null,"priceMax":null,"priceNote":"","description":"Rice options include Bukhari or Mandi rice, confirmed with the branch.","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-CBO-BOTI","name":"Rice + Mutton Boti Kabab","category":"combos","portion":"4 pieces","unit":"","websitePrice":250,"priceMin":null,"priceMax":null,"priceNote":"","description":"Rice options include Bukhari or Mandi rice, confirmed with the branch.","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-CBO-SHORBA","name":"Rice + Half Beef Shorba","category":"combos","portion":"","unit":"","websitePrice":310,"priceMin":null,"priceMax":null,"priceNote":"","description":"Rice options include Bukhari or Mandi rice, confirmed with the branch.","dietary":"non-vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-UMM-HALF","name":"Umm Ali","category":"desserts","portion":"Half","unit":"","websitePrice":180,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-UMM-FULL","name":"Umm Ali","category":"desserts","portion":"Full","unit":"","websitePrice":300,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-KUNAF-CREAM","name":"Cream Kunafa","category":"desserts","portion":"","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-KUNAF-CHEESE","name":"Cheese Cream Kunafa","category":"desserts","portion":"","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-KUNAF-CHOC","name":"Chocolate Kunafa","category":"desserts","portion":"","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-KUNAF-STRAW","name":"Strawberry Kunafa","category":"desserts","portion":"","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-KUNAF-BLUE","name":"Blueberry Kunafa","category":"desserts","portion":"","unit":"","websitePrice":320,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DST-KUNAF-MANGO","name":"Mango Kunafa","category":"desserts","portion":"","unit":"","websitePrice":400,"priceMin":null,"priceMax":null,"priceNote":"Reference price as listed on Swiggy.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-VIRGIN","name":"Virgin Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-KALA","name":"Kala Khatta Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-PASSION","name":"Passion Fruit Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-STRAW","name":"Strawberry Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-CRAN","name":"Cranberry Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-APPLE","name":"Green Apple Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-ORANGE","name":"Orange Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-BLACK","name":"Blackcurrant Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-KIWI","name":"Kiwi Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-LAGOON","name":"Blue Lagoon Mojito","category":"drinks","portion":"","unit":"","websitePrice":110,"priceMin":90,"priceMax":130,"priceNote":"Listed as ₹90–130; the final price is confirmed by the branch.","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-SULEMANI","name":"Sulemani Tea","category":"drinks","portion":"","unit":"","websitePrice":20,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-GHAWA","name":"Yamani Ghawa","category":"drinks","portion":"","unit":"","websitePrice":30,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false},{"id":"ZAF-DRK-DATES","name":"Dates","category":"drinks","portion":"","unit":"piece","websitePrice":15,"priceMin":null,"priceMax":null,"priceNote":"","description":"","dietary":"vegetarian","available":true,"branches":["santosh-nagar","vijaya-nagar"],"bestseller":false}]}</script></main>
 <footer class="site-footer">
+  <div class="pattern-bg" aria-hidden="true"></div>
   <div class="wrap footer-grid">
     <div>
       <div class="footer-brand">Zaman’s Arabian Food</div>
@@ -89,7 +482,7 @@
     </div>
     
     <div>
-      <h3 style="color:var(--cream-50);font-size:1.25rem">Santosh Nagar</h3>
+      <h2 class="footer-h">Santosh Nagar</h2>
       <p>D.No. 17-1-210/2/C/6, Fatima Shopping Plaza<br>I.S Sadan, CRIDA Road<br>Santosh Nagar, Hyderabad, Telangana 500059</p>
       <p><a href="tel:+919100043090">+91 91000 43090</a><br>
       <a href="https://wa.me/919100043090" rel="noopener" target="_blank" data-i18n="cta_whatsapp">WhatsApp</a>
@@ -97,7 +490,7 @@
       <p class="muted">Opening hours are taken from public listings and should be confirmed with the branch.<br>1 PM – 12 midnight</p>
     </div>
     <div>
-      <h3 style="color:var(--cream-50);font-size:1.25rem">Vijaya Nagar Colony</h3>
+      <h2 class="footer-h">Vijaya Nagar Colony</h2>
       <p>Hayat Pacific, 1st Floor, Door No. 10-2-299/H2/H3<br>Syed Azam Colony, Vijaya Nagar Colony<br>Hyderabad, Telangana 500057</p>
       <p><a href="tel:+919849272686">+91 98492 72686</a><br>
       <a href="https://wa.me/919849272686" rel="noopener" target="_blank" data-i18n="cta_whatsapp">WhatsApp</a>
@@ -106,24 +499,25 @@
     </div>
   </div>
   <div class="wrap footer-copy">
-    <span>Hyderabad</span>
+    <span>Hyderabad, Telangana</span>
     <span><span data-i18n="powered">Powered by</span> <a href="https://amersphere.com" target="_blank" rel="noopener">Amersphere.com</a></span>
   </div>
 </footer>
-<div class="cart-drawer" data-cart-drawer hidden-open>
+<div class="cart-drawer" data-cart-drawer>
     <div class="cart-drawer__shade" data-cart-shade></div>
-    <aside class="cart-drawer__panel" aria-label="Cart">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem">
-        <h2 data-i18n="cart">Your cart</h2>
-        <button type="button" class="icon-btn" data-cart-close aria-label="Close" style="color:var(--emerald-900);border-color:var(--line)">×</button>
+    <aside class="cart-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <div class="cart-drawer__head">
+        <h2 id="cart-title" data-i18n="cart">Your cart</h2>
+        <button type="button" class="icon-btn" data-cart-close aria-label="Close cart">×</button>
       </div>
-      <div data-cart-lines></div>
+      <div data-cart-lines aria-live="polite"></div>
       <div class="cart-total"><span data-i18n="total">Reference total</span><span data-cart-total>₹0</span></div>
-      <p class="muted" data-i18n="prices_vary">Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.</p>
-      <a class="btn btn--gold" href="/order" data-i18n="checkout">Send order on WhatsApp</a>
+      <p class="muted" style="font-size:0.85rem" data-i18n="prices_vary">Prices shown are reference menu prices and may vary by branch, portion and whether you order in person, online, or through a delivery app. Please confirm with the branch.</p>
+      <a class="btn btn--gold" href="/order#order-form" data-cart-checkout><span data-i18n="checkout">Send order on WhatsApp</span></a>
     </aside>
   </div>
+  <button type="button" class="cart-fab" data-cart-fab aria-label="Open cart"><span><span data-i18n="view_cart">View cart</span> · <span data-fab-count>0</span></span><b data-fab-total>₹0</b></button>
 <script>window.__ZAMANS_BRANCHES = [{"id":"santosh-nagar","name":"Santosh Nagar","whatsapp":"919100043090","phoneTel":"+919100043090"},{"id":"vijaya-nagar","name":"Vijaya Nagar Colony","whatsapp":"919849272686","phoneTel":"+919849272686"}];</script>
-  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/site.js?v=9769811e7e" defer></script>
 </body>
 </html>

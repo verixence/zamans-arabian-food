@@ -46,6 +46,30 @@ try {
     await overflowCheck(mobilePage, `iPhone 14 ${path}`);
   }
 
+  // Regression: Arabic/Urdu (RTL) must not widen the page (the off-canvas skip link did, on iOS).
+  for (const lang of ["ar", "ur"]) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    await ctx.addInitScript((l) => localStorage.setItem("zamans-lang", l), lang);
+    const pg = await ctx.newPage();
+    for (const path of ["/", "/menu", "/order", "/party", "/contact"]) {
+      await pg.goto(base + path, { waitUntil: "networkidle" });
+      const m = await pg.evaluate(() => ({ dir: document.documentElement.dir, iw: innerWidth, sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
+      ok(`${lang} ${path}: RTL without overflow`, m.dir === "rtl" && m.iw === 390 && m.sw <= m.cw + 1, JSON.stringify(m));
+    }
+    await ctx.close();
+  }
+  for (const [name, bt] of [["webkit", webkit]]) {
+    let wb;
+    try { wb = await bt.launch(); } catch (e) { ok(`${name} available`, true, "skipped: " + e.message.split("\n")[0]); continue; }
+    const ctx = await wb.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true });
+    await ctx.addInitScript(() => localStorage.setItem("zamans-lang", "ar"));
+    const pg = await ctx.newPage();
+    await pg.goto(base + "/", { waitUntil: "networkidle" });
+    const m = await pg.evaluate(() => ({ sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
+    ok(`${name} Arabic home: no horizontal overflow`, m.sw <= m.cw + 1, JSON.stringify(m));
+    await wb.close();
+  }
+
   const desk = await desktop.newPage();
   await desk.goto(base + "/", { waitUntil: "networkidle" });
   await overflowCheck(desk, "desktop home");
@@ -62,6 +86,10 @@ try {
   // Order WhatsApp link
   await desk.goto(base + "/order", { waitUntil: "networkidle" });
   await desk.waitForSelector(".menu-item__add");
+  ok("delivery address hidden for takeaway", !(await desk.locator("[data-address-field]").isVisible()));
+  await desk.selectOption("#order-fulfillment", "delivery");
+  ok("delivery address shown for delivery", await desk.locator("[data-address-field]").isVisible());
+  await desk.selectOption("#order-fulfillment", "takeaway");
   await desk.selectOption("[data-branch-select]", "santosh-nagar");
   await desk.fill("#order-name", "Test Guest");
   await desk.fill("#order-mobile", "9876543210");

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#0b221a"/>
-  <path d="M12 46 V22 Q32 8 52 22 V46 Q32 58 12 46 Z" fill="none" stroke="#c9a44a" stroke-width="2.2"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#fbf7ef">Z</text>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e7c2"/><stop offset="0.5" stop-color="#e0c46a"/><stop offset="1" stop-color="#a8842e"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="#0b221a"/>
+  <path d="M32.00,7.00L38.89,15.37L49.68,14.32L48.63,25.11L57.00,32.00L48.63,38.89L49.68,49.68L38.89,48.63L32.00,57.00L25.11,48.63L14.32,49.68L15.37,38.89L7.00,32.00L15.37,25.11L14.32,14.32L25.11,15.37Z" fill="url(#g)"/>
+  <path d="M32.00,16.00L36.41,21.36L43.31,20.69L42.64,27.59L48.00,32.00L42.64,36.41L43.31,43.31L36.41,42.64L32.00,48.00L27.59,42.64L20.69,43.31L21.36,36.41L16.00,32.00L21.36,27.59L20.69,20.69L27.59,21.36Z" fill="#0b221a"/>
+  <circle cx="32" cy="32" r="6.5" fill="url(#g)"/>
 </svg>
