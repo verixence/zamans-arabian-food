@@ -97,9 +97,12 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   --dir: 1;
+  --marquee-h: 3.6rem;
+  --hero-h: clamp(24rem, calc(100vh - var(--header-h) - var(--marquee-h)), 56rem);
   color-scheme: light;
 }
 [dir="rtl"] { --dir: -1; }
+@supports (height: 100svh) { :root { --hero-h: clamp(24rem, calc(100svh - var(--header-h) - var(--marquee-h)), 56rem); } }
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -324,30 +327,66 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 }
 .nav a[aria-current="page"], .nav a:hover { color: var(--gold-400); }
 .nav a[aria-current="page"]::after, .nav a:hover::after { transform: scaleX(1); }
+/* Mobile menu: full-height panel with backdrop (outside the header, above everything incl. 3D ornaments) */
 .nav-drawer {
-  display: grid;
-  grid-template-rows: 0fr;
-  background: var(--emerald-900);
-  transition: grid-template-rows 0.45s var(--ease-out);
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  visibility: hidden;
+  pointer-events: none;
+  transition: visibility 0s linear 0.5s;
 }
-.nav-drawer > div { overflow: hidden; min-height: 0; }
-.nav-drawer.is-open { grid-template-rows: 1fr; border-top: 1px solid var(--line); }
-.nav-drawer__inner { padding: 0.4rem 1.15rem 1.2rem; }
+.nav-drawer.is-open { visibility: visible; pointer-events: auto; transition-delay: 0s; }
+.nav-drawer__shade {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 20, 15, 0.62);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.nav-drawer.is-open .nav-drawer__shade { opacity: 1; }
+.nav-drawer__panel {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: min(22rem, 88vw);
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(90% 50% at 100% 0%, rgba(201, 164, 74, 0.16), transparent 60%),
+    var(--emerald-950);
+  border-inline-start: 1px solid var(--line);
+  padding: max(0.75rem, env(safe-area-inset-top)) 1.25rem max(1.25rem, env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: var(--shadow-lg);
+  transform: translate3d(calc(var(--dir) * 100%), 0, 0);
+  transition: transform 0.5s var(--ease-out);
+}
+.nav-drawer.is-open .nav-drawer__panel { transform: translate3d(0, 0, 0); }
+.nav-drawer__head { display: flex; justify-content: space-between; align-items: center; min-height: 3.2rem; margin-bottom: 0.6rem; }
+.nav-drawer__mark { width: 2.2rem; height: 2.2rem; }
+.nav-drawer .icon-btn { font-size: 1.5rem; line-height: 1; }
+.nav-drawer__inner { display: flex; flex-direction: column; }
 .nav-drawer a {
   display: flex;
   align-items: center;
   justify-content: space-between;
   text-decoration: none;
   color: var(--cream-100);
-  padding: 0.8rem 0;
-  font-size: 1.05rem;
+  padding: 0.85rem 0;
+  font-size: 1.08rem;
   border-bottom: 1px solid rgba(232, 215, 176, 0.12);
   opacity: 0;
-  transform: translateX(calc(var(--dir) * -14px));
+  transform: translateX(calc(var(--dir) * 18px));
   transition: opacity 0.35s ease, transform 0.45s var(--ease-out), color 0.2s ease;
 }
 .nav-drawer a::after { content: "›"; color: var(--gold-500); font-size: 1.3rem; line-height: 1; }
 [dir="rtl"] .nav-drawer a::after { content: "‹"; }
+.nav-open .hero__orn { visibility: hidden; }
+.nav-open .orn3d__layer, .nav-open .orn3d__glow { animation-play-state: paused; }
 .nav-drawer.is-open a { opacity: 1; transform: none; }
 .nav-drawer.is-open a:nth-child(2) { transition-delay: 0.03s; }
 .nav-drawer.is-open a:nth-child(3) { transition-delay: 0.06s; }
@@ -357,7 +396,6 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .nav-drawer.is-open a:nth-child(7) { transition-delay: 0.18s; }
 .nav-drawer.is-open a:nth-child(8) { transition-delay: 0.21s; }
 .nav-drawer a[aria-current="page"] { color: var(--gold-400); }
-.nav-drawer:not(.is-open) a { visibility: hidden; }
 
 @media (max-width: 380px) {
   .wordmark__mark { display: none; }
@@ -417,7 +455,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
   position: relative;
   background: var(--emerald-950);
   color: var(--cream-50);
-  min-height: min(92svh, 50rem);
+  min-height: var(--hero-h);
   display: grid;
   align-items: stretch;
   overflow: hidden;
@@ -433,7 +471,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 }
 .hero__media img {
   object-fit: cover;
-  min-height: min(92svh, 50rem);
+  min-height: var(--hero-h);
   filter: saturate(0.95) contrast(1.02);
   transform: translate3d(0, var(--py, 0px), 0) scale(1.12);
   will-change: transform;
@@ -454,23 +492,39 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 }
 .hero__orn {
   justify-self: end;
-  align-self: center;
-  width: min(34rem, 80vw);
-  aspect-ratio: 1;
-  margin-inline-end: -12%;
-  perspective: 900px;
-  pointer-events: none;
-  opacity: 0.4;
   align-self: start;
-  margin-top: 8%;
+  width: 7.5rem;
+  aspect-ratio: 1;
+  margin: 1.4rem max(1.15rem, env(safe-area-inset-right)) 0;
+  perspective: 700px;
+  pointer-events: none;
+  opacity: 0.95;
 }
-@media (min-width: 900px) { .hero__orn { margin-inline-end: 4%; opacity: 0.9; align-self: center; margin-top: 0; } }
+.hero__orn .orn3d__layer--1, .hero__orn .orn3d__layer--2 { display: none; }
+.hero__orn .orn3d__layer--3 { inset: 0; }
+.hero__orn .orn3d__glow { inset: 15%; }
+@media (min-width: 900px) {
+  .hero__orn {
+    width: min(30rem, 40vw);
+    align-self: center;
+    margin: 0 4% 0 0;
+    margin-inline-end: 5%;
+    margin-inline-start: 0;
+    opacity: 0.85;
+    /* Keep every stroke inside a soft circle so nothing reads as a stray line over the photo. */
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 70%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 70%);
+  }
+  .hero__orn .orn3d__layer--1, .hero__orn .orn3d__layer--2 { display: block; }
+  .hero__orn .orn3d__layer--3 { inset: 30%; }
+  .hero__orn .orn3d__glow { inset: 32%; }
+}
 .orn3d {
   position: relative;
   width: 100%;
   height: 100%;
   transform-style: preserve-3d;
-  transform: rotateX(calc(58deg + var(--tilt-x, 0deg))) rotateY(var(--tilt-y, 0deg));
+  transform: rotateX(calc(var(--orn-tilt, 18deg) + var(--tilt-x, 0deg))) rotateY(var(--tilt-y, 0deg));
   transition: transform 0.6s var(--ease-out);
 }
 .orn3d__layer {
@@ -506,7 +560,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 6rem 1.15rem 3.4rem;
+  padding: 4.5rem max(1.15rem, env(safe-area-inset-right)) 2.2rem max(1.15rem, env(safe-area-inset-left));
   max-width: var(--content);
   margin: 0 auto;
   width: 100%;
@@ -684,7 +738,9 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
   color: var(--gold-300);
   border-block: 1px solid var(--line);
   overflow: hidden;
-  padding: 0.95rem 0;
+  height: var(--marquee-h);
+  display: flex;
+  align-items: center;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
@@ -698,7 +754,8 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .marquee__group { display: flex; flex: none; gap: 2.4rem; padding-inline-end: 2.4rem; }
 .marquee__group span {
   font-family: var(--font-display);
-  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-size: clamp(1.25rem, 3vw, 1.7rem);
+  line-height: 1;
   letter-spacing: 0.04em;
   white-space: nowrap;
   display: inline-flex;
@@ -1328,9 +1385,10 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 }
 
 /* Header language placement: compact header on phones, switch lives in the menu drawer */
-.drawer-lang { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; color: var(--cream-200); font-size: 0.85rem; }
+.drawer-lang { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: auto; padding-top: 1.4rem; color: var(--cream-200); font-size: 0.85rem; }
 @media (max-width: 599px) { .lang-switch--header { display: none; } }
 @media (min-width: 600px) { .drawer-lang { display: none; } }
+.drawer-lang .lang-switch button { min-height: 2.2rem; min-width: 2.6rem; font-size: 0.85rem; }
 
 /* Tilt must win over the reveal transform once a card is revealed */
 .js .tilt.is-tilting.is-in, .tilt.is-tilting {
@@ -1339,3 +1397,30 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
   transition-delay: 0s;
   box-shadow: var(--shadow-lg);
 }
+
+@media (min-width: 900px) { .orn3d { --orn-tilt: 52deg; } }
+/* AR/UR: hide copy until the translation dictionary has been applied (max 2.5s), so English never flashes. */
+.i18n-pending main, .i18n-pending .site-footer { opacity: 0; }
+main, .site-footer { transition: opacity 0.25s ease; }
+.btn svg.arrow { flex: none; }
+@media (max-width: 899px) {
+  .hero__orn { overflow: hidden; border-radius: 50%; }
+  .hero__orn .orn3d__layer--3 { --z: 10px; }
+  .hero__orn .orn3d__glow { transform: none; }
+}
+/* Arabic script: no tracking (it breaks letter joining) and taller lines for Naskh ascenders/descenders. */
+[dir="rtl"] body, [dir="rtl"] body * { letter-spacing: 0 !important; }
+[dir="rtl"] :is(h1, h2, h3, h4, .flip__title, .footer-brand) { line-height: 1.45; }
+[dir="rtl"] .kicker, [dir="rtl"] .flip__hint, [dir="rtl"] .photo-caption, [dir="rtl"] .branch-card__badge { text-transform: none; font-size: 0.85rem; }
+[dir="rtl"] .hero .lede, [dir="rtl"] p { line-height: 1.85; }
+/* WebKit mis-paints background-clip:text on shaped Arabic runs; use solid gold there. */
+[dir="rtl"] .hero h1 .gold-text { background: none; color: var(--gold-400); -webkit-text-fill-color: currentColor; animation: rise 1.1s var(--ease-out) 0.12s both; }
+/* Naskh ships 400/700 only; avoid synthesized 500 on Arabic headings. */
+[dir="rtl"] :is(h1, h2, h3, h4) { font-weight: 400; }
+/* In AR/UR put the Arabic face first (it is unicode-range limited, so Latin still falls to Cormorant/Manrope).
+   Prevents WebKit from splitting shaped Arabic runs across fonts, which dropped final letter forms. */
+[dir="rtl"] { --font-display: "Noto Naskh Arabic", "Cormorant", Georgia, serif; --font-body: "Noto Naskh Arabic", "Manrope", system-ui, sans-serif; }
+/* Naskh glyph ink overhangs its advance; give the reveal mask room on both sides so letters are not shaved. */
+[dir="rtl"] .hero h1 .line { overflow: visible; padding: 0; margin: 0; }
+[dir="rtl"] .hero h1 .line > span, [dir="rtl"] .hero h1 .gold-text { animation: fade-up 0.9s var(--ease-out) both; }
+[dir="rtl"] .hero h1 .line:nth-child(2) > span { animation-delay: 0.12s; }

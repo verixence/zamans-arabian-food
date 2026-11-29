@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { CONTENT } from "./i18n/content.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -26,6 +27,7 @@ const IMG_DIMS = {};
 const BUILD_ID = crypto.createHash("sha1")
   .update(await fs.readFile(path.join(root, "src/css/public.css")))
   .update(await fs.readFile(path.join(root, "src/js/site.js")))
+  .update(await fs.readFile(path.join(root, "src/i18n/content.mjs")))
   .digest("hex").slice(0, 10);
 
 function imgTag(id, { className = "", sizes = "100vw", alt, eager = false } = {}) {
@@ -174,7 +176,7 @@ function head(page, pageKey) {
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var l=localStorage.getItem("zamans-lang");if(l==="ar"||l==="ur"){d.lang=l;d.dir="rtl";}}catch(e){}if(!("onpagereveal" in window))d.classList.add("js-fallback-vt");})();</script>
+  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var l=localStorage.getItem("zamans-lang");if(l==="ar"||l==="ur"){d.lang=l;d.dir="rtl";d.classList.add("i18n-pending");window.__zI18n=fetch("/assets/i18n/"+l+".json?v=${BUILD_ID}").then(function(r){return r.json()});setTimeout(function(){d.classList.remove("i18n-pending")},2500);}}catch(e){}if(!("onpagereveal" in window))d.classList.add("js-fallback-vt");})();</script>
   ${heroPreload}
   <link rel="preload" href="/assets/fonts/cormorant-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -217,7 +219,7 @@ function header(pageKey) {
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="header-inner">
-    <a class="wordmark" href="/" aria-label="Zaman’s Arabian Food, home">
+    <a class="wordmark" href="/" aria-label="Zaman’s Arabian Food, home" data-keep-en>
       ${markSvg()}
       <span class="wordmark__text">
         <span class="wordmark__name">Zaman’s</span>
@@ -234,12 +236,19 @@ function header(pageKey) {
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
-  <div class="nav-drawer" id="nav-drawer" data-nav-drawer><div><div class="nav-drawer__inner">
-    ${navLinks(pageKey)}
-    <div class="drawer-lang"><span data-i18n="language">Language</span>${langSwitch()}</div>
-  </div></div></div>
   <div class="progress" aria-hidden="true"></div>
-</header>`;
+</header>
+<div class="nav-drawer" id="nav-drawer" data-nav-drawer>
+  <div class="nav-drawer__shade" data-nav-shade></div>
+  <nav class="nav-drawer__panel" aria-label="Primary" tabindex="-1">
+    <div class="nav-drawer__head">
+      ${markSvg("nav-drawer__mark")}
+      <button type="button" class="icon-btn" data-nav-close data-i18n-aria="close_menu" aria-label="Close menu">×</button>
+    </div>
+    <div class="nav-drawer__inner">${navLinks(pageKey)}</div>
+    <div class="drawer-lang"><span data-i18n="language">Language</span>${langSwitch()}</div>
+  </nav>
+</div>`;
 }
 
 function footer() {
@@ -393,7 +402,7 @@ function marquee() {
 
 function homePage() {
   const sigs = seed.signatures.map((s, i) => `<div class="flip reveal" style="--d:${i % 3}" data-flip>
-      <button type="button" class="flip__btn" aria-label="${esc(s.name)}: ${esc(s.note)}">
+      <button type="button" class="flip__btn">
         <span class="flip__inner">
           <span class="flip__face flip__front">
             <span class="flip__num">${String(i + 1).padStart(2, "0")}</span>
@@ -424,7 +433,7 @@ function homePage() {
     <h1><span class="line"><span>Zaman’s</span></span><span class="line"><span class="gold-text">Arabian Food</span></span></h1>
     <p class="lede">${esc(seed.site.tagline)}. ${esc(seed.site.focus)}</p>
     <div class="actions">
-      <a class="btn btn--gold" href="/menu"><span data-i18n="cta_menu">View the menu</span> <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--gold" href="/menu"><span data-i18n="cta_menu">View the menu</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn btn--ghost" href="/order"><span data-i18n="cta_order">Order online</span></a>
     </div>
     <ul class="hero__facts">
@@ -462,7 +471,7 @@ ${marquee()}
     <p>Names taken from public menu listings. Availability should be confirmed with the branch.</p>
   </div>
   <div class="sig-grid">${sigs}</div>
-  <div class="actions reveal" style="margin-top:2rem"><a class="btn btn--gold" href="/menu"><span data-i18n="cta_menu">View the menu</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+  <div class="actions reveal" style="margin-top:2rem"><a class="btn btn--gold" href="/menu"><span data-i18n="cta_menu">View the menu</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div></section>
 <section class="section section--sand"><div class="wrap">
   <div class="section__head reveal">
@@ -478,7 +487,7 @@ ${marquee()}
     <h2>Party and bulk orders</h2>
     <p>Advance bulk dishes listed on the existing public menu include 30- and 50-member handi, bulk Bukhari rice, Mutton Mandi, Mutton Pulao and Beef Pulao.</p>
     <p class="muted">${esc(seed.site.partyPolicyNote)}</p>
-    <a class="btn btn--gold" href="/party"><span data-i18n="nav_party">Party Orders</span> <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn btn--gold" href="/party"><span data-i18n="nav_party">Party Orders</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
   <div class="reveal reveal--right">${captioned("kunafa", { sizes: "(min-width: 800px) 50vw, 100vw", reveal: false, tilt: true })}</div>
 </div></section>`;
@@ -526,7 +535,7 @@ function menuPage() {
     ${menuTools("menu-search")}
     <p class="note" data-i18n="prices_vary">${esc(seed.site.priceDisclaimer)}</p>
     <div data-menu-root data-ssr>${menuHtml(false)}</div>
-    <div class="actions" style="margin-top:1rem"><a class="btn btn--gold" href="/order"><span data-i18n="cta_order">Order online</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+    <div class="actions" style="margin-top:1rem"><a class="btn btn--gold" href="/order"><span data-i18n="cta_order">Order online</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div></section>
   ${seedMenuScript()}`;
 }
@@ -815,6 +824,15 @@ async function writePages() {
   }
 }
 
+async function writeI18n() {
+  await fs.mkdir(path.join(root, "assets/i18n"), { recursive: true });
+  ["ar", "ur"].forEach(() => {});
+  for (const [i, lang] of [[0, "ar"], [1, "ur"]]) {
+    const dict = Object.fromEntries(Object.entries(CONTENT).map(([en, tr]) => [en, tr[i]]));
+    await fs.writeFile(path.join(root, `assets/i18n/${lang}.json`), JSON.stringify(dict));
+  }
+}
+
 async function copyStatic() {
   await copyFile(path.join(root, "src/css/public.css"), path.join(root, "assets/css/public.css"));
   await copyFile(path.join(root, "src/js/site.js"), path.join(root, "assets/js/site.js"));
@@ -825,5 +843,6 @@ await fs.mkdir(path.join(root, "assets/js"), { recursive: true });
 await processImages();
 await makeIcons();
 await copyStatic();
+await writeI18n();
 await writePages();
 console.log("Built public site for", SITE_URL);

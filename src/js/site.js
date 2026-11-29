@@ -245,6 +245,65 @@
     return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
   }
 
+  /* Content dictionary (exact English text -> Arabic/Urdu), loaded only in AR/UR mode. */
+  const dicts = {};
+  function tx(s) {
+    if (state.lang === "en" || !s) return s;
+    const d = dicts[state.lang];
+    return (d && d[s]) || s;
+  }
+  function loadDict(lang) {
+    if (dicts[lang]) return Promise.resolve(dicts[lang]);
+    const pre = window.__zI18n && document.documentElement.lang === lang ? window.__zI18n : null;
+    const v = (document.querySelector('script[src*="site.js"]')?.src.split("v=")[1]) || "";
+    return (pre || fetch("/assets/i18n/" + lang + ".json?v=" + v).then((r) => r.json()))
+      .then((d) => { dicts[lang] = d || {}; return dicts[lang]; })
+      .catch(() => { dicts[lang] = {}; return dicts[lang]; });
+  }
+  const origText = new WeakMap();
+  const SKIP = "script,style,[data-keep-en],.menu-item__name,.cart-line strong,.lang-switch,[data-i18n]";
+  const ATTRS = ["aria-label", "alt", "placeholder"];
+  function translateTree(rootEl) {
+    const root = rootEl || document.body;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    let n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach((node) => {
+      const el = node.parentElement;
+      if (!el || el.closest(SKIP)) return;
+      let orig = origText.get(node);
+      if (orig === undefined) {
+        if (!/[A-Za-z]/.test(node.nodeValue)) return;
+        orig = node.nodeValue;
+        origText.set(node, orig);
+      }
+      const key = orig.replace(/\s+/g, " ").trim();
+      const out = state.lang === "en" ? orig : orig.replace(key, tx(key));
+      if (node.nodeValue !== out) node.nodeValue = out;
+    });
+    root.querySelectorAll("[aria-label],[alt],[placeholder]").forEach((el) => {
+      if (el.closest("[data-keep-en],.lang-switch")) return;
+      ATTRS.forEach((a) => {
+        if (!el.hasAttribute(a)) return;
+        if ((a === "aria-label" && el.hasAttribute("data-i18n-aria")) || (a === "placeholder" && el.hasAttribute("data-i18n-placeholder"))) return;
+        const store = "data-en-" + a;
+        if (!el.hasAttribute(store)) el.setAttribute(store, el.getAttribute(a));
+        const orig = el.getAttribute(store);
+        let out = orig;
+        if (state.lang !== "en") {
+          const m = orig.match(/^Enlarge: (.*)$/);
+          out = m ? tx("Enlarge") + ": " + tx(m[1]) : tx(orig);
+        }
+        if (el.getAttribute(a) !== out) el.setAttribute(a, out);
+      });
+    });
+    if (!rootEl) {
+      if (!document.documentElement.hasAttribute("data-en-title")) document.documentElement.setAttribute("data-en-title", document.title);
+      document.title = tx(document.documentElement.getAttribute("data-en-title"));
+    }
+  }
+
   function money(n) {
     const num = Number(n);
     if (!Number.isFinite(num)) return "";
@@ -300,6 +359,17 @@
     if (document.body.classList.contains("rtl") !== rtl) document.body.classList.toggle("rtl", rtl);
     /* The HTML is already English: on first load in English there is nothing to rewrite. */
     if (initial && state.lang === "en") return;
+    if (state.lang === "en") translateTree();
+    else {
+      const want = state.lang;
+      loadDict(want).then(() => {
+        if (state.lang !== want) return;
+        translateTree();
+        paintMenu(true);
+        paintCart();
+        document.documentElement.classList.remove("i18n-pending");
+      });
+    }
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (key && t(key)) el.textContent = t(key);
@@ -323,15 +393,24 @@
   function setupNav() {
     const toggle = document.querySelector("[data-nav-toggle]");
     const drawer = document.querySelector("[data-nav-drawer]");
+    const navPanel = drawer && drawer.querySelector(".nav-drawer__panel");
     function setNav(open) {
       if (!toggle || !drawer) return;
+      if (open === drawer.classList.contains("is-open")) return;
       drawer.classList.toggle("is-open", open);
+      document.documentElement.classList.toggle("nav-open", open);
+      document.documentElement.style.overflow = open ? "hidden" : "";
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.setAttribute("aria-label", t(open ? "close_menu" : "open_menu"));
+      if (open) setTimeout(() => { const a = drawer.querySelector(".nav-drawer__inner a"); if (a) a.focus({ preventScroll: true }); }, 80);
+      else toggle.focus({ preventScroll: true });
     }
     if (toggle && drawer) {
       toggle.addEventListener("click", () => setNav(!drawer.classList.contains("is-open")));
-      drawer.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setNav(false)));
+      drawer.querySelectorAll(".nav-drawer__inner a").forEach((a) => a.addEventListener("click", () => setNav(false)));
+      drawer.querySelector("[data-nav-shade]")?.addEventListener("click", () => setNav(false));
+      drawer.querySelector("[data-nav-close]")?.addEventListener("click", () => setNav(false));
+      window.matchMedia("(min-width: 1040px)").addEventListener?.("change", (e) => { if (e.matches) setNav(false); });
     }
     document.querySelectorAll(".lang-switch button").forEach((btn) => {
       btn.addEventListener("click", () => setLang(btn.dataset.lang));
@@ -362,8 +441,9 @@
     if (shade) shade.addEventListener("click", closeCart);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") { closeCart(); setNav(false); }
-      if (e.key === "Tab" && drawerEl && drawerEl.classList.contains("is-open") && panel) {
-        const f = panel.querySelectorAll("button, a[href], input, select, textarea");
+      const trap = drawerEl && drawerEl.classList.contains("is-open") ? panel : (drawer && drawer.classList.contains("is-open") ? navPanel : null);
+      if (e.key === "Tab" && trap) {
+        const f = trap.querySelectorAll("button, a[href], input, select, textarea");
         if (!f.length) return;
         const first = f[0], last = f[f.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -588,7 +668,7 @@
           <div class="cart-line" data-id="${escapeAttr(ln.id)}">
             <div>
               <strong>${escapeHtml(ln.name)}</strong>
-              ${ln.portion ? `<div class="muted" style="font-size:0.85rem">${escapeHtml(ln.portion)}</div>` : ""}
+              ${ln.portion ? `<div class="muted" style="font-size:0.85rem">${escapeHtml(tx(ln.portion))}</div>` : ""}
               <div class="qty" role="group" aria-label="${escapeAttr(t("qty") + ": " + ln.name)}">
                 <button type="button" data-qty="-1" aria-label="${escapeAttr(t("remove") + " 1")}">−</button>
                 <span>${ln.qty}</span>
@@ -771,9 +851,9 @@
     used.forEach((c) => {
       const items = filtered.filter((it) => it.category === c.id);
       if (!items.length) return;
-      html.push(`<section class="menu-section" id="cat-${escapeAttr(c.id)}"><h2>${escapeHtml(c.name)} <small>${items.length}</small></h2><ul class="menu-list">`);
+      html.push(`<section class="menu-section" id="cat-${escapeAttr(c.id)}"><h2>${escapeHtml(tx(c.name))} <small>${items.length}</small></h2><ul class="menu-list">`);
       items.forEach((it) => {
-        const meta = [it.portion, it.unit === "piece" ? t("per_piece") : "", it.priceNote, it.available === false ? t("unavailable") : ""]
+        const meta = [tx(it.portion), it.unit === "piece" ? t("per_piece") : "", tx(it.priceNote), it.available === false ? t("unavailable") : ""]
           .filter(Boolean).join(" · ");
         html.push(`<li class="menu-item${it.available === false ? " is-unavailable" : ""}" data-item-id="${escapeAttr(it.id)}" style="--i:${i++}">
           <div class="menu-item__name">${escapeHtml(it.name)}</div>
