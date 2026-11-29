@@ -91,13 +91,22 @@ try {
   await page.goto(base + "/admin", { waitUntil: "domcontentloaded", timeout: 60000 });
   await page.fill("#pin", "0000");
   await page.click("#login-form button[type=submit]");
-  await page.waitForTimeout(800);
-  const wrong = (await page.locator("#login-error").textContent() || "").toLowerCase();
-  ok("live wrong PIN is rejected", /wrong|pin/.test(wrong), "rejected");
+  await page.waitForTimeout(1200);
+  const wrong = (await page.locator("#login-error").textContent() || "").trim();
+  ok("live wrong PIN is rejected", /wrong|pin/i.test(wrong), wrong.slice(0, 80));
   await page.fill("#pin", pin);
   await page.click("#login-form button[type=submit]");
-  await page.waitForSelector("#app.is-on", { timeout: 15000 });
-  ok("live admin login works", true);
+  try {
+    await page.waitForSelector("#app.is-on", { timeout: 20000 });
+    ok("live admin login works", true);
+  } catch (err) {
+    const msg = (await page.locator("#login-error").textContent() || err.message || "").slice(0, 120);
+    ok("live admin login works", false, msg);
+    const failed = results.filter((r) => !r.pass);
+    console.log(`\n${results.length - failed.length}/${results.length} passed`);
+    process.exitCode = 1;
+    return;
+  }
 
   await page.click('[data-view="orders"]');
   await page.waitForTimeout(800);

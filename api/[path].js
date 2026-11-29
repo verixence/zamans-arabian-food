@@ -41,9 +41,17 @@ function match(req) {
   const parts = path.split("/").filter(Boolean);
   // parts: ["api", ...]
   const rest = parts[0] === "api" ? parts.slice(1) : parts;
-  if (rest[0] === "auth" && rest[1] === "login") return login;
-  if (rest[0] === "auth" && rest[1] === "logout") return logout;
-  if (rest[0] === "auth" && rest[1] === "session") return session;
+  if ((rest[0] === "auth" && rest[1] === "login") || rest[0] === "login") return login;
+  if ((rest[0] === "auth" && rest[1] === "logout") || rest[0] === "logout") return logout;
+  if ((rest[0] === "auth" && rest[1] === "session") || rest[0] === "session") return session;
+  if (rest[0] === "order") {
+    if (!req.query.id && rest[1]) req.query = { ...(req.query || {}), id: rest[1] };
+    return orderId;
+  }
+  if (rest[0] === "party-item") {
+    if (!req.query.id && rest[1]) req.query = { ...(req.query || {}), id: rest[1] };
+    return partyId;
+  }
   if (rest[0] === "menu-admin") return menuAdmin;
   if (rest[0] === "menu") return menu;
   if (rest[0] === "orders" && rest[1]) {

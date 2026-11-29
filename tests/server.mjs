@@ -25,7 +25,7 @@ let apiHandler = null;
 
 async function loadApi() {
   if (!apiHandler) {
-    const full = path.join(root, "api/[...path].js");
+    const full = path.join(root, "api/[path].js");
     const mod = await import(pathToFileURL(full).href + "?t=" + Date.now());
     apiHandler = mod.default;
   }

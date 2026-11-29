@@ -48,7 +48,9 @@
     let data = {};
     try { data = text ? JSON.parse(text) : {}; } catch { data = { error: text }; }
     if (!res.ok) {
-      const err = new Error(data.error || res.statusText);
+      const msg = typeof data.error === "string" ? data.error
+        : (data.error && data.error.message) || data.message || res.statusText;
+      const err = new Error(msg);
       err.status = res.status;
       err.data = data;
       throw err;
@@ -71,7 +73,7 @@
 
   async function checkSession() {
     try {
-      await api("/api/auth/session");
+      await api("/api/session");
       showApp();
     } catch {
       showLogin("");
@@ -82,7 +84,7 @@
     e.preventDefault();
     $("login-error").textContent = "";
     try {
-      await api("/api/auth/login", { method: "POST", body: { pin: $("pin").value } });
+      await api("/api/login", { method: "POST", body: { pin: $("pin").value } });
       $("pin").value = "";
       showApp();
     } catch (err) {
@@ -91,7 +93,7 @@
   });
 
   $("logout").addEventListener("click", async () => {
-    try { await api("/api/auth/logout", { method: "POST", body: {} }); } catch (_) {}
+    try { await api("/api/logout", { method: "POST", body: {} }); } catch (_) {}
     state.ready = false;
     showLogin("");
   });
@@ -207,7 +209,7 @@
     root.querySelectorAll("[data-order-status]").forEach((sel) => {
       sel.addEventListener("change", async () => {
         try {
-          await api("/api/orders/" + encodeURIComponent(sel.dataset.orderStatus), { method: "PATCH", body: { status: sel.value } });
+          await api("/api/order?id=" + encodeURIComponent(sel.dataset.orderStatus), { method: "PATCH", body: { status: sel.value } });
         } catch (err) { alert(err.message); render(); }
       });
     });
@@ -429,7 +431,7 @@
       <p class="muted">Availability, packing and any payment terms are confirmed with the branch for each enquiry. The public site does not publish an advance-payment rule.</p>`;
     main.querySelectorAll("[data-party-status]").forEach((sel) => {
       sel.addEventListener("change", async () => {
-        try { await api("/api/party/" + encodeURIComponent(sel.dataset.partyStatus), { method: "PATCH", body: { status: sel.value } }); }
+        try { await api("/api/party-item?id=" + encodeURIComponent(sel.dataset.partyStatus), { method: "PATCH", body: { status: sel.value } }); }
         catch (err) { alert(err.message); render(); }
       });
     });
