@@ -102,10 +102,7 @@ try {
   } catch (err) {
     const msg = (await page.locator("#login-error").textContent() || err.message || "").slice(0, 120);
     ok("live admin login works", false, msg);
-    const failed = results.filter((r) => !r.pass);
-    console.log(`\n${results.length - failed.length}/${results.length} passed`);
-    process.exitCode = 1;
-    return;
+    throw new Error("admin login failed");
   }
 
   await page.click('[data-view="orders"]');
