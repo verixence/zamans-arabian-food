@@ -1,4 +1,4 @@
-import { wrap, methodGuard, send, requireAuth, getStore, istDate } from "./_lib.js";
+import { wrap, methodGuard, send, requireAuth, getStore, istDate } from "../_lib.js";
 
 export default wrap(async function (req, res) {
   if (!methodGuard(req, res, ["GET"])) return;

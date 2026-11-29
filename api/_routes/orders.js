@@ -1,4 +1,4 @@
-import { wrap, methodGuard, send, readBody, requireAuth, requireAuthWrite, getStore, publicMenu, newId, nowIso, originOk } from "./_lib.js";
+import { wrap, methodGuard, send, readBody, requireAuth, requireAuthWrite, getStore, publicMenu, newId, nowIso, originOk } from "../_lib.js";
 
 const STATUSES = ["received", "preparing", "ready", "completed", "cancelled"];
 

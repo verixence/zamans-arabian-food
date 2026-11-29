@@ -1,4 +1,4 @@
-import { wrap, methodGuard, send, readBody, requireAuth, getStore, newId, nowIso, originOk } from "./_lib.js";
+import { wrap, methodGuard, send, readBody, requireAuth, getStore, newId, nowIso, originOk } from "../_lib.js";
 
 function digitsMobile(s) {
   const d = String(s || "").replace(/\D/g, "");

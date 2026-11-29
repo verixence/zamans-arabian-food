@@ -21,27 +21,15 @@ const TYPES = {
   ".webmanifest": "application/manifest+json",
 };
 
-const apiModules = new Map();
+let apiHandler = null;
 
-async function loadApi(rel) {
-  const full = path.join(root, rel);
-  if (!apiModules.has(rel)) {
+async function loadApi() {
+  if (!apiHandler) {
+    const full = path.join(root, "api/[...path].js");
     const mod = await import(pathToFileURL(full).href + "?t=" + Date.now());
-    apiModules.set(rel, mod.default);
+    apiHandler = mod.default;
   }
-  return apiModules.get(rel);
-}
-
-function matchApi(pathname) {
-  const clean = pathname.replace(/\/$/, "") || "/";
-  const exact = path.join(root, clean + ".js");
-  if (fs.existsSync(exact)) return { file: clean.slice(1) + ".js", query: {} };
-  const parts = clean.split("/").filter(Boolean); // api, orders, ID
-  if (parts[0] !== "api" || parts.length < 3) return null;
-  const dir = parts.slice(0, -1).join("/");
-  const idFile = path.join(root, dir, "[id].js");
-  if (fs.existsSync(idFile)) return { file: dir + "/[id].js", query: { id: parts[parts.length - 1] } };
-  return null;
+  return apiHandler;
 }
 
 function sendStatic(res, file) {
@@ -56,15 +44,7 @@ export function startServer() {
     try {
       const url = new URL(req.url, `http://127.0.0.1:${server.address()?.port || 4173}`);
       if (url.pathname.startsWith("/api/")) {
-        const match = matchApi(url.pathname);
-        if (!match) {
-          res.statusCode = 404;
-          res.setHeader("Content-Type", "application/json");
-          res.end(JSON.stringify({ error: "Not found" }));
-          return;
-        }
         req.query = Object.fromEntries(url.searchParams);
-        Object.assign(req.query, match.query);
         const chunks = [];
         for await (const c of req) chunks.push(c);
         const raw = Buffer.concat(chunks).toString("utf8");
@@ -73,7 +53,7 @@ export function startServer() {
         } else {
           req.body = {};
         }
-        const handler = await loadApi(match.file);
+        const handler = await loadApi();
         await handler(req, res);
         return;
       }
