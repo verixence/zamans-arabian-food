@@ -843,7 +843,7 @@ async function makeIcons() {
   <path d="${starPath(960, 315, 110)}" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="2"/>
   <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#c9a44a" stroke-width="2"/>
   ${ogLogo}
-  <text x="370" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#e5d4b0">Arabian · Afghani · Yemeni · Middle Eastern — Hyderabad</text>
+  <text x="370" y="512" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#e5d4b0">Arabian · Afghani · Yemeni · Middle Eastern — Hyderabad</text>
 </svg>`;
   await sharp(Buffer.from(ogSvg)).jpeg({ quality: 86 }).toFile(path.join(root, "og-image.jpg"));
   await fs.writeFile(path.join(root, "site.webmanifest"), JSON.stringify({
