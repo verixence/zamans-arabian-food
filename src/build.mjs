@@ -4,6 +4,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
+import * as esbuild from "esbuild";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const seed = JSON.parse(await fs.readFile(path.join(root, "data/seed.json"), "utf8"));
@@ -27,6 +28,8 @@ const IMG_DIMS = {};
 const BUILD_ID = crypto.createHash("sha1")
   .update(await fs.readFile(path.join(root, "src/css/public.css")))
   .update(await fs.readFile(path.join(root, "src/js/site.js")))
+  .update(await fs.readFile(path.join(root, "src/js/experience.js")))
+  .update(await fs.readFile(path.join(root, "src/sw.js")))
   .update(await fs.readFile(path.join(root, "src/i18n/content.mjs")))
   .digest("hex").slice(0, 10);
 
@@ -273,6 +276,7 @@ function footer() {
   </div>
   <div class="wrap footer-copy">
     <span>Hyderabad, Telangana</span>
+    <button type="button" class="text-btn" data-toggle-3d data-i18n="toggle_3d">3D atmosphere</button>
     <span><span data-i18n="powered">Powered by</span> <a href="${esc(seed.site.amersphere)}" target="_blank" rel="noopener">Amersphere.com</a></span>
   </div>
 </footer>`;
@@ -360,7 +364,15 @@ function branchOptions() {
 }
 
 function branchesScript() {
-  const slim = seed.branches.map((b) => ({ id: b.id, name: b.name, whatsapp: b.whatsapp, phoneTel: b.phoneTel }));
+  const coords = {
+    "santosh-nagar": { lat: 17.35215, lng: 78.50627, geoNote: "Listed restaurant location, Fatima Shopping Plaza." },
+    "vijaya-nagar": { lat: 17.39522, lng: 78.45608, geoNote: "Approximate area of the listed address (Syed Azam Colony, near Hussaini Masjid)." },
+  };
+  const slim = seed.branches.map((b) => ({
+    id: b.id, name: b.name, whatsapp: b.whatsapp, phoneTel: b.phoneTel,
+    hoursListed: b.hoursListed, services: b.services,
+    ...(coords[b.id] || {}),
+  }));
   return `<script>window.__ZAMANS_BRANCHES = ${JSON.stringify(slim)};</script>`;
 }
 
@@ -370,12 +382,23 @@ function seedMenuScript() {
 
 function scripts() {
   return `${branchesScript()}
+  <script>window.__ZAMANS_BUILD=${JSON.stringify(BUILD_ID)};</script>
   <script src="/assets/js/site.js?v=${BUILD_ID}" defer></script>`;
+}
+
+function preloader() {
+  return `<div class="preloader" data-preloader role="status">
+  <button type="button" class="preloader__skip" data-preloader-skip data-i18n="skip_intro">Skip</button>
+  ${markSvg("preloader__mark")}
+  <p class="preloader__name">Zaman’s</p>
+  <p class="preloader__sub">Arabian Food</p>
+</div>`;
 }
 
 function layout(pageKey, page, body) {
   return `${head(page, pageKey)}
 <body data-page="${esc(pageKey)}">
+${preloader()}
 ${header(pageKey)}
 <main id="main" tabindex="-1">${body}</main>
 ${footer()}
@@ -427,6 +450,7 @@ function homePage() {
 <section class="hero" data-hero>
   <div class="hero__media" data-parallax>${imgTag("mandi", { sizes: "100vw", alt: seed.images[0].alt, eager: true })}</div>
   <div class="hero__shade"></div>
+  <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
   ${ornamentSvg()}
   <div class="hero__content">
     <div class="kicker">Arabian kitchen · Hyderabad</div>
@@ -463,6 +487,15 @@ ${marquee()}
   </div>
   <div class="stats" style="margin-top:3rem">${stats}</div>
 </div></section>
+<section class="section section--pattern" data-pattern-section>
+  <canvas class="pattern-canvas" data-pattern-canvas aria-hidden="true"></canvas>
+  <div class="wrap pattern-copy reveal">
+    <div class="kicker">Geometry</div>
+    <h2>A pattern drawn from Arabian ornament</h2>
+    <div class="ornament"></div>
+    <p>An eight-pointed star motif, used as this site’s mark, assembling in space. It is a decorative homage, not a historical reconstruction.</p>
+  </div>
+</section>
 <section class="section section--emerald"><div class="pattern-bg" aria-hidden="true"></div><div class="wrap" style="position:relative">
   <div class="section__head reveal">
     <div class="kicker">Specialities</div>
@@ -470,7 +503,16 @@ ${marquee()}
     <div class="ornament"></div>
     <p>Names taken from public menu listings. Availability should be confirmed with the branch.</p>
   </div>
-  <div class="sig-grid">${sigs}</div>
+  <div class="sig-stage" data-sig-stage>
+    <div class="sig-stage__scene">
+      <div class="sig-ring" data-sig-ring>${sigs}</div>
+    </div>
+    <div class="sig-stage__nav">
+      <button type="button" class="icon-btn" data-sig-prev aria-label="Previous dish">‹</button>
+      <button type="button" class="icon-btn" data-sig-next aria-label="Next dish">›</button>
+    </div>
+  </div>
+  <div class="sig-grid sig-grid--static">${sigs}</div>
   <div class="actions reveal" style="margin-top:2rem"><a class="btn btn--gold" href="/menu"><span data-i18n="cta_menu">View the menu</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div></section>
 <section class="section section--sand"><div class="wrap">
@@ -500,7 +542,9 @@ function branchCard(b, i = 0) {
     <h3>${esc(b.name)}</h3>
     <p>${b.addressLines.map(esc).join("<br>")}</p>
     <p class="muted">${esc(b.landmark)}</p>
-    <p><strong data-i18n="hours">Listed hours</strong><br>${esc(b.hoursListed)}<br><span class="muted" data-i18n="hours_note">${esc(seed.site.hoursDisclaimer)}</span></p>
+    <p><strong data-i18n="hours">Listed hours</strong><br>${esc(b.hoursListed)}
+      <br><span class="open-badge" data-open-badge data-branch-hours="${esc(b.id)}" hidden></span>
+      <br><span class="muted" data-i18n="hours_note">${esc(seed.site.hoursDisclaimer)}</span></p>
     <p><a href="tel:${esc(b.phoneTel)}">${esc(b.phoneDisplay)}</a>${b.phoneStatus === "unconfirmed" ? `<br><span class="muted">This number is from a public listing and should be confirmed.</span>` : ""}</p>
     ${b.fssai ? `<p class="muted">FSSAI (as listed): ${esc(b.fssai)}</p>` : ""}
     <div class="actions">
@@ -529,10 +573,28 @@ function menuTools(id) {
     </div>`;
 }
 
+function explorerTools() {
+  return `<div class="explorer-tools">
+      <div class="chips chips--diet" role="group" aria-label="Dietary filter">
+        <button type="button" class="chip" data-diet="" aria-pressed="true" data-i18n="all">All</button>
+        <button type="button" class="chip" data-diet="vegetarian" aria-pressed="false" data-i18n="diet_veg">Vegetarian</button>
+        <button type="button" class="chip" data-diet="non-vegetarian" aria-pressed="false" data-i18n="diet_nonveg">Non-vegetarian</button>
+      </div>
+      <p class="muted explorer-note" data-i18n="spice_note">Spice levels are not listed on the public menu, so they are not shown here.</p>
+    </div>
+    <div class="specials" data-specials hidden></div>
+    <aside class="platter" data-platter>
+      <h2 data-i18n="platter_title">Build a mandi platter</h2>
+      <p class="muted" data-i18n="platter_lede">Choose a listed mandi or rice speciality and a portion size. Prices are the reference menu prices.</p>
+      <div data-platter-list></div>
+    </aside>`;
+}
+
 function menuPage() {
   return `${pageHero("Our menu", "A searchable reference menu", esc(seed.site.priceDisclaimer))}
   <section class="section" style="padding-top:1.5rem"><div class="wrap">
     ${menuTools("menu-search")}
+    ${explorerTools()}
     <p class="note" data-i18n="prices_vary">${esc(seed.site.priceDisclaimer)}</p>
     <div data-menu-root data-ssr>${menuHtml(false)}</div>
     <div class="actions" style="margin-top:1rem"><a class="btn btn--gold" href="/order"><span data-i18n="cta_order">Order online</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
@@ -552,6 +614,7 @@ function orderPage() {
       <h2>Add dishes</h2>
       <a class="btn btn--line jump-details" href="#order-form">Go to your details ↓</a>
       ${menuTools("order-search")}
+      ${explorerTools()}
       <div data-menu-root data-allow-add="true" data-ssr>${menuHtml(true)}</div>
     </div>
     <form class="form" id="order-form" data-order-form novalidate>
@@ -562,6 +625,10 @@ function orderPage() {
           <option value="" data-i18n="choose_branch">Choose a branch</option>
           ${branchOptions()}
         </select>
+        <button type="button" class="btn btn--line locate-btn" data-locate-branch data-i18n="use_location">Use my location</button>
+        <p class="muted locate-status" data-locate-status role="status"></p>
+        <p class="open-badge" data-open-badge-form hidden></p>
+        <button type="button" class="text-btn" data-reorder hidden data-i18n="order_again">Order again</button>
       </div>
       <div class="field-row">
         <div class="field">
@@ -580,6 +647,13 @@ function orderPage() {
           <option value="dining" data-i18n="dining">Dine-in</option>
           <option value="delivery" data-i18n="delivery">Delivery</option>
         </select>
+      </div>
+      <div class="field">
+        <label for="order-slot" data-i18n="time_slot">Requested time (optional)</label>
+        <select id="order-slot" name="timeSlot" data-time-slot>
+          <option value="" data-i18n="no_preference">No preference</option>
+        </select>
+        <p class="muted" style="font-size:0.85rem;margin:0" data-i18n="hours_note">${esc(seed.site.hoursDisclaimer)}</p>
       </div>
       <div class="field" data-address-field hidden>
         <label for="order-address" data-i18n="address">Delivery address</label>
@@ -627,9 +701,17 @@ function partyPage() {
       </div>
       <div class="field-row">
         <div class="field"><label for="party-date" data-i18n="event_date">Event date</label><input id="party-date" name="eventDate" type="date" required></div>
-        <div class="field"><label for="party-guests" data-i18n="guests">Number of guests</label><input id="party-guests" name="guests" type="number" min="1" step="1" inputmode="numeric" required></div>
+        <div class="field"><label for="party-guests" data-i18n="guests">Number of guests</label>
+          <input id="party-guests" name="guests" type="number" min="1" max="400" step="1" inputmode="numeric" required>
+          <input type="range" min="1" max="400" step="1" value="30" data-guest-slider aria-label="Guests">
+        </div>
       </div>
       <div class="field"><label for="party-location" data-i18n="location">Event location</label><input id="party-location" name="location" required></div>
+      <div class="tray-guide" data-tray-guide>
+        <h3 data-i18n="tray_title">Tray guide (estimate only)</h3>
+        <p data-tray-text></p>
+        <p class="muted" data-i18n="tray_disclaimer">This is a rough quantity guide, not a quote and not a price. Confirm trays, packing and any payment with the branch.</p>
+      </div>
       <div class="field"><label for="party-dishes" data-i18n="dishes">Preferred dishes</label><textarea id="party-dishes" name="dishes"></textarea></div>
       <div class="field"><label for="party-budget" data-i18n="budget">Budget (optional)</label><input id="party-budget" name="budget" inputmode="numeric"></div>
       <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
@@ -640,7 +722,7 @@ function partyPage() {
 }
 
 function galleryPage() {
-  const figs = seed.images.map((im, i) => `<figure class="photo-frame reveal reveal--zoom tilt" data-tilt style="--d:${i % 3}">
+  const figs = seed.images.map((im, i) => `<figure class="photo-frame reveal reveal--zoom tilt" data-tilt data-gallery style="--d:${i % 3}">
       <button type="button" data-lightbox="/assets/images/${esc(im.file)}-1600.webp" data-alt="${esc(im.alt)}" aria-label="Enlarge: ${esc(im.alt)}">
         ${imgTag(im.id, { sizes: "(min-width: 800px) 33vw, 50vw" })}
       </button>
@@ -787,12 +869,17 @@ async function makeIcons() {
     name: "Zaman’s Arabian Food",
     short_name: "Zaman’s",
     start_url: "/",
+    scope: "/",
+    id: "/",
     display: "standalone",
+    lang: "en",
+    dir: "ltr",
+    description: "Reference menu, WhatsApp ordering and party enquiries for Zaman’s Arabian Food, Hyderabad.",
     background_color: "#06140f",
     theme_color: "#0b221a",
     icons: [
-      { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
-      { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
+      { src: "/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any maskable" },
     ],
   }, null, 2));
   const robots = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: ${SITE_URL}/sitemap.xml\n`;
@@ -833,9 +920,43 @@ async function writeI18n() {
   }
 }
 
+async function writeOffline() {
+  const html = `${head({ title: "You’re offline — Zaman’s Arabian Food", description: "This page is shown when the connection drops.", path: "/offline", noIndex: true }, "offline")}
+<body data-page="offline">
+${header("home")}
+<main id="main" class="section"><div class="wrap">
+  <h1>You’re offline</h1>
+  <p>The last saved pages of this site may still be available. Menu prices and new orders need a connection so they can reach the branch.</p>
+  <a class="btn btn--gold" href="/">Back to the home page</a>
+</div></main>
+${footer()}
+${scripts()}
+</body></html>`;
+  await fs.writeFile(path.join(root, "offline.html"), html);
+}
+
+async function writeSw() {
+  const src = await fs.readFile(path.join(root, "src/sw.js"), "utf8");
+  await fs.writeFile(path.join(root, "sw.js"), src.replaceAll("BUILD_ID", BUILD_ID));
+}
+
+async function bundleExperience() {
+  await esbuild.build({
+    entryPoints: [path.join(root, "src/js/experience.js")],
+    bundle: true,
+    format: "esm",
+    minify: true,
+    outfile: path.join(root, "assets/js/experience.js"),
+    target: ["es2020"],
+    legalComments: "none",
+    logLevel: "warning",
+  });
+}
+
 async function copyStatic() {
   await copyFile(path.join(root, "src/css/public.css"), path.join(root, "assets/css/public.css"));
   await copyFile(path.join(root, "src/js/site.js"), path.join(root, "assets/js/site.js"));
+  await bundleExperience();
 }
 
 await fs.mkdir(path.join(root, "assets/css"), { recursive: true });
@@ -845,4 +966,6 @@ await makeIcons();
 await copyStatic();
 await writeI18n();
 await writePages();
+await writeOffline();
+await writeSw();
 console.log("Built public site for", SITE_URL);

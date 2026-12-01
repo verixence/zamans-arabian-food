@@ -26,3 +26,15 @@ Self-hosted through the SIL Open Font License:
 ## Menu and branch facts
 
 Reference menu prices, branch addresses and listed phone numbers were taken from the project research brief (`brief/research-brief.txt`), which compiled public listings. They are not confirmed dine-in prices or, in the case of the Vijaya Nagar Colony number, a confirmed official phone line.
+
+## 3D libraries and models
+
+The public site’s optional 3D atmosphere is built with:
+
+- [three.js](https://github.com/mrdoob/three.js) (MIT licence)
+- [GSAP](https://gsap.com) with ScrollTrigger, used under the standard no-charge licence
+- [Lenis](https://github.com/darkroomengineering/lenis) (MIT licence)
+
+The lantern, brass dallah and mandi platter in the hero are original procedural models (no third-party glTF). They are stylised decorations, not photographs of the restaurant’s service ware.
+
+Branch distance suggestions use published coordinates for the Santosh Nagar listing and the listed Syed Azam Colony / Hussaini Masjid area for the Vijaya Nagar Colony branch. They are a guide only.

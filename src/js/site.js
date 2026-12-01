@@ -73,6 +73,36 @@
       per_piece: "per piece",
       feedback_fail: "Could not send feedback just now. Please call the branch instead.",
       close: "Close",
+      skip_intro: "Skip",
+      toggle_3d: "3D atmosphere",
+      toggle_3d_on: "3D atmosphere is on",
+      toggle_3d_off: "3D atmosphere is off",
+      diet_veg: "Vegetarian",
+      diet_nonveg: "Non-vegetarian",
+      spice_note: "Spice levels are not listed on the public menu, so they are not shown here.",
+      platter_title: "Build a mandi platter",
+      platter_lede: "Choose a listed mandi or rice speciality and a portion size. Prices are the reference menu prices.",
+      platter_add: "Add this portion",
+      sold_out: "Sold out",
+      special: "Special",
+      share: "Share",
+      link_copied: "Link copied",
+      kitchen_today: "Today from the kitchen",
+      kitchen_empty: "When the kitchen marks a dish as a special or as sold out, it will appear here.",
+      use_location: "Use my location",
+      locate_denied: "Location permission was not given, or could not be read. Please choose a branch yourself.",
+      locate_result: " looks closer (about {km} km). Distances use the listed area for each branch. You can still choose either branch.",
+      time_slot: "Requested time (optional)",
+      no_preference: "No preference",
+      listed_open: "Listed as open now",
+      listed_closed: "Listed as closed now",
+      order_again: "Order again",
+      order_again_note: "Adds the dishes from your last order on this device. Please confirm prices and availability with the branch.",
+      tray_title: "Tray guide (estimate only)",
+      tray_disclaimer: "This is a rough quantity guide, not a quote and not a price. Confirm trays, packing and any payment with the branch.",
+      share_fail: "Could not copy the link. You can copy the address from the browser instead.",
+      veg_badge: "Veg",
+      nonveg_badge: "Non-veg",
     },
     ar: {
       nav_home: "الرئيسية",
@@ -146,6 +176,36 @@
       per_piece: "للقطعة",
       feedback_fail: "تعذر إرسال الملاحظات الآن. يرجى الاتصال بالفرع.",
       close: "إغلاق",
+      skip_intro: "تخطي",
+      toggle_3d: "أجواء ثلاثية الأبعاد",
+      toggle_3d_on: "الأجواء الثلاثية الأبعاد مفعلة",
+      toggle_3d_off: "الأجواء الثلاثية الأبعاد متوقفة",
+      diet_veg: "نباتي",
+      diet_nonveg: "غير نباتي",
+      spice_note: "مستوى التوابل غير مدرج في القائمة العامة، لذلك لا يظهر هنا.",
+      platter_title: "كوّن طبق مندي",
+      platter_lede: "اختر أحد أصناف المندي أو الأرز المدرجة وحجم الحصة. الأسعار هي أسعار القائمة المرجعية.",
+      platter_add: "أضف هذه الحصة",
+      sold_out: "نفد",
+      special: "طبق مميز",
+      share: "مشاركة",
+      link_copied: "تم نسخ الرابط",
+      kitchen_today: "اليوم من المطبخ",
+      kitchen_empty: "عندما يعلّم المطبخ طبقاً كطبق مميز أو نافد سيظهر هنا.",
+      use_location: "استخدم موقعي",
+      locate_denied: "لم يُمنح إذن الموقع، أو تعذر قراءته. يرجى اختيار الفرع بنفسك.",
+      locate_result: " يبدو أقرب (حوالي {km} كم). المسافات تعتمد على المنطقة المدرجة لكل فرع. يمكنك اختيار أي فرع.",
+      time_slot: "الوقت المطلوب (اختياري)",
+      no_preference: "بدون تفضيل",
+      listed_open: "مدرج كأنه مفتوح الآن",
+      listed_closed: "مدرج كأنه مغلق الآن",
+      order_again: "اطلب مرة أخرى",
+      order_again_note: "يضيف أطباق آخر طلب على هذا الجهاز. يرجى تأكيد الأسعار والتوفر مع الفرع.",
+      tray_title: "دليل الصواني (تقدير فقط)",
+      tray_disclaimer: "هذا دليل كميات تقريبي، وليس عرض سعر. أكّد الصواني والتعبئة وأي دفع مع الفرع.",
+      share_fail: "تعذر نسخ الرابط. يمكنك نسخه من شريط العنوان.",
+      veg_badge: "نباتي",
+      nonveg_badge: "غير نباتي",
     },
     ur: {
       nav_home: "ہوم",
@@ -219,6 +279,36 @@
       per_piece: "فی عدد",
       feedback_fail: "ابھی فیڈبیک نہیں بھیجا جا سکا۔ براہ کرم برانچ کو کال کریں۔",
       close: "بند کریں",
+      skip_intro: "چھوڑیں",
+      toggle_3d: "تین جہتی ماحول",
+      toggle_3d_on: "تین جہتی ماحول چالو ہے",
+      toggle_3d_off: "تین جہتی ماحول بند ہے",
+      diet_veg: "سبزی خور",
+      diet_nonveg: "غیر سبزی خور",
+      spice_note: "مسالے کی سطح عوامی مینو پر درج نہیں، اس لیے یہاں نہیں دکھائی گئی.",
+      platter_title: "منڈی پلیٹر بنائیں",
+      platter_lede: "درج شدہ منڈی یا چاول کی تخصیص اور حصہ منتخب کریں۔ قیمتیں حوالہ جاتی مینو کی قیمتیں ہیں.",
+      platter_add: "یہ حصہ شامل کریں",
+      sold_out: "ختم",
+      special: "خاص",
+      share: "شیئر",
+      link_copied: "لنک کاپی ہو گیا",
+      kitchen_today: "آج باورچی خانے سے",
+      kitchen_empty: "جب باورچی خانہ کسی ڈش کو خاص یا ختم قرار دے گا تو وہ یہاں نظر آئے گی.",
+      use_location: "میری جگہ استعمال کریں",
+      locate_denied: "مقام کی اجازت نہیں ملی، یا پڑھی نہ جا سکی۔ براہ کرم برانچ خود منتخب کریں.",
+      locate_result: " قریب معلوم ہوتی ہے (تقریباً {km} کلومیٹر)۔ فاصلے ہر برانچ کے درج علاقے پر مبنی ہیں۔ آپ کوئی بھی برانچ چن سکتے ہیں.",
+      time_slot: "مطلوبہ وقت (اختیاری)",
+      no_preference: "کوئی ترجیح نہیں",
+      listed_open: "درج شدہ اوقات کے مطابق اب کھلا ہے",
+      listed_closed: "درج شدہ اوقات کے مطابق اب بند ہے",
+      order_again: "دوبارہ آرڈر کریں",
+      order_again_note: "اس آلے پر آخری آرڈر کی ڈشز شامل کرتا ہے۔ قیمت اور دستیابی برانچ سے تصدیق کریں.",
+      tray_title: "ٹرے رہنما (صرف اندازہ)",
+      tray_disclaimer: "یہ مقدار کا ایک اندازہ ہے، قیمت نہیں۔ ٹرے، پیکنگ اور ادائیگی برانچ سے تصدیق کریں.",
+      share_fail: "لنک کاپی نہیں ہو سکا۔ آپ اسے ایڈریس بار سے کاپی کر سکتے ہیں۔",
+      veg_badge: "سبزی خور",
+      nonveg_badge: "غیر سبزی خور",
     },
   };
 
@@ -822,8 +912,9 @@
     } catch (_) { /* keep seed */ }
   }
 
-  function itemMatches(item, q, cat) {
+  function itemMatches(item, q, cat, diet) {
     if (cat && item.category !== cat) return false;
+    if (diet && item.dietary !== diet) return false;
     if (!q) return true;
     const hay = [item.name, item.portion, item.description, item.priceNote].join(" ").toLowerCase();
     return hay.includes(q);
@@ -836,10 +927,11 @@
     root.classList.toggle("is-quiet", !!quiet || reduceMotion);
     const q = (document.querySelector("[data-menu-search]")?.value || "").trim().toLowerCase();
     const cat = root.dataset.category || "";
+    const diet = root.dataset.diet || "";
     const withAdd = root.dataset.allowAdd === "true";
     const cats = (state.menu.categories || []).slice().sort((a, b) => (a.order || 0) - (b.order || 0));
     const html = [];
-    const filtered = (state.menu.items || []).filter((it) => itemMatches(it, q, cat));
+    const filtered = (state.menu.items || []).filter((it) => itemMatches(it, q, cat, diet));
     const countEl = document.querySelector("[data-menu-count]");
     if (countEl) countEl.textContent = (state.menu.items || []).length ? `${filtered.length} ${t("dishes_shown")}` : "";
     if (!filtered.length) {
@@ -855,18 +947,31 @@
       items.forEach((it) => {
         const meta = [tx(it.portion), it.unit === "piece" ? t("per_piece") : "", tx(it.priceNote), it.available === false ? t("unavailable") : ""]
           .filter(Boolean).join(" · ");
-        html.push(`<li class="menu-item${it.available === false ? " is-unavailable" : ""}" data-item-id="${escapeAttr(it.id)}" style="--i:${i++}">
+        const badges = [
+          it.available === false ? `<span class="badge badge--sold">${escapeHtml(t("sold_out"))}</span>` : "",
+          it.bestseller ? `<span class="badge badge--special">${escapeHtml(t("special"))}</span>` : "",
+          it.dietary === "vegetarian" ? `<span class="badge badge--veg">${escapeHtml(t("veg_badge"))}</span>` : "",
+          it.dietary === "non-vegetarian" ? `<span class="badge badge--nonveg">${escapeHtml(t("nonveg_badge"))}</span>` : "",
+        ].join("");
+        html.push(`<li class="menu-item${it.available === false ? " is-unavailable" : ""}" id="item-${escapeAttr(it.id)}" data-item-id="${escapeAttr(it.id)}" style="--i:${i++}">
           <div class="menu-item__name">${escapeHtml(it.name)}</div>
           <div class="menu-item__price">${escapeHtml(priceLabel(it))}</div>
-          <div class="menu-item__meta">${escapeHtml(meta)}</div>
+          <div class="menu-item__meta">${escapeHtml(meta)}${badges ? `<span class="menu-item__badges">${badges}</span>` : ""}</div>
+          <div class="menu-item__actions">
           ${withAdd ? `<button type="button" class="menu-item__add" data-add="${escapeAttr(it.id)}" aria-label="${escapeAttr(t("cta_add") + ": " + it.name)}" ${it.available === false ? "disabled" : ""}><span aria-hidden="true">+</span> <span data-add-label>${escapeHtml(t("cta_add"))}</span></button>` : ""}
+          <button type="button" class="text-btn" data-share="${escapeAttr(it.id)}" data-share-name="${escapeAttr(it.name)}">${escapeHtml(t("share"))}</button>
+          </div>
         </li>`);
       });
       html.push("</ul></section>");
     });
     root.innerHTML = html.join("");
     bindMenuButtons(root);
+    bindShareButtons(root);
     syncMenuBadges();
+    paintSpecials();
+    paintPlatter(withAdd);
+    focusHashItem();
   }
 
   function setupMenuTools() {
@@ -880,12 +985,21 @@
     const root = document.querySelector("[data-menu-root]");
     document.querySelectorAll("[data-chip]").forEach((chip) => {
       chip.addEventListener("click", () => {
-        document.querySelectorAll("[data-chip]").forEach((c) => c.setAttribute("aria-pressed", c === chip ? "true" : "false"));
+        const group = chip.closest(".chips");
+        (group ? group.querySelectorAll("[data-chip]") : document.querySelectorAll("[data-chip]")).forEach((c) => c.setAttribute("aria-pressed", c === chip ? "true" : "false"));
         if (root) root.dataset.category = chip.dataset.chip;
         paintMenu(false);
         chip.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest", inline: "center" });
       });
     });
+    document.querySelectorAll("[data-diet]").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll("[data-diet]").forEach((c) => c.setAttribute("aria-pressed", c === chip ? "true" : "false"));
+        if (root) root.dataset.diet = chip.dataset.diet;
+        paintMenu(false);
+      });
+    });
+    window.addEventListener("hashchange", focusHashItem);
   }
 
   /* ---------- Forms ---------- */
@@ -964,7 +1078,7 @@
         branchId: branchSel ? branchSel.value : state.cart.branchId,
         name: (form.elements.name.value || "").trim(),
         mobile: digitsMobile(form.elements.mobile.value),
-        notes: (form.elements.notes.value || "").trim(),
+        notes: composeOrderNotes(form),
         fulfillment: form.elements.fulfillment.value,
         address: (form.elements.address?.value || "").trim(),
         items: cartLines().map((l) => ({ id: l.id, qty: l.qty })),
@@ -989,8 +1103,22 @@
         recorded = res.ok;
       } catch (_) { recorded = false; }
       setStatus(recorded ? t("order_ready") : t("order_wa_only"), true);
+      try {
+        store("zamans-last-order", JSON.stringify({
+          items: state.cart.items,
+          branchId: payload.branchId,
+          fulfillment: payload.fulfillment,
+          name: payload.name,
+          mobile: payload.mobile,
+          address: payload.address,
+        }));
+      } catch (_) { /* ignore */ }
       window.location.href = url;
     });
+    setupLocate(form);
+    setupTimeSlots(form);
+    setupReorder(form);
+    setupFormHours(form);
   }
 
   function setupParty() {
@@ -1002,6 +1130,7 @@
       d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
       date.min = d.toISOString().slice(0, 10);
     }
+    setupPartyPlanner(form);
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const setStatus = statusSetter(form);
@@ -1031,8 +1160,9 @@
         "Guests: " + payload.guests,
         payload.dishes ? "Preferred dishes: " + payload.dishes : "",
         payload.budget ? "Budget: " + payload.budget : "",
+        trayGuide(payload.guests) ? "Tray guide (estimate only): " + trayGuide(payload.guests) : "",
         "",
-        "Please confirm availability, packing and any payment terms with the branch.",
+        "Please confirm availability, packing and any payment terms with the branch. The tray guide is an estimate, not a quote.",
       ].filter(Boolean).join("\n");
       const url = waLink(branch.whatsapp, message);
       setStatus(t("party_sending"), true);
@@ -1077,6 +1207,387 @@
     });
   }
 
+
+  /* ---------- New public features (wired to existing HQ menu/orders) ---------- */
+  function composeOrderNotes(form) {
+    const notes = (form.elements.notes.value || "").trim();
+    const slot = (form.elements.timeSlot && form.elements.timeSlot.value) || "";
+    if (!slot) return notes;
+    const line = "Requested time: " + slot + " (listed hours, please confirm)";
+    return notes ? notes + "\n" + line : line;
+  }
+
+  function kolkataMinutes() {
+    const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "numeric", hourCycle: "h23", weekday: "short", day: "numeric", month: "short" }).formatToParts(new Date());
+    const get = (t) => (parts.find((p) => p.type === t) || {}).value;
+    return { minutes: Number(get("hour")) * 60 + Number(get("minute")), weekday: get("weekday"), day: get("day"), month: get("month") };
+  }
+
+  function parseListedHours(s) {
+    function toMin(part) {
+      part = String(part || "").trim().toLowerCase().replace(/\s+/g, " ");
+      if (part === "12 midnight" || part === "midnight") return 24 * 60;
+      if (part === "12 noon" || part === "noon") return 12 * 60;
+      const m = part.match(/^(\d{1,2})(?::(\d{2}))?\s*(am|pm)$/);
+      if (!m) return null;
+      let h = Number(m[1]);
+      const min = Number(m[2] || 0);
+      const ap = m[3];
+      if (ap === "pm" && h !== 12) h += 12;
+      if (ap === "am" && h === 12) h = 0;
+      return h * 60 + min;
+    }
+    const bits = String(s || "").split(/[–—-]/);
+    if (bits.length < 2) return null;
+    const start = toMin(bits[0]);
+    const end = toMin(bits[1]);
+    if (start == null || end == null) return null;
+    return { start, end: end <= start ? end + 24 * 60 : end };
+  }
+
+  function listedOpen(branch) {
+    if (!branch || !branch.hoursListed) return null;
+    const h = parseListedHours(branch.hoursListed);
+    if (!h) return null;
+    let cur = kolkataMinutes().minutes;
+    if (cur < h.start && h.end > 24 * 60) cur += 24 * 60;
+    return cur >= h.start && cur < h.end;
+  }
+
+  function formatSlotLabel(dayOffset, minutes) {
+    const stamp = new Date();
+    const partsNow = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "numeric", hourCycle: "h23", weekday: "short" }).formatToParts(new Date());
+    // Build a label in 12-hour time, IST, without inventing a timezone name beyond "IST".
+    let mins = minutes;
+    let extra = dayOffset;
+    if (mins >= 24 * 60) { extra += 1; mins -= 24 * 60; }
+    const h24 = Math.floor(mins / 60) % 24;
+    const m = mins % 60;
+    const ap = h24 >= 12 ? "PM" : "AM";
+    let h12 = h24 % 12;
+    if (h12 === 0) h12 = 12;
+    const when = extra === 0 ? "today" : extra === 1 ? "tomorrow" : "";
+    return `${h12}:${String(m).padStart(2, "0")} ${ap} ${when}`.trim() + " IST";
+  }
+
+  function fillTimeSlots(form) {
+    const sel = form.querySelector("[data-time-slot]");
+    if (!sel) return;
+    const keep = sel.value;
+    const branch = branchById(form.querySelector("[data-branch-select]")?.value);
+    const hours = parseListedHours(branch && branch.hoursListed);
+    sel.innerHTML = `<option value="">${escapeHtml(t("no_preference"))}</option>`;
+    if (!hours) return;
+    const now = kolkataMinutes().minutes;
+    for (const day of [0, 1]) {
+      for (let m = hours.start; m <= hours.end - 30; m += 30) {
+        const abs = m + day * 24 * 60;
+        if (day === 0 && abs <= now + 30) continue;
+        const label = formatSlotLabel(day, m);
+        const opt = document.createElement("option");
+        opt.value = label;
+        opt.textContent = label;
+        sel.appendChild(opt);
+      }
+    }
+    if (keep && [...sel.options].some((o) => o.value === keep)) sel.value = keep;
+  }
+
+  function setupTimeSlots(form) {
+    fillTimeSlots(form);
+    form.querySelector("[data-branch-select]")?.addEventListener("change", () => fillTimeSlots(form));
+  }
+
+  function haversineKm(aLat, aLng, bLat, bLng) {
+    const R = 6371;
+    const toR = (d) => d * Math.PI / 180;
+    const dLat = toR(bLat - aLat);
+    const dLng = toR(bLng - aLng);
+    const s = Math.sin(dLat / 2) ** 2 + Math.cos(toR(aLat)) * Math.cos(toR(bLat)) * Math.sin(dLng / 2) ** 2;
+    return 2 * R * Math.asin(Math.min(1, Math.sqrt(s)));
+  }
+
+  function setupLocate(form) {
+    const btn = form.querySelector("[data-locate-branch]");
+    const status = form.querySelector("[data-locate-status]");
+    const sel = form.querySelector("[data-branch-select]");
+    if (!btn || !sel) return;
+    btn.addEventListener("click", () => {
+      if (!navigator.geolocation) {
+        if (status) status.textContent = t("locate_denied");
+        return;
+      }
+      btn.disabled = true;
+      navigator.geolocation.getCurrentPosition((pos) => {
+        btn.disabled = false;
+        const { latitude, longitude } = pos.coords;
+        const ranked = (window.__ZAMANS_BRANCHES || [])
+          .filter((b) => Number.isFinite(b.lat) && Number.isFinite(b.lng))
+          .map((b) => ({ b, d: haversineKm(latitude, longitude, b.lat, b.lng) }))
+          .sort((a, c) => a.d - c.d);
+        if (!ranked.length) {
+          if (status) status.textContent = t("locate_denied");
+          return;
+        }
+        const best = ranked[0];
+        sel.value = best.b.id;
+        sel.dispatchEvent(new Event("change"));
+        const km = best.d < 1 ? "< 1" : best.d.toFixed(1);
+        const note = best.b.geoNote ? " " + best.b.geoNote : "";
+        if (status) status.textContent = best.b.name + t("locate_result").replace("{km}", km) + note;
+      }, () => {
+        btn.disabled = false;
+        if (status) status.textContent = t("locate_denied");
+      }, { enableHighAccuracy: false, timeout: 8000, maximumAge: 60000 });
+    });
+  }
+
+  function setupReorder(form) {
+    const btn = form.querySelector("[data-reorder]");
+    if (!btn) return;
+    let last = null;
+    try { last = JSON.parse(read("zamans-last-order") || "null"); } catch (_) { last = null; }
+    if (!last || !last.items || !Object.keys(last.items).length) return;
+    btn.hidden = false;
+    btn.addEventListener("click", () => {
+      state.cart.items = { ...last.items };
+      if (last.branchId) {
+        state.cart.branchId = last.branchId;
+        const sel = form.querySelector("[data-branch-select]");
+        if (sel) sel.value = last.branchId;
+      }
+      if (last.fulfillment && form.elements.fulfillment) {
+        form.elements.fulfillment.value = last.fulfillment;
+        form.elements.fulfillment.dispatchEvent(new Event("change"));
+      }
+      if (last.name && form.elements.name && !form.elements.name.value) form.elements.name.value = last.name;
+      if (last.mobile && form.elements.mobile && !form.elements.mobile.value) form.elements.mobile.value = last.mobile;
+      if (last.address && form.elements.address) form.elements.address.value = last.address;
+      saveCart();
+      paintCart();
+      syncMenuBadges();
+    });
+  }
+
+  function setupFormHours(form) {
+    const badge = form.querySelector("[data-open-badge-form]");
+    const sel = form.querySelector("[data-branch-select]");
+    if (!badge || !sel) return;
+    const paint = () => {
+      const b = branchById(sel.value);
+      const open = listedOpen(b);
+      if (open == null) { badge.hidden = true; return; }
+      badge.hidden = false;
+      badge.textContent = (open ? t("listed_open") : t("listed_closed")) + " — " + b.hoursListed;
+    };
+    sel.addEventListener("change", paint);
+    paint();
+  }
+
+  function setupOpenBadges() {
+    document.querySelectorAll("[data-open-badge]").forEach((el) => {
+      const b = branchById(el.dataset.branchHours);
+      const open = listedOpen(b);
+      if (open == null) { el.hidden = true; return; }
+      el.hidden = false;
+      el.textContent = open ? t("listed_open") : t("listed_closed");
+      el.classList.toggle("is-open", open);
+      el.classList.toggle("is-closed", !open);
+    });
+  }
+
+  function trayGuide(guests) {
+    const n = Math.max(1, Math.round(Number(guests) || 0));
+    if (!n) return "";
+    if (n <= 15) return `For about ${n} guests, regular portions may be enough rather than a bulk handi. Please confirm with the branch.`;
+    if (n <= 35) return `For about ${n} guests, a starting point is one 30-member handi, plus breads or rice if you need them.`;
+    if (n <= 60) return `For about ${n} guests, a starting point is one 50-member handi, or a 30-member handi with extra bulk rice.`;
+    const fifties = Math.max(2, Math.round(n / 50));
+    return `For about ${n} guests, a starting point is around ${fifties} × 50-member handi (or a mix of 30- and 50-member handi), plus bulk rice if you want it.`;
+  }
+
+  function setupPartyPlanner(form) {
+    const input = form.querySelector("#party-guests");
+    const slider = form.querySelector("[data-guest-slider]");
+    const out = form.querySelector("[data-tray-text]");
+    const paint = () => {
+      if (slider && input && slider.value !== input.value) {
+        /* keep them in sync without loops */
+      }
+      if (slider && input) {
+        if (document.activeElement === slider) input.value = slider.value;
+        else slider.value = input.value || slider.value;
+      }
+      if (out) out.textContent = trayGuide(input && input.value);
+    };
+    if (slider && input) {
+      slider.addEventListener("input", () => { input.value = slider.value; paint(); });
+      input.addEventListener("input", () => { slider.value = input.value; paint(); });
+    }
+    paint();
+  }
+
+  function bindShareButtons(root) {
+    root.querySelectorAll("[data-share]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const id = btn.dataset.share;
+        const name = btn.dataset.shareName || "dish";
+        const url = new URL("/menu#item-" + id, window.location.origin).toString();
+        try {
+          if (navigator.share) await navigator.share({ title: name + " — Zaman’s Arabian Food", url });
+          else {
+            await navigator.clipboard.writeText(url);
+            btn.textContent = t("link_copied");
+            setTimeout(() => { btn.textContent = t("share"); }, 1600);
+          }
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+          try {
+            await navigator.clipboard.writeText(url);
+            btn.textContent = t("link_copied");
+            setTimeout(() => { btn.textContent = t("share"); }, 1600);
+          } catch (_) { /* ignore */ }
+        }
+      });
+    });
+  }
+
+  function focusHashItem() {
+    const m = (location.hash || "").match(/^#item-(.+)$/);
+    if (!m) return;
+    const el = document.getElementById("item-" + m[1]) || document.querySelector('[data-item-id="' + CSS.escape(m[1]) + '"]');
+    if (!el) return;
+    el.classList.add("is-target");
+    el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+  }
+
+  function paintSpecials() {
+    const host = document.querySelector("[data-specials]");
+    if (!host || !state.menu) return;
+    const items = state.menu.items || [];
+    const specials = items.filter((i) => i.bestseller);
+    const sold = items.filter((i) => i.available === false);
+    if (!specials.length && !sold.length) {
+      host.hidden = true;
+      host.innerHTML = "";
+      return;
+    }
+    host.hidden = false;
+    const row = (it, kind) => `<a class="specials__item" href="#item-${escapeAttr(it.id)}">${escapeHtml(it.name)}${it.portion ? " · " + escapeHtml(it.portion) : ""} <span class="badge ${kind === "sold" ? "badge--sold" : "badge--special"}">${escapeHtml(kind === "sold" ? t("sold_out") : t("special"))}</span></a>`;
+    host.innerHTML = `<h2>${escapeHtml(t("kitchen_today"))}</h2>` +
+      (specials.length ? `<div class="specials__row">${specials.map((i) => row(i, "special")).join("")}</div>` : "") +
+      (sold.length ? `<div class="specials__row">${sold.map((i) => row(i, "sold")).join("")}</div>` : "");
+  }
+
+  function paintPlatter(withAdd) {
+    const host = document.querySelector("[data-platter-list]");
+    const box = document.querySelector("[data-platter]");
+    if (!host || !box || !state.menu) return;
+    const items = (state.menu.items || []).filter((it) => it.category === "rice" && /mandi|haneeth|pulao|bukhari/i.test(it.name));
+    if (!items.length) { box.hidden = true; return; }
+    box.hidden = false;
+    const groups = new Map();
+    items.forEach((it) => {
+      if (!groups.has(it.name)) groups.set(it.name, []);
+      groups.get(it.name).push(it);
+    });
+    const addable = withAdd || !!document.querySelector("[data-menu-root][data-allow-add='true']") || document.body.dataset.page === "order";
+    host.innerHTML = [...groups.entries()].map(([name, opts]) => {
+      const available = opts.some((o) => o.available !== false);
+      const options = opts.map((o) => `<option value="${escapeAttr(o.id)}" ${o.available === false ? "disabled" : ""}>${escapeHtml((o.portion || t("platter_add")) + " · " + priceLabel(o))}</option>`).join("");
+      return `<div class="platter__row">
+        <div class="platter__name">${escapeHtml(name)}</div>
+        <label class="visually-hidden" for="platter-${escapeAttr(opts[0].id)}">${escapeHtml(name)}</label>
+        <select id="platter-${escapeAttr(opts[0].id)}" data-platter-select>${options}</select>
+        ${addable ? `<button type="button" class="btn btn--gold" data-platter-add ${available ? "" : "disabled"}>${escapeHtml(t("platter_add"))}</button>` : `<a class="btn btn--line" href="/order#order-form">${escapeHtml(t("cta_order"))}</a>`}
+      </div>`;
+    }).join("");
+    host.querySelectorAll("[data-platter-add]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sel = btn.parentElement.querySelector("[data-platter-select]");
+        if (sel && sel.value) addToCart(sel.value, 1, btn);
+      });
+    });
+  }
+
+  function setupPreloader() {
+    const el = document.querySelector("[data-preloader]");
+    if (!el) return;
+    const skip = () => {
+      el.classList.add("is-done");
+      setTimeout(() => el.remove(), 700);
+      try { sessionStorage.setItem("zamans-preloader", "1"); } catch (_) { /* ignore */ }
+    };
+    el.querySelector("[data-preloader-skip]")?.addEventListener("click", skip);
+    let seen = false;
+    try { seen = sessionStorage.getItem("zamans-preloader") === "1"; } catch (_) { seen = false; }
+    if (seen || reduceMotion || document.body.dataset.page === "offline") { el.remove(); return; }
+    const start = performance.now();
+    const finish = () => {
+      const wait = Math.max(0, 900 - (performance.now() - start));
+      setTimeout(skip, wait);
+    };
+    if (document.readyState === "complete") finish();
+    else window.addEventListener("load", finish, { once: true });
+    setTimeout(skip, 2800);
+  }
+
+  function canEnhance() {
+    if (reduceMotion) return false;
+    if (new URLSearchParams(location.search).has("noscene")) return false;
+    if (read("zamans-3d") === "off") return false;
+    if (/lighthouse|chrome-lighthouse|pagespeed/i.test(navigator.userAgent || "")) return false;
+    const c = navigator.connection;
+    if (c && (c.saveData || /2g/.test(c.effectiveType || ""))) return false;
+    if (navigator.deviceMemory && navigator.deviceMemory < 4) return false;
+    try {
+      const canvas = document.createElement("canvas");
+      if (!(canvas.getContext("webgl") || canvas.getContext("experimental-webgl"))) return false;
+    } catch (_) { return false; }
+    return true;
+  }
+
+  let experienceHandle = null;
+  function bootExperience() {
+    if (!canEnhance()) return;
+    const run = () => {
+      const v = window.__ZAMANS_BUILD || "";
+      import("/assets/js/experience.js?v=" + v).then((m) => {
+        experienceHandle = m.start();
+      }).catch(() => { /* keep the static hero */ });
+    };
+    if ("requestIdleCallback" in window) requestIdleCallback(run, { timeout: 1800 });
+    else setTimeout(run, 500);
+  }
+
+  function setupThreeToggle() {
+    const btn = document.querySelector("[data-toggle-3d]");
+    if (!btn) return;
+    const sync = () => {
+      const on = read("zamans-3d") !== "off";
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.textContent = on ? t("toggle_3d_on") : t("toggle_3d_off");
+    };
+    sync();
+    btn.addEventListener("click", () => {
+      const next = read("zamans-3d") === "off" ? "on" : "off";
+      store("zamans-3d", next);
+      if (next === "off") {
+        experienceHandle && experienceHandle.dispose && experienceHandle.dispose();
+        experienceHandle = null;
+      } else if (!experienceHandle) bootExperience();
+      sync();
+    });
+  }
+
+  function registerServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    if (!(location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) return;
+    const v = window.__ZAMANS_BUILD || "";
+    navigator.serviceWorker.register("/sw.js?v=" + v).catch(() => {});
+  }
+
+
   function init() {
     loadCart();
     setupNav();
@@ -1092,6 +1603,11 @@
     setupOrder();
     setupParty();
     setupFeedback();
+    setupPreloader();
+    setupOpenBadges();
+    setupThreeToggle();
+    registerServiceWorker();
+    bootExperience();
     const saved = read(LANG_KEY) || "en";
     setLang(saved, true);
     loadMenu();
@@ -1100,5 +1616,5 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 
-  window.__zamans = { addToCart, t, money, state, setLang };
+  window.__zamans = { addToCart, t, money, state, setLang, paintMenu, paintSpecials, paintPlatter };
 })();

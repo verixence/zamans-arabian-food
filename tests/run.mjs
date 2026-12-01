@@ -190,6 +190,47 @@ try {
   const foulPrice = await desk.locator("[data-item-id='ZAF-STA-FOUL'] .menu-item__price").textContent();
   ok("public menu page shows the edited price", (foulPrice || "").includes(nextPrice) || (foulPrice || "").includes("₹" + Number(nextPrice).toLocaleString("en-IN")), foulPrice);
 
+  // New public features
+  await desk.goto(base + "/menu", { waitUntil: "networkidle" });
+  await desk.waitForSelector("[data-menu-root] .menu-item");
+  const allCount = await desk.locator("[data-menu-root] .menu-item").count();
+  await desk.locator("[data-diet='vegetarian']").click();
+  await desk.waitForTimeout(80);
+  const vegCount = await desk.locator("[data-menu-root] .menu-item").count();
+  ok("veg filter narrows the menu", vegCount > 0 && vegCount < allCount, `${vegCount} of ${allCount}`);
+
+  await desk.goto(base + "/order", { waitUntil: "networkidle" });
+  await desk.waitForSelector("[data-platter-select]");
+  const optVal = await desk.locator("[data-platter-select]").first().inputValue();
+  await desk.locator("[data-platter-add]").first().click();
+  await desk.waitForTimeout(200);
+  const inCart = await desk.evaluate(() => { try { return JSON.parse(localStorage.getItem("zamans-cart") || "null"); } catch { return null; } });
+  // cart key may differ; also look at a badge or summary
+  const summary = await desk.locator("[data-summary-count]").textContent();
+  ok("platter add puts a listed portion in the cart", (summary && Number(summary) >= 1) || (optVal && JSON.stringify(inCart || {}).includes(optVal)), `summary=${summary} id=${optVal}`);
+  ok("nearest-branch control is present", await desk.locator("[data-locate-branch]").count() === 1);
+  ok("time slot picker is present", await desk.locator("[data-time-slot]").count() === 1);
+
+  await desk.goto(base + "/party", { waitUntil: "networkidle" });
+  await desk.fill("#party-guests", "80");
+  await desk.waitForTimeout(50);
+  const guide = (await desk.locator("[data-tray-text]").textContent() || "");
+  ok("party tray guide updates with guest count", /80/.test(guide) && /estimate|handi|50-member/i.test(guide), guide);
+  const sw = await desk.request.get(base + "/sw.js");
+  ok("service worker is served", sw.status() === 200 && (await sw.text()).includes("zamans-shell-"), String(sw.status()));
+  const off = await desk.request.get(base + "/offline");
+  ok("offline shell page is served", off.status() === 200, String(off.status()));
+  const man = await desk.request.get(base + "/site.webmanifest");
+  const manBody = await man.text();
+  ok("PWA manifest has standalone display", man.status() === 200 && manBody.includes("standalone"), manBody.slice(0, 80));
+
+  const webglOff = await desktop.newPage();
+  await webglOff.goto(base + "/?noscene=1", { waitUntil: "networkidle" });
+  const noCanvasPaint = await webglOff.evaluate(() => !document.documentElement.classList.contains("has-3d"));
+  ok("noscene keeps the static hero", noCanvasPaint);
+  await overflowCheck(webglOff, "home without 3D");
+  await webglOff.close();
+
 } finally {
   await iphone.close();
   await desktop.close();

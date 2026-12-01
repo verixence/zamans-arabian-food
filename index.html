@@ -27,14 +27,24 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var l=localStorage.getItem("zamans-lang");if(l==="ar"||l==="ur"){d.lang=l;d.dir="rtl";d.classList.add("i18n-pending");window.__zI18n=fetch("/assets/i18n/"+l+".json?v=340bb13b83").then(function(r){return r.json()});setTimeout(function(){d.classList.remove("i18n-pending")},2500);}}catch(e){}if(!("onpagereveal" in window))d.classList.add("js-fallback-vt");})();</script>
+  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var l=localStorage.getItem("zamans-lang");if(l==="ar"||l==="ur"){d.lang=l;d.dir="rtl";d.classList.add("i18n-pending");window.__zI18n=fetch("/assets/i18n/"+l+".json?v=1e9f1db8e8").then(function(r){return r.json()});setTimeout(function(){d.classList.remove("i18n-pending")},2500);}}catch(e){}if(!("onpagereveal" in window))d.classList.add("js-fallback-vt");})();</script>
   <link rel="preload" as="image" href="/assets/images/mandi-1200.webp" imagesrcset="/assets/images/mandi-480.webp 480w, /assets/images/mandi-800.webp 800w, /assets/images/mandi-1200.webp 1200w, /assets/images/mandi-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/cormorant-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/public.css?v=340bb13b83">
+  <link rel="stylesheet" href="/assets/css/public.css?v=1e9f1db8e8">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Restaurant","@id":"https://zamans-arabian-food.vercel.app/branches#santosh-nagar","name":"Zaman’s Arabian Food","image":"https://zamans-arabian-food.vercel.app/og-image.jpg","url":"https://zamans-arabian-food.vercel.app","servesCuisine":["Arabian","Afghani","Yemeni","Middle Eastern"],"priceRange":"₹₹","telephone":"+919100043090","address":{"@type":"PostalAddress","streetAddress":"D.No. 17-1-210/2/C/6, Fatima Shopping Plaza, I.S Sadan, CRIDA Road","addressLocality":"Santosh Nagar","addressRegion":"Telangana","postalCode":"500059","addressCountry":"IN"},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=Zaman's%20Arabian%20Food%2C%20Fatima%20Shopping%20Plaza%2C%20I.S%20Sadan%2C%20CRIDA%20Rd%2C%20Santosh%20Nagar%2C%20Hyderabad%20500059","areaServed":{"@type":"City","name":"Hyderabad"},"acceptsReservations":"False"},{"@type":"Restaurant","@id":"https://zamans-arabian-food.vercel.app/branches#vijaya-nagar","name":"Zaman’s Arabian Food","image":"https://zamans-arabian-food.vercel.app/og-image.jpg","url":"https://zamans-arabian-food.vercel.app","servesCuisine":["Arabian","Afghani","Yemeni","Middle Eastern"],"priceRange":"₹₹","telephone":"+919849272686","address":{"@type":"PostalAddress","streetAddress":"Hayat Pacific, 1st Floor, Door No. 10-2-299/H2/H3, Syed Azam Colony, Vijaya Nagar Colony","addressLocality":"Vijaya Nagar Colony","addressRegion":"Telangana","postalCode":"500057","addressCountry":"IN"},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=Hayat%20Pacific%2C%2010-2-299%2FH2%2FH3%2C%20Syed%20Azam%20Colony%2C%20Vijaya%20Nagar%20Colony%2C%20Hyderabad%20500057","areaServed":{"@type":"City","name":"Hyderabad"},"acceptsReservations":"False"}]}</script>
 </head>
 <body data-page="home">
+<div class="preloader" data-preloader role="status">
+  <button type="button" class="preloader__skip" data-preloader-skip data-i18n="skip_intro">Skip</button>
+  <svg class="preloader__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+    <rect x="8" y="8" width="24" height="24" fill="none" stroke="#c9a44a" stroke-width="1.6"/>
+    <rect x="8" y="8" width="24" height="24" fill="none" stroke="#c9a44a" stroke-width="1.6" transform="rotate(45 20 20)"/>
+    <circle cx="20" cy="20" r="5" fill="#e0c46a"/>
+  </svg>
+  <p class="preloader__name">Zaman’s</p>
+  <p class="preloader__sub">Arabian Food</p>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="header-inner">
@@ -105,6 +115,7 @@
     <img src="/assets/images/mandi-1200.webp" alt="Representative image: a platter of rice and grilled chicken, not from Zaman’s kitchen" width="1200" height="1200" loading="eager" fetchpriority="high" decoding="sync">
   </picture></div>
   <div class="hero__shade"></div>
+  <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
   <div class="hero__orn" aria-hidden="true"><div class="orn3d" data-orn>
     <div class="orn3d__layer orn3d__layer--1"><svg viewBox="0 0 400 400" aria-hidden="true" focusable="false"><circle cx="200" cy="200" r="196" fill="none" stroke="#e0c46a" stroke-opacity="0.55" stroke-width="1.2" /><circle cx="200" cy="200" r="180" fill="none" stroke="#e0c46a" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="2 8"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(0 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(22.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(45 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(67.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(90 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(112.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(135 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(157.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(180 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(202.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(225 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(247.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(270 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(292.5 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(315 200 200)"/><ellipse cx="200" cy="62" rx="16" ry="46" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="1.1" transform="rotate(337.5 200 200)"/><circle cx="200" cy="200" r="120" fill="none" stroke="#e0c46a" stroke-opacity="0.55" stroke-width="1.2" /></svg></div>
     <div class="orn3d__layer orn3d__layer--2"><svg viewBox="0 0 400 400" aria-hidden="true" focusable="false">
@@ -162,6 +173,15 @@
   </div>
   <div class="stats" style="margin-top:3rem"><div class="stat reveal" style="--d:0"><span class="stat__num" data-count="73">73</span><span class="stat__label">Dishes on the reference menu</span></div><div class="stat reveal" style="--d:1"><span class="stat__num" data-count="9">9</span><span class="stat__label">Menu categories</span></div><div class="stat reveal" style="--d:2"><span class="stat__num" data-count="4">4</span><span class="stat__label">Cuisines: Arabian, Afghani, Yemeni, Middle Eastern</span></div><div class="stat reveal" style="--d:3"><span class="stat__num" data-count="2">2</span><span class="stat__label">Branches in Hyderabad</span></div></div>
 </div></section>
+<section class="section section--pattern" data-pattern-section>
+  <canvas class="pattern-canvas" data-pattern-canvas aria-hidden="true"></canvas>
+  <div class="wrap pattern-copy reveal">
+    <div class="kicker">Geometry</div>
+    <h2>A pattern drawn from Arabian ornament</h2>
+    <div class="ornament"></div>
+    <p>An eight-pointed star motif, used as this site’s mark, assembling in space. It is a decorative homage, not a historical reconstruction.</p>
+  </div>
+</section>
 <section class="section section--emerald"><div class="pattern-bg" aria-hidden="true"></div><div class="wrap" style="position:relative">
   <div class="section__head reveal">
     <div class="kicker">Specialities</div>
@@ -169,7 +189,100 @@
     <div class="ornament"></div>
     <p>Names taken from public menu listings. Availability should be confirmed with the branch.</p>
   </div>
-  <div class="sig-grid"><div class="flip reveal" style="--d:0" data-flip>
+  <div class="sig-stage" data-sig-stage>
+    <div class="sig-stage__scene">
+      <div class="sig-ring" data-sig-ring><div class="flip reveal" style="--d:0" data-flip>
+      <button type="button" class="flip__btn">
+        <span class="flip__inner">
+          <span class="flip__face flip__front">
+            <span class="flip__num">01</span>
+            <span class="flip__title">Mutton Mandi</span>
+            <span class="flip__hint" aria-hidden="true">Tap to reveal ↻</span>
+          </span>
+          <span class="flip__face flip__back">
+            <span><span class="flip__title">Mutton Mandi</span><span class="flip__note">A house speciality listed across the branches.</span></span>
+            <span class="flip__hint" aria-hidden="true">Ask the branch about today’s availability</span>
+          </span>
+        </span>
+      </button>
+    </div><div class="flip reveal" style="--d:1" data-flip>
+      <button type="button" class="flip__btn">
+        <span class="flip__inner">
+          <span class="flip__face flip__front">
+            <span class="flip__num">02</span>
+            <span class="flip__title">Faham Chicken</span>
+            <span class="flip__hint" aria-hidden="true">Tap to reveal ↻</span>
+          </span>
+          <span class="flip__face flip__back">
+            <span><span class="flip__title">Faham Chicken</span><span class="flip__note">Arabian-style grilled chicken.</span></span>
+            <span class="flip__hint" aria-hidden="true">Ask the branch about today’s availability</span>
+          </span>
+        </span>
+      </button>
+    </div><div class="flip reveal" style="--d:2" data-flip>
+      <button type="button" class="flip__btn">
+        <span class="flip__inner">
+          <span class="flip__face flip__front">
+            <span class="flip__num">03</span>
+            <span class="flip__title">Afghani Pulao</span>
+            <span class="flip__hint" aria-hidden="true">Tap to reveal ↻</span>
+          </span>
+          <span class="flip__face flip__back">
+            <span><span class="flip__title">Afghani Pulao</span><span class="flip__note">A traditional rice preparation.</span></span>
+            <span class="flip__hint" aria-hidden="true">Ask the branch about today’s availability</span>
+          </span>
+        </span>
+      </button>
+    </div><div class="flip reveal" style="--d:0" data-flip>
+      <button type="button" class="flip__btn">
+        <span class="flip__inner">
+          <span class="flip__face flip__front">
+            <span class="flip__num">04</span>
+            <span class="flip__title">Mutabbaq</span>
+            <span class="flip__hint" aria-hidden="true">Tap to reveal ↻</span>
+          </span>
+          <span class="flip__face flip__back">
+            <span><span class="flip__title">Mutabbaq</span><span class="flip__note">Stuffed Arabian pastry, beef or chicken.</span></span>
+            <span class="flip__hint" aria-hidden="true">Ask the branch about today’s availability</span>
+          </span>
+        </span>
+      </button>
+    </div><div class="flip reveal" style="--d:1" data-flip>
+      <button type="button" class="flip__btn">
+        <span class="flip__inner">
+          <span class="flip__face flip__front">
+            <span class="flip__num">05</span>
+            <span class="flip__title">Hummus</span>
+            <span class="flip__hint" aria-hidden="true">Tap to reveal ↻</span>
+          </span>
+          <span class="flip__face flip__back">
+            <span><span class="flip__title">Hummus</span><span class="flip__note">A classic Arabian starter.</span></span>
+            <span class="flip__hint" aria-hidden="true">Ask the branch about today’s availability</span>
+          </span>
+        </span>
+      </button>
+    </div><div class="flip reveal" style="--d:2" data-flip>
+      <button type="button" class="flip__btn">
+        <span class="flip__inner">
+          <span class="flip__face flip__front">
+            <span class="flip__num">06</span>
+            <span class="flip__title">Kunafa</span>
+            <span class="flip__hint" aria-hidden="true">Tap to reveal ↻</span>
+          </span>
+          <span class="flip__face flip__back">
+            <span><span class="flip__title">Kunafa</span><span class="flip__note">Arabian dessert, several flavours.</span></span>
+            <span class="flip__hint" aria-hidden="true">Ask the branch about today’s availability</span>
+          </span>
+        </span>
+      </button>
+    </div></div>
+    </div>
+    <div class="sig-stage__nav">
+      <button type="button" class="icon-btn" data-sig-prev aria-label="Previous dish">‹</button>
+      <button type="button" class="icon-btn" data-sig-next aria-label="Next dish">›</button>
+    </div>
+  </div>
+  <div class="sig-grid sig-grid--static"><div class="flip reveal" style="--d:0" data-flip>
       <button type="button" class="flip__btn">
         <span class="flip__inner">
           <span class="flip__face flip__front">
@@ -268,7 +381,9 @@
     <h3>Santosh Nagar</h3>
     <p>D.No. 17-1-210/2/C/6, Fatima Shopping Plaza<br>I.S Sadan, CRIDA Road<br>Santosh Nagar, Hyderabad, Telangana 500059</p>
     <p class="muted">I.S. Sadan X Road, beside Rumaan Restaurant</p>
-    <p><strong data-i18n="hours">Listed hours</strong><br>1 PM – 12 midnight<br><span class="muted" data-i18n="hours_note">Opening hours are taken from public listings and should be confirmed with the branch.</span></p>
+    <p><strong data-i18n="hours">Listed hours</strong><br>1 PM – 12 midnight
+      <br><span class="open-badge" data-open-badge data-branch-hours="santosh-nagar" hidden></span>
+      <br><span class="muted" data-i18n="hours_note">Opening hours are taken from public listings and should be confirmed with the branch.</span></p>
     <p><a href="tel:+919100043090">+91 91000 43090</a></p>
     
     <div class="actions">
@@ -282,7 +397,9 @@
     <h3>Vijaya Nagar Colony</h3>
     <p>Hayat Pacific, 1st Floor, Door No. 10-2-299/H2/H3<br>Syed Azam Colony, Vijaya Nagar Colony<br>Hyderabad, Telangana 500057</p>
     <p class="muted">Near Hussaini Masjid; opposite ITI. Area: Vijaya Nagar Colony, Masab Tank</p>
-    <p><strong data-i18n="hours">Listed hours</strong><br>1 PM – 1 AM<br><span class="muted" data-i18n="hours_note">Opening hours are taken from public listings and should be confirmed with the branch.</span></p>
+    <p><strong data-i18n="hours">Listed hours</strong><br>1 PM – 1 AM
+      <br><span class="open-badge" data-open-badge data-branch-hours="vijaya-nagar" hidden></span>
+      <br><span class="muted" data-i18n="hours_note">Opening hours are taken from public listings and should be confirmed with the branch.</span></p>
     <p><a href="tel:+919849272686">+91 98492 72686</a><br><span class="muted">This number is from a public listing and should be confirmed.</span></p>
     <p class="muted">FSSAI (as listed): 23625030004713</p>
     <div class="actions">
@@ -337,6 +454,7 @@
   </div>
   <div class="wrap footer-copy">
     <span>Hyderabad, Telangana</span>
+    <button type="button" class="text-btn" data-toggle-3d data-i18n="toggle_3d">3D atmosphere</button>
     <span><span data-i18n="powered">Powered by</span> <a href="https://amersphere.com" target="_blank" rel="noopener">Amersphere.com</a></span>
   </div>
 </footer>
@@ -354,7 +472,8 @@
     </aside>
   </div>
   <button type="button" class="cart-fab" data-cart-fab aria-label="Open cart"><span><span data-i18n="view_cart">View cart</span> · <span data-fab-count>0</span></span><b data-fab-total>₹0</b></button>
-<script>window.__ZAMANS_BRANCHES = [{"id":"santosh-nagar","name":"Santosh Nagar","whatsapp":"919100043090","phoneTel":"+919100043090"},{"id":"vijaya-nagar","name":"Vijaya Nagar Colony","whatsapp":"919849272686","phoneTel":"+919849272686"}];</script>
-  <script src="/assets/js/site.js?v=340bb13b83" defer></script>
+<script>window.__ZAMANS_BRANCHES = [{"id":"santosh-nagar","name":"Santosh Nagar","whatsapp":"919100043090","phoneTel":"+919100043090","hoursListed":"1 PM – 12 midnight","services":["Dining","Takeaway","Delivery"],"lat":17.35215,"lng":78.50627,"geoNote":"Listed restaurant location, Fatima Shopping Plaza."},{"id":"vijaya-nagar","name":"Vijaya Nagar Colony","whatsapp":"919849272686","phoneTel":"+919849272686","hoursListed":"1 PM – 1 AM","services":["Family dining","Takeaway","Delivery"],"lat":17.39522,"lng":78.45608,"geoNote":"Approximate area of the listed address (Syed Azam Colony, near Hussaini Masjid)."}];</script>
+  <script>window.__ZAMANS_BUILD="1e9f1db8e8";</script>
+  <script src="/assets/js/site.js?v=1e9f1db8e8" defer></script>
 </body>
 </html>
