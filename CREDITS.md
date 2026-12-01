@@ -23,6 +23,10 @@ Self-hosted through the SIL Open Font License:
 - [Manrope](https://github.com/sharanda/manrope) (variable), via Fontsource
 - [Noto Naskh Arabic](https://fonts.google.com/noto/specimen/Noto+Naskh+Arabic), via Fontsource
 
+## Logo
+
+The logo (`assets/brand/`, favicon, app icons, OG image) is an original design made for this site. Its letterforms are vector outlines shaped with HarfBuzz from two SIL Open Font License fonts: **Amiri Bold** (Khaled Hosny) for the Arabic calligraphy «زمان», and **Cinzel** (Natanael Gama) for the English lockup. Outlines are embedded as paths, so no font is loaded at runtime. The source script and licences are in `brand-src/`.
+
 ## Menu and branch facts
 
 Reference menu prices, branch addresses and listed phone numbers were taken from the project research brief (`brief/research-brief.txt`), which compiled public listings. They are not confirmed dine-in prices or, in the case of the Vijaya Nagar Colony number, a confirmed official phone line.

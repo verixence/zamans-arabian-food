@@ -1,3 +1,4 @@
+import { logoStacked, logoHorizontal, monogram, brandFiles, spriteSvg } from "./brand.mjs";
 import crypto from "node:crypto";
 import { CONTENT } from "./i18n/content.mjs";
 import fs from "node:fs/promises";
@@ -64,14 +65,6 @@ function starPath(cx, cy, r) {
     pts.push(`${(cx + rr * Math.cos(a)).toFixed(2)},${(cy + rr * Math.sin(a)).toFixed(2)}`);
   }
   return `M${pts.join("L")}Z`;
-}
-
-function markSvg(cls = "wordmark__mark") {
-  return `<svg class="${cls}" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-    <rect x="8" y="8" width="24" height="24" fill="none" stroke="#c9a44a" stroke-width="1.6"/>
-    <rect x="8" y="8" width="24" height="24" fill="none" stroke="#c9a44a" stroke-width="1.6" transform="rotate(45 20 20)"/>
-    <circle cx="20" cy="20" r="5" fill="#e0c46a"/>
-  </svg>`;
 }
 
 function ornamentSvg() {
@@ -219,15 +212,12 @@ function langSwitch(extraClass = "") {
 }
 
 function header(pageKey) {
-  return `<a class="skip" href="#main">Skip to content</a>
+  return `${spriteSvg()}
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="header-inner">
     <a class="wordmark" href="/" aria-label="Zaman’s Arabian Food, home" data-keep-en>
-      ${markSvg()}
-      <span class="wordmark__text">
-        <span class="wordmark__name">Zaman’s</span>
-        <span class="wordmark__sub">Arabian Food</span>
-      </span>
+      ${logoHorizontal({ id: "zlg-dark", ref: true, cls: "wordmark__logo" })}
     </a>
     <nav class="nav" aria-label="Primary">${navLinks(pageKey)}</nav>
     <button type="button" class="cart-btn" data-cart-open data-i18n-aria="open_cart" aria-label="Open cart" aria-haspopup="dialog">
@@ -245,7 +235,7 @@ function header(pageKey) {
   <div class="nav-drawer__shade" data-nav-shade></div>
   <nav class="nav-drawer__panel" aria-label="Primary" tabindex="-1">
     <div class="nav-drawer__head">
-      ${markSvg("nav-drawer__mark")}
+      ${logoStacked({ id: "zlg-dark", ref: true, cls: "nav-drawer__logo" })}
       <button type="button" class="icon-btn" data-nav-close data-i18n-aria="close_menu" aria-label="Close menu">×</button>
     </div>
     <div class="nav-drawer__inner">${navLinks(pageKey)}</div>
@@ -268,7 +258,7 @@ function footer() {
   <div class="pattern-bg" aria-hidden="true"></div>
   <div class="wrap footer-grid">
     <div>
-      <div class="footer-brand">Zaman’s Arabian Food</div>
+      <div class="footer-brand" data-keep-en>${logoStacked({ id: "zlg-dark", ref: true, cls: "footer-brand__logo", label: "Zaman’s Arabian Food" })}</div>
       <p>${esc(seed.site.tagline)}.</p>
       <p>${esc(seed.site.focus)}</p>
     </div>
@@ -389,9 +379,7 @@ function scripts() {
 function preloader() {
   return `<div class="preloader" data-preloader role="status">
   <button type="button" class="preloader__skip" data-preloader-skip data-i18n="skip_intro">Skip</button>
-  ${markSvg("preloader__mark")}
-  <p class="preloader__name">Zaman’s</p>
-  <p class="preloader__sub">Arabian Food</p>
+  ${logoStacked({ id: "zlg-dark", ref: true, cls: "preloader__logo", label: "Zaman’s Arabian Food" })}
 </div>`;
 }
 
@@ -493,7 +481,7 @@ ${marquee()}
     <div class="kicker">Geometry</div>
     <h2>A pattern drawn from Arabian ornament</h2>
     <div class="ornament"></div>
-    <p>An eight-pointed star motif, used as this site’s mark, assembling in space. It is a decorative homage, not a historical reconstruction.</p>
+    <p>An eight-pointed star motif, a classic of Arabic geometric art, assembling in space. It is a decorative homage, not a historical reconstruction.</p>
   </div>
 </section>
 <section class="section section--emerald"><div class="pattern-bg" aria-hidden="true"></div><div class="wrap" style="position:relative">
@@ -827,42 +815,35 @@ function icoFromPngs(pngs) {
 }
 
 async function makeIcons() {
-  /* Path-only logo mark (no text), so it renders identically everywhere. */
-  const iconSvg = (pad) => `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e7c2"/><stop offset="0.5" stop-color="#e0c46a"/><stop offset="1" stop-color="#a8842e"/></linearGradient></defs>
-  <rect width="64" height="64" rx="${pad ? 0 : 14}" fill="#0b221a"/>
-  <path d="${starPath(32, 32, pad ? 19 : 25)}" fill="url(#g)"/>
-  <path d="${starPath(32, 32, pad ? 12 : 16)}" fill="#0b221a"/>
-  <circle cx="32" cy="32" r="${pad ? 5 : 6.5}" fill="url(#g)"/>
-</svg>`;
-  const svg = iconSvg(false);
-  await fs.writeFile(path.join(root, "favicon.svg"), svg);
+  /* New brand: Arabic calligraphy wordmark + ز monogram, all vector paths (src/brand.mjs). */
+  const brandDir = path.join(root, "assets", "brand");
+  await fs.mkdir(brandDir, { recursive: true });
+  for (const [name, svgText] of Object.entries(brandFiles())) await fs.writeFile(path.join(brandDir, name), `<?xml version="1.0" encoding="UTF-8"?>\n${svgText}\n`);
+  await sharp(Buffer.from(logoStacked({ standalone: true })), { density: 300 }).resize(1200).png().toFile(path.join(brandDir, "logo-on-dark.png"));
+  await sharp(Buffer.from(logoStacked({ tone: "light", standalone: true })), { density: 300 }).resize(1200).png().toFile(path.join(brandDir, "logo-on-light.png"));
+  const svg = monogram({ small: true });
+  await fs.writeFile(path.join(root, "favicon.svg"), `<?xml version="1.0" encoding="UTF-8"?>\n${svg}\n`);
   const buf = Buffer.from(svg);
-  const padded = Buffer.from(iconSvg(true));
+  const padded = Buffer.from(monogram({ bleed: true }));
   for (const [name, size, src] of [["favicon-32.png", 32, buf], ["favicon-48.png", 48, buf], ["apple-touch-icon.png", 180, padded], ["icon-192.png", 192, padded], ["icon-512.png", 512, padded]]) {
-    await sharp(src, { density: 600 }).resize(size, size).png().toFile(path.join(root, name));
+    await sharp(src, { density: 300 }).resize(size, size).png().toFile(path.join(root, name));
   }
   const icoParts = [];
-  for (const size of [16, 32, 48]) icoParts.push({ size, buf: await sharp(buf, { density: 600 }).resize(size, size).png().toBuffer() });
+  for (const size of [16, 32, 48]) icoParts.push({ size, buf: await sharp(buf, { density: 300 }).resize(size, size).png().toBuffer() });
   await fs.writeFile(path.join(root, "favicon.ico"), icoFromPngs(icoParts));
-  const star = (cx, cy, r, fill, op = 1) => `<path d="${starPath(cx, cy, r)}" fill="${fill}" fill-opacity="${op}"/>`;
+  const ogLogo = logoStacked({ id: "og" }).replace(/^<svg[^>]*viewBox="0 0 ([\d.]+) ([\d.]+)"[^>]*>/, (_, w, h) => `<svg x="90" y="${315 - (560 * h / w) / 2 - 30}" width="560" height="${(560 * h / w).toFixed(1)}" viewBox="0 0 ${w} ${h}">`);
   const ogSvg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
   <defs>
     <radialGradient id="bg" cx="0.8" cy="0.1" r="1"><stop offset="0" stop-color="#1b4b3b"/><stop offset="0.6" stop-color="#0b221a"/><stop offset="1" stop-color="#06140f"/></radialGradient>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4e7c2"/><stop offset="0.5" stop-color="#e0c46a"/><stop offset="1" stop-color="#a8842e"/></linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
-  ${star(1010, 315, 260, "none")}
-  <path d="${starPath(1010, 315, 260)}" fill="none" stroke="#c9a44a" stroke-opacity="0.35" stroke-width="2"/>
-  <path d="${starPath(1010, 315, 190)}" fill="none" stroke="#c9a44a" stroke-opacity="0.5" stroke-width="2"/>
-  ${star(1010, 315, 110, "url(#g)", 0.9)}
-  ${star(1010, 315, 70, "#0b221a")}
+  <path d="${starPath(960, 315, 250)}" fill="none" stroke="#c9a44a" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="${starPath(960, 315, 180)}" fill="none" stroke="#c9a44a" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="${starPath(960, 315, 110)}" fill="none" stroke="#c9a44a" stroke-opacity="0.6" stroke-width="2"/>
   <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#c9a44a" stroke-width="2"/>
-  <text x="110" y="290" font-family="Georgia, serif" font-size="104" fill="#fbf7ef">Zaman’s</text>
-  <text x="114" y="365" font-family="Georgia, serif" font-size="40" letter-spacing="10" fill="#e0c46a">ARABIAN FOOD</text>
-  <text x="114" y="440" font-family="Georgia, serif" font-size="28" fill="#e5d4b0">Arabian · Afghani · Yemeni · Middle Eastern — Hyderabad</text>
+  ${ogLogo}
+  <text x="370" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#e5d4b0">Arabian · Afghani · Yemeni · Middle Eastern — Hyderabad</text>
 </svg>`;
   await sharp(Buffer.from(ogSvg)).jpeg({ quality: 86 }).toFile(path.join(root, "og-image.jpg"));
   await fs.writeFile(path.join(root, "site.webmanifest"), JSON.stringify({

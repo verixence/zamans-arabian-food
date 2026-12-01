@@ -187,7 +187,7 @@ export const CONTENT = {
 
   "Geometry": ["هندسة", "ہندسی نقش"],
   "A pattern drawn from Arabian ornament": ["نقش مستوحى من الزخرفة العربية", "عرب زیبائش سے لیا گیا نقش"],
-  "An eight-pointed star motif, used as this site’s mark, assembling in space. It is a decorative homage, not a historical reconstruction.": ["زخرفة النجمة الثمانية، وهي علامة هذا الموقع، تتجمّع في الفراغ. تحية زخرفية، وليست إعادة بناء تاريخية.", "آٹھ کونوں والا ستارہ، جو اس سائٹ کا نشان ہے، خلا میں جڑتا ہے۔ یہ صرف زیبائشی خراج ہے، تاریخی تعمیر نہیں."],
+  "An eight-pointed star motif, a classic of Arabic geometric art, assembling in space. It is a decorative homage, not a historical reconstruction.": ["زخرفة النجمة الثمانية، من كلاسيكيات الفن الهندسي العربي، تتجمّع في الفراغ. تحية زخرفية، وليست إعادة بناء تاريخية.", "آٹھ کونوں والا ستارہ، عربی جیومیٹری فن کی ایک کلاسیکی علامت، خلا میں جڑتا ہے۔ یہ صرف زیبائشی خراج ہے، تاریخی تعمیر نہیں."],
   "Build a mandi platter": ["كوّن طبق مندي", "منڈی پلیٹر بنائیں"],
   "Choose a listed mandi or rice speciality and a portion size. Prices are the reference menu prices.": ["اختر أحد أصناف المندي أو الأرز المدرجة وحجم الحصة. الأسعار هي أسعار القائمة المرجعية.", "درج شدہ منڈی یا چاول کی تخصیص اور حصہ منتخب کریں۔ قیمتیں حوالہ جاتی مینو کی قیمتیں ہیں۔"],
   "Spice levels are not listed on the public menu, so they are not shown here.": ["مستوى التوابل غير مدرج في القائمة العامة، لذلك لا يظهر هنا.", "مسالے کی سطح عوامی مینو پر درج نہیں، اس لیے یہاں نہیں دکھائی گئی۔"],

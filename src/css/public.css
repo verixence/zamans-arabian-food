@@ -220,25 +220,11 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
   min-width: 0;
   flex-shrink: 1;
 }
-.wordmark__mark { width: 2.1rem; height: 2.1rem; flex: none; transition: transform 0.8s var(--ease-out); }
-.wordmark:hover .wordmark__mark { transform: rotate(45deg); }
-.wordmark__text { display: flex; flex-direction: column; min-width: 0; }
-.wordmark__name {
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--cream-50);
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-}
-.wordmark__sub {
-  font-size: 0.62rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold-400);
-  margin-top: 0.22rem;
-  white-space: nowrap;
-}
+/* Logo: Arabic calligraphy wordmark (vector, src/brand.mjs). Always laid out LTR so the lockup
+   never mirrors in Arabic/Urdu mode; the Arabic itself is pre-shaped right-to-left. */
+.wordmark__logo { display: block; height: 2.75rem; width: auto; max-width: 100%; flex: none; direction: ltr; transition: filter 0.4s ease; }
+.wordmark:hover .wordmark__logo { filter: brightness(1.12) drop-shadow(0 0 10px rgba(224, 196, 106, 0.25)); }
+.is-scrolled .wordmark__logo { height: 2.45rem; }
 .nav-toggle, .cart-btn, .icon-btn {
   appearance: none;
   background: transparent;
@@ -367,7 +353,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 }
 .nav-drawer.is-open .nav-drawer__panel { transform: translate3d(0, 0, 0); }
 .nav-drawer__head { display: flex; justify-content: space-between; align-items: center; min-height: 3.2rem; margin-bottom: 0.6rem; }
-.nav-drawer__mark { width: 2.2rem; height: 2.2rem; }
+.nav-drawer__logo { width: 8.5rem; height: auto; direction: ltr; }
 .nav-drawer .icon-btn { font-size: 1.5rem; line-height: 1; }
 .nav-drawer__inner { display: flex; flex-direction: column; }
 .nav-drawer a {
@@ -398,8 +384,7 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .nav-drawer a[aria-current="page"] { color: var(--gold-400); }
 
 @media (max-width: 380px) {
-  .wordmark__mark { display: none; }
-  .wordmark__name { font-size: 1.35rem; }
+  .wordmark__logo, .is-scrolled .wordmark__logo { height: 2.3rem; }
   .header-inner { gap: 0.4rem; padding-inline: 0.75rem; }
   .lang-switch button { min-width: 1.7rem; padding-inline: 0.35rem; }
 }
@@ -1290,7 +1275,8 @@ p { margin: 0 0 1rem; text-wrap: pretty; }
 .site-footer h3, .site-footer .footer-h { color: var(--cream-50); font-size: 1.3rem; }
 .site-footer a { color: var(--gold-300); text-decoration: none; }
 .site-footer a:hover { color: var(--gold-400); text-decoration: underline; }
-.footer-brand { font-family: var(--font-display); font-size: 1.9rem; color: var(--cream-50); }
+.footer-brand { line-height: 0; }
+.footer-brand__logo { width: min(15rem, 100%); height: auto; direction: ltr; }
 .footer-copy {
   position: relative;
   margin-top: 2rem;
@@ -1454,18 +1440,16 @@ main, .site-footer { transition: opacity 0.25s ease; }
   transition: opacity 0.55s ease, visibility 0.55s ease;
 }
 .preloader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
-.preloader__mark { width: 4.2rem; height: 4.2rem; animation: pre-spin 2.4s var(--ease-out) infinite; }
-.preloader__name { font-family: var(--font-display); font-size: 2rem; margin: 1rem 0 0; }
-.preloader__sub { letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.72rem; color: var(--gold-400); margin: 0.2rem 0 0; }
+.preloader__logo { width: min(17rem, 68vw); height: auto; direction: ltr; animation: pre-glow 2.2s ease-in-out infinite alternate; }
 .preloader__skip {
   position: absolute;
   top: max(1rem, env(safe-area-inset-top));
   inset-inline-end: max(1rem, env(safe-area-inset-right));
   background: none; border: 0; color: var(--cream-200); cursor: pointer; font: inherit;
 }
-@keyframes pre-spin { from { transform: rotateY(0) rotateZ(0); } to { transform: rotateY(360deg) rotateZ(12deg); } }
+@keyframes pre-glow { from { opacity: 0.72; transform: scale(0.985); filter: drop-shadow(0 0 0 rgba(224, 196, 106, 0)); } to { opacity: 1; transform: scale(1); filter: drop-shadow(0 0 18px rgba(224, 196, 106, 0.35)); } }
 @media (prefers-reduced-motion: reduce) {
-  .preloader, .preloader__mark { animation: none; }
+  .preloader, .preloader__logo { animation: none; }
 }
 
 .hero__canvas {

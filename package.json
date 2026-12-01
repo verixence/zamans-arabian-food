@@ -19,6 +19,7 @@
     "@fontsource-variable/manrope": "^5.2.8",
     "@fontsource/noto-naskh-arabic": "^5.2.8",
     "esbuild": "^0.25.0",
+    "harfbuzzjs": "^0.4.6",
     "playwright": "^1.65.1",
     "sharp": "^0.35.5"
   }
