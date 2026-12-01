@@ -508,8 +508,8 @@ ${marquee()}
       <div class="sig-ring" data-sig-ring>${sigs}</div>
     </div>
     <div class="sig-stage__nav">
-      <button type="button" class="icon-btn" data-sig-prev aria-label="Previous dish">‹</button>
-      <button type="button" class="icon-btn" data-sig-next aria-label="Next dish">›</button>
+      <button type="button" class="icon-btn" data-sig-prev data-i18n-aria="prev_dish" aria-label="Previous dish">‹</button>
+      <button type="button" class="icon-btn" data-sig-next data-i18n-aria="next_dish" aria-label="Next dish">›</button>
     </div>
   </div>
   <div class="sig-grid sig-grid--static">${sigs}</div>
@@ -575,7 +575,7 @@ function menuTools(id) {
 
 function explorerTools() {
   return `<div class="explorer-tools">
-      <div class="chips chips--diet" role="group" aria-label="Dietary filter">
+      <div class="chips chips--diet" role="group" aria-label="Dietary filter" data-i18n-aria="diet_filter">
         <button type="button" class="chip" data-diet="" aria-pressed="true" data-i18n="all">All</button>
         <button type="button" class="chip" data-diet="vegetarian" aria-pressed="false" data-i18n="diet_veg">Vegetarian</button>
         <button type="button" class="chip" data-diet="non-vegetarian" aria-pressed="false" data-i18n="diet_nonveg">Non-vegetarian</button>
@@ -703,7 +703,7 @@ function partyPage() {
         <div class="field"><label for="party-date" data-i18n="event_date">Event date</label><input id="party-date" name="eventDate" type="date" required></div>
         <div class="field"><label for="party-guests" data-i18n="guests">Number of guests</label>
           <input id="party-guests" name="guests" type="number" min="1" max="400" step="1" inputmode="numeric" required>
-          <input type="range" min="1" max="400" step="1" value="30" data-guest-slider aria-label="Guests">
+          <input type="range" min="1" max="400" step="1" value="30" data-guest-slider data-i18n-aria="guests_slider" aria-label="Number of guests">
         </div>
       </div>
       <div class="field"><label for="party-location" data-i18n="location">Event location</label><input id="party-location" name="location" required></div>

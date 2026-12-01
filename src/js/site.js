@@ -103,6 +103,15 @@
       share_fail: "Could not copy the link. You can copy the address from the browser instead.",
       veg_badge: "Veg",
       nonveg_badge: "Non-veg",
+
+      prev_dish: "Previous dish",
+      next_dish: "Next dish",
+      diet_filter: "Dietary filter",
+      guests_slider: "Number of guests",
+      tray_small: "For about {n} guests, regular portions may be enough rather than a bulk handi. Please confirm with the branch.",
+      tray_30: "For about {n} guests, a starting point is one 30-member handi, plus breads or rice if you need them.",
+      tray_50: "For about {n} guests, a starting point is one 50-member handi, or a 30-member handi with extra bulk rice.",
+      tray_many: "For about {n} guests, a starting point is around {count} × 50-member handi (or a mix of 30- and 50-member handi), plus bulk rice if you want it.",
     },
     ar: {
       nav_home: "الرئيسية",
@@ -206,6 +215,15 @@
       share_fail: "تعذر نسخ الرابط. يمكنك نسخه من شريط العنوان.",
       veg_badge: "نباتي",
       nonveg_badge: "غير نباتي",
+
+      prev_dish: "الطبق السابق",
+      next_dish: "الطبق التالي",
+      diet_filter: "تصفية حسب النظام الغذائي",
+      guests_slider: "عدد الضيوف",
+      tray_small: "لنحو {n} من الضيوف قد تكفي الحصص الاعتيادية بدل الهاندي الكبير. يرجى التأكيد مع الفرع.",
+      tray_30: "لنحو {n} من الضيوف، نقطة البداية هي هاندي لـ 30 شخصاً، مع خبز أو أرز إن لزم.",
+      tray_50: "لنحو {n} من الضيوف، نقطة البداية هي هاندي لـ 50 شخصاً، أو هاندي لـ 30 مع أرز إضافي بالجملة.",
+      tray_many: "لنحو {n} من الضيوف، نقطة البداية نحو {count} × هاندي لـ 50 شخصاً (أو مزيج من هاندي 30 و50)، مع أرز بالجملة إن رغبتم.",
     },
     ur: {
       nav_home: "ہوم",
@@ -309,6 +327,15 @@
       share_fail: "لنک کاپی نہیں ہو سکا۔ آپ اسے ایڈریس بار سے کاپی کر سکتے ہیں۔",
       veg_badge: "سبزی خور",
       nonveg_badge: "غیر سبزی خور",
+
+      prev_dish: "پچھلی ڈش",
+      next_dish: "اگلی ڈش",
+      diet_filter: "خوراک کے مطابق فلٹر",
+      guests_slider: "مہمانوں کی تعداد",
+      tray_small: "تقریباً {n} مہمانوں کے لیے عام حصے کافی ہو سکتے ہیں، بڑی ہانڈی کی ضرورت نہیں۔ برانچ سے تصدیق کریں.",
+      tray_30: "تقریباً {n} مہمانوں کے لیے ایک 30 رکنی ہانڈی ایک مناسب آغاز ہے، ضرورت ہو تو روٹی یا چاول ساتھ۔",
+      tray_50: "تقریباً {n} مہمانوں کے لیے ایک 50 رکنی ہانڈی، یا 30 رکنی ہانڈی کے ساتھ اضافی بلک چاول ایک مناسب آغاز ہے۔",
+      tray_many: "تقریباً {n} مہمانوں کے لیے تقریباً {count} × 50 رکنی ہانڈی (یا 30 اور 50 رکنی ہانڈی کا ملاپ)، اور چاہیں تو بلک چاول۔",
     },
   };
 
@@ -457,6 +484,7 @@
         translateTree();
         paintMenu(true);
         paintCart();
+        refreshI18nWidgets();
         document.documentElement.classList.remove("i18n-pending");
       });
     }
@@ -477,6 +505,7 @@
     });
     paintMenu(true);
     paintCart();
+    refreshI18nWidgets();
   }
 
   /* ---------- Header, nav, cart drawer ---------- */
@@ -1369,19 +1398,47 @@
     });
   }
 
-  function setupFormHours(form) {
+  function paintFormHours(form) {
     const badge = form.querySelector("[data-open-badge-form]");
     const sel = form.querySelector("[data-branch-select]");
     if (!badge || !sel) return;
-    const paint = () => {
-      const b = branchById(sel.value);
-      const open = listedOpen(b);
-      if (open == null) { badge.hidden = true; return; }
-      badge.hidden = false;
-      badge.textContent = (open ? t("listed_open") : t("listed_closed")) + " — " + b.hoursListed;
-    };
-    sel.addEventListener("change", paint);
-    paint();
+    const b = branchById(sel.value);
+    const open = listedOpen(b);
+    if (open == null) { badge.hidden = true; return; }
+    badge.hidden = false;
+    badge.textContent = (open ? t("listed_open") : t("listed_closed")) + " — " + b.hoursListed;
+  }
+
+  function setupFormHours(form) {
+    const sel = form.querySelector("[data-branch-select]");
+    if (!sel || sel.dataset.hoursBound) return;
+    sel.dataset.hoursBound = "1";
+    sel.addEventListener("change", () => paintFormHours(form));
+    paintFormHours(form);
+  }
+
+
+  function refreshI18nWidgets() {
+    setupOpenBadges();
+    const order = document.querySelector("[data-order-form]");
+    if (order) {
+      paintFormHours(order);
+      fillTimeSlots(order);
+    }
+    const party = document.querySelector("[data-party-form]");
+    if (party) {
+      const input = party.querySelector("#party-guests");
+      const slider = party.querySelector("[data-guest-slider]");
+      const out = party.querySelector("[data-tray-text]");
+      if (slider && input && !input.value) input.value = slider.value;
+      if (out) out.textContent = trayGuide(input && input.value);
+    }
+    const btn = document.querySelector("[data-toggle-3d]");
+    if (btn) {
+      const on = read("zamans-3d") !== "off";
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.textContent = on ? t("toggle_3d_on") : t("toggle_3d_off");
+    }
   }
 
   function setupOpenBadges() {
@@ -1399,11 +1456,11 @@
   function trayGuide(guests) {
     const n = Math.max(1, Math.round(Number(guests) || 0));
     if (!n) return "";
-    if (n <= 15) return `For about ${n} guests, regular portions may be enough rather than a bulk handi. Please confirm with the branch.`;
-    if (n <= 35) return `For about ${n} guests, a starting point is one 30-member handi, plus breads or rice if you need them.`;
-    if (n <= 60) return `For about ${n} guests, a starting point is one 50-member handi, or a 30-member handi with extra bulk rice.`;
-    const fifties = Math.max(2, Math.round(n / 50));
-    return `For about ${n} guests, a starting point is around ${fifties} × 50-member handi (or a mix of 30- and 50-member handi), plus bulk rice if you want it.`;
+    const sub = (key, extra) => t(key).replace("{n}", String(n)).replace("{count}", String(extra || ""));
+    if (n <= 15) return sub("tray_small");
+    if (n <= 35) return sub("tray_30");
+    if (n <= 60) return sub("tray_50");
+    return sub("tray_many", Math.max(2, Math.round(n / 50)));
   }
 
   function setupPartyPlanner(form) {
@@ -1411,12 +1468,10 @@
     const slider = form.querySelector("[data-guest-slider]");
     const out = form.querySelector("[data-tray-text]");
     const paint = () => {
-      if (slider && input && slider.value !== input.value) {
-        /* keep them in sync without loops */
-      }
       if (slider && input) {
         if (document.activeElement === slider) input.value = slider.value;
-        else slider.value = input.value || slider.value;
+        else if (input.value) slider.value = input.value;
+        else input.value = slider.value;
       }
       if (out) out.textContent = trayGuide(input && input.value);
     };
@@ -1494,7 +1549,7 @@
     const addable = withAdd || !!document.querySelector("[data-menu-root][data-allow-add='true']") || document.body.dataset.page === "order";
     host.innerHTML = [...groups.entries()].map(([name, opts]) => {
       const available = opts.some((o) => o.available !== false);
-      const options = opts.map((o) => `<option value="${escapeAttr(o.id)}" ${o.available === false ? "disabled" : ""}>${escapeHtml((o.portion || t("platter_add")) + " · " + priceLabel(o))}</option>`).join("");
+      const options = opts.map((o) => `<option value="${escapeAttr(o.id)}" ${o.available === false ? "disabled" : ""}>${escapeHtml((o.portion ? tx(o.portion) : t("platter_add")) + " · " + priceLabel(o))}</option>`).join("");
       return `<div class="platter__row">
         <div class="platter__name">${escapeHtml(name)}</div>
         <label class="visually-hidden" for="platter-${escapeAttr(opts[0].id)}">${escapeHtml(name)}</label>
