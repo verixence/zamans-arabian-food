@@ -1522,6 +1522,7 @@
     let seen = false;
     try { seen = sessionStorage.getItem("zamans-preloader") === "1"; } catch (_) { seen = false; }
     if (seen || reduceMotion || document.body.dataset.page === "offline") { el.remove(); return; }
+    try { sessionStorage.setItem("zamans-preloader", "1"); } catch (_) { /* ignore */ }
     const start = performance.now();
     const finish = () => {
       const wait = Math.max(0, 900 - (performance.now() - start));

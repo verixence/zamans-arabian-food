@@ -243,30 +243,37 @@ function initHero(canvas) {
 
   const lantern = makeLantern();
   lantern.position.set(-0.15, 0.85, -0.15);
+  if (isNarrow()) {
+    lantern.scale.setScalar(0.62);
+    lantern.position.set(-0.55, 1.15, -0.35);
+  }
   scene.add(lantern);
 
   const dallah = makeDallah();
   dallah.position.set(-0.95, 0.02, 0.55);
   dallah.rotation.y = 0.5;
+  if (isNarrow()) dallah.position.set(-0.7, 0.02, 0.35);
   scene.add(dallah);
 
   const platter = makePlatter();
   platter.position.set(0.55, 0.0, 0.7);
   platter.rotation.y = -0.35;
+  if (isNarrow()) platter.position.set(0.35, 0.0, 0.55);
   scene.add(platter);
 
   const steamMat = steamShader();
   const steam = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 1.1), steamMat);
-  steam.position.set(0.55, 0.85, 0.7);
+  steam.position.copy(platter.position);
+  steam.position.y = 0.85;
   scene.add(steam);
 
   const count = isNarrow() ? 180 : 420;
   const sparks = makeParticles(count);
   scene.add(sparks);
 
-  const camFrom = new THREE.Vector3(0.15, 1.55, 2.35);
-  const camMid = new THREE.Vector3(0.4, 1.15, 3.6);
-  const camTo = new THREE.Vector3(0.1, 0.85, 0.4);
+  const camFrom = isNarrow() ? new THREE.Vector3(0.1, 1.45, 3.4) : new THREE.Vector3(0.15, 1.55, 2.35);
+  const camMid = isNarrow() ? new THREE.Vector3(0.15, 1.25, 4.1) : new THREE.Vector3(0.4, 1.15, 3.6);
+  const camTo = isNarrow() ? new THREE.Vector3(0.1, 1.05, 1.6) : new THREE.Vector3(0.1, 0.85, 0.4);
   const lookFrom = new THREE.Vector3(0, 1.0, 0);
   const lookTo = new THREE.Vector3(0.3, 0.35, 0.6);
   camera.position.copy(camFrom);
@@ -480,6 +487,8 @@ function initCarousel() {
     c.style.transform = `rotateY(${a}rad) translateZ(${radius}px)`;
   });
   stage.classList.add("is-ready");
+  stage.removeAttribute("aria-hidden");
+  document.querySelector(".sig-grid--static")?.setAttribute("aria-hidden", "true");
   let rot = 0;
   const setRot = (v) => {
     rot = v;
@@ -525,13 +534,16 @@ function initGalleryParallax() {
 /* ---------- Magnetic buttons, custom cursor ---------- */
 function initCursorAndMagnet() {
   if (isCoarse() || isNarrow()) return () => {};
+  const root = document.createElement("div");
+  root.className = "cursor-root";
+  root.setAttribute("aria-hidden", "true");
   const cursor = document.createElement("div");
   cursor.className = "cursor-star";
-  cursor.setAttribute("aria-hidden", "true");
-  document.body.appendChild(cursor);
+  root.appendChild(cursor);
+  document.body.appendChild(root);
   document.documentElement.classList.add("has-cursor");
-  const pos = { x: -100, y: -100 };
-  const cur = { x: -100, y: -100 };
+  const pos = { x: 24, y: 24 };
+  const cur = { x: 24, y: 24 };
   const onMove = (e) => { pos.x = e.clientX; pos.y = e.clientY; cursor.classList.add("is-on"); };
   window.addEventListener("pointermove", onMove, { passive: true });
   const tick = () => {
@@ -564,7 +576,7 @@ function initCursorAndMagnet() {
 
   return () => {
     document.documentElement.classList.remove("has-cursor");
-    cursor.remove();
+    root.remove();
     window.removeEventListener("pointermove", onMove);
     mags.forEach(([btn, enter, leave, move]) => {
       btn.removeEventListener("pointerenter", enter);

@@ -1,6 +1,6 @@
 /* Service worker for Zaman’s Arabian Food — caches the public shell for offline reading.
    Menu prices and orders still go to the network when it is available. */
-const VERSION = "1e9f1db8e8";
+const VERSION = "8e32727d5a";
 const SHELL = "zamans-shell-" + VERSION;
 const PAGES = ["/", "/menu", "/order", "/party", "/branches", "/gallery", "/about", "/contact", "/offline"];
 const ASSETS = [
